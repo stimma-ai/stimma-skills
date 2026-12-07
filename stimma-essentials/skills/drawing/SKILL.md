@@ -149,6 +149,15 @@ def invite(
   - `photos: list[dd.Image] = None` for multi-photo collages
   - `margin: float = dd.prop(36, min=12, max=72, doc="Outer margin.")`
   - `variant: str = dd.prop("classic", choices=["classic", "modern"])`
+- **One `dd.Color` prop per color, named for its role** (`paper`, `ink`, `accent`), so a person can change it and a palette can drive it. Keep to four or fewer; derive tints, shadows and highlights from them in code instead of adding more color props.
+- **Palettes:** pick starting colors from outside your own habits — `stimma.draw.palette_ideas(colors=3, count=8)` (sync, no `await`) returns combinations from the installed library; choose from those and from what the person asked for. Write four to six named palettes with the program and pass them when rendering, each giving a color for every color prop (`rerender` keeps them unless you pass new ones):
+  ```python
+  final = await stimma.draw.render("poster.py", props, palettes=[
+      {"name": "Sunflower and teal", "colors": {"paper": "#f6f0dc", "first_ink": "#ffb511", "second_ink": "#00838a"}},
+      # ... three to five more
+  ])
+  ```
+- **People change props too:** in the app a person can set these props themselves (called Controls there) and may have unsaved changes on screen when they write. When the context says so, start from those values.
 - **Sandbox rules**: inside `.py` files you can import `doodla`, `math`, `random`, `colorsys`, `itertools`, `functools`, `statistics`, `re`, `string`, `collections`, `dataclasses`, `typing`, and `numpy` (compute only). Direct filesystem I/O, `PIL`, `os`, `subprocess`, and networking are disabled — pass images via `dd.Image` props and custom fonts via `fonts=[...]` on `stimma.draw.preview`/`render`.
 
 ## Typography & measurement
