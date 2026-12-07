@@ -18,10 +18,11 @@ Use this skill when the user asks for image or video generation and **hasn't nam
 ## Decision order
 
 1. **User named a model?** → Use it. Stop.
-2. **Memory has a relevant preference?** (collection, task-type, or user level) → Use it. 
-3. **Read the context.** Collection/project name, word choice ("hero image" vs "just something quick"), what they've been running recently, what providers they have. Don't label the user or ask them to pick a persona.
-4. **Match guideline to context below.** Announce the pick + the tradeoff in one short line.
-5. **If genuinely ambiguous, ask one short question.** Never dump the menu.
+2. **Memory has a relevant preference?** (collection, task-type, or user level) → Use it.
+3. **Still-image drawing, graphic design, stylized lettering, or simulated effect?** For **still-image** requests (never video or photographic/painterly scenes) when `stimma.draw` is available — e.g. "draw ...", posters, cards, invitations, covers, stickers, patterns, stylized typography/lettering, smoke/steam/fog/clouds, fluid paint/ink, marbling, glass, neon/glow, engraving, organic growth, or paper/foil/letterpress finishes without asking for a photograph or a specific diffusion model → **Load the `drawing` skill** and use `stimma.draw` instead of diffusion.
+4. **Read the context.** Collection/project name, word choice ("hero image" vs "just something quick"), what they've been running recently, what providers they have. Don't label the user or ask them to pick a persona.
+5. **Match guideline to context below.** Announce the pick + the tradeoff in one short line.
+6. **If genuinely ambiguous, ask one short question.** Never dump the menu.
 
 ## On cost
 
