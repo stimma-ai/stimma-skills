@@ -1,0 +1,240 @@
+{
+ "id": "camera.angle",
+ "label": "Camera angle",
+ "description": "Camera height, viewing direction, overhead viewpoints, tilted angles, and subjective viewpoints such as over the shoulder or through a participant's eyes.",
+ "pos": "noun phrase",
+ "frame": "camera viewpoint: ___",
+ "notes": "Camera height, viewing direction, camera roll and subjective viewpoints belong here, phrased as short viewpoint names. Top-down and bird’s-eye view share one entry; overhead flat lay specifically means objects arranged on a flat surface, while the aerial drone view looks obliquely across a larger setting. The over-the-shoulder shot needs two people (its people tag) and is opt-in, drawn only when asked for; the point-of-view shot looks through a participant's eyes. camera.shot_size owns framing distance and camera.selfie owns selfies. camera.lens owns lenses, and camera.film_look owns film and format looks. Directions describe the camera relative to the subject, not the direction of lighting.",
+ "facets": [],
+ "closed": true,
+ "local_facets": {
+  "kind": [
+   "level",
+   "low",
+   "high",
+   "tilted",
+   "side",
+   "subjective"
+  ],
+  "people": [
+   "one",
+   "two",
+   "group"
+  ]
+ },
+ "values": [
+  {
+   "text": "eye level",
+   "short": "eye level",
+   "tier": "typical",
+   "look": "The camera sits at the subject’s eye height, looking straight across without looking up or down.",
+   "tags": {
+    "kind": [
+     "level"
+    ]
+   }
+  },
+  {
+   "text": "chest level",
+   "short": "chest level",
+   "tier": "plausible",
+   "look": "The camera looks horizontally from chest height, with a standing person’s head above the camera’s center line.",
+   "tags": {
+    "kind": [
+     "level"
+    ]
+   }
+  },
+  {
+   "text": "hip level",
+   "short": "hip level",
+   "tier": "plausible",
+   "look": "The camera looks horizontally from the hips, placing nearby waists at its height and heads well above it.",
+   "tags": {
+    "kind": [
+     "level"
+    ]
+   }
+  },
+  {
+   "text": "a low angle",
+   "short": "low angle",
+   "tier": "typical",
+   "look": "The camera tilts upward from below the subject, showing undersides and making the subject rise above the viewer.",
+   "tags": {
+    "kind": [
+     "low"
+    ]
+   }
+  },
+  {
+   "text": "ground level",
+   "short": "ground level",
+   "tier": "plausible",
+   "look": "The camera looks across the scene from the floor or ground, with the nearest surface prominent in the foreground.",
+   "tags": {
+    "kind": [
+     "low"
+    ]
+   }
+  },
+  {
+   "text": "knee level",
+   "short": "knee level",
+   "tier": "plausible",
+   "look": "The camera is positioned at knee height, placing lower legs close to its center and the upper body above.",
+   "tags": {
+    "kind": [
+     "low"
+    ]
+   }
+  },
+  {
+   "text": "a worm's-eye view",
+   "short": "worm's-eye view",
+   "tier": "unusual",
+   "look": "From almost on the ground, the camera points steeply upward beneath the subject toward the sky or ceiling.",
+   "tags": {
+    "kind": [
+     "low"
+    ]
+   }
+  },
+  {
+   "text": "a high angle",
+   "short": "high angle",
+   "tier": "typical",
+   "look": "The camera looks down diagonally, revealing the tops of heads and objects along with the floor or ground.",
+   "tags": {
+    "kind": [
+     "high"
+    ]
+   }
+  },
+  {
+   "text": "a top-down bird's-eye view",
+   "short": "bird's-eye view",
+   "tier": "plausible",
+   "look": "The camera points straight down onto the scene, showing top surfaces and positions across the ground below.",
+   "tags": {
+    "kind": [
+     "high"
+    ]
+   }
+  },
+  {
+   "text": "an overhead flat lay",
+   "short": "overhead flat lay",
+   "tier": "plausible",
+   "look": "Objects lie arranged on one flat surface, photographed directly from above with no horizon visible.",
+   "tags": {
+    "kind": [
+     "high"
+    ]
+   }
+  },
+  {
+   "text": "an aerial drone view",
+   "short": "aerial drone view",
+   "tier": "plausible",
+   "look": "An elevated, oblique view spans rooftops or landscape, showing both top surfaces and distant terrain.",
+   "tags": {
+    "kind": [
+     "high"
+    ]
+   }
+  },
+  {
+   "text": "a Dutch angle",
+   "short": "Dutch angle",
+   "tier": "plausible",
+   "look": "The camera rolls sideways so the horizon slopes and upright objects lean diagonally across the frame.",
+   "tags": {
+    "kind": [
+     "tilted"
+    ]
+   }
+  },
+  {
+   "text": "a straight-on view",
+   "short": "straight-on view",
+   "tier": "typical",
+   "look": "The subject faces the camera squarely, with its front visible and both sides appearing roughly symmetrical.",
+   "tags": {
+    "kind": [
+     "side"
+    ]
+   }
+  },
+  {
+   "text": "a three-quarter view",
+   "short": "three-quarter view",
+   "tier": "typical",
+   "look": "The camera sees the front and one side together; on a face, both eyes show but one side appears narrower.",
+   "tags": {
+    "kind": [
+     "side"
+    ]
+   }
+  },
+  {
+   "text": "a profile view",
+   "short": "profile view",
+   "tier": "plausible",
+   "look": "The camera sees the subject directly from one side; on a face, one eye shows and the nose projects in silhouette.",
+   "tags": {
+    "kind": [
+     "side"
+    ]
+   }
+  },
+  {
+   "text": "a three-quarter rear view",
+   "short": "three-quarter rear view",
+   "tier": "plausible",
+   "look": "The camera sees the back and one side together, with little or none of the subject’s front visible.",
+   "tags": {
+    "kind": [
+     "side"
+    ]
+   }
+  },
+  {
+   "text": "a view from behind",
+   "short": "from behind",
+   "tier": "plausible",
+   "look": "The camera faces the subject’s back directly; a person’s face is hidden and the back of the head is visible.",
+   "tags": {
+    "kind": [
+     "side"
+    ]
+   }
+  },
+  {
+   "text": "an over-the-shoulder shot",
+   "short": "over-the-shoulder",
+   "tier": "plausible",
+   "look": "The back of one person’s head and shoulder edges the foreground while another person faces them beyond.",
+   "tags": {
+    "kind": [
+     "subjective"
+    ],
+    "people": [
+     "two"
+    ]
+   },
+   "opt_in": true
+  },
+  {
+   "text": "a point-of-view shot",
+   "short": "point-of-view shot",
+   "tier": "plausible",
+   "look": "The scene appears through a participant’s eyes, often with their hands or feet entering the bottom of the frame.",
+   "tags": {
+    "kind": [
+     "subjective"
+    ]
+   }
+  }
+ ]
+}

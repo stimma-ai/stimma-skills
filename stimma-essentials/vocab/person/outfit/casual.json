@@ -1,0 +1,2817 @@
+{
+  "id": "person.outfit.casual",
+  "label": "Casual outfits",
+  "description": "Everyday outfits built from relaxed garments and practical separates.",
+  "pos": "noun phrase",
+  "frame": "wearing ___",
+  "notes": "Complete everyday looks, including simple dresses and culturally specific daily garments. Smart owns tailored workwear; athletic owns exercise clothes; summer owns beachwear; cold_weather owns outerwear-led looks. Excludes accessories, props, body descriptors, and grooming. Garments never imply descent or body type. Cultural garments are available in any region. Use subject-appropriate pronouns. Picks require writer compatibility with the setting and activity. Palette roles supply garment colors; blue denim and undyed fabric may retain intrinsic colors. Coverage describes garment extent. Historical dyed looks use muted, earthy or monochrome schemes.",
+  "facets": [
+    "presentation",
+    "age",
+    "era",
+    "genre",
+    "climate",
+    "formality",
+    "budget",
+    "region"
+  ],
+  "closed": false,
+  "untagged": {
+    "genre": [
+      "realistic"
+    ],
+    "era": [
+      "contemporary"
+    ]
+  },
+  "values": [
+    {
+      "text": "a {main} cotton T-shirt and straight blue jeans",
+      "short": "T-shirt and jeans",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "style": [
+          "classic"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} jersey T-shirt and {neutral} cargo pants",
+      "short": "T-shirt and cargo pants",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "style": [
+          "workwear"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a cotton shirt with {main} and {accent} stripes and faded denim shorts",
+      "short": "striped shirt, cut-offs",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "style": [
+          "classic"
+        ],
+        "coverage": [
+          "light"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} sweatshirt and {neutral} cotton joggers",
+      "short": "sweatshirt and joggers",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "style": [
+          "sporty"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cable-knit sweater and {neutral} corduroy pants",
+      "short": "cable-knit and corduroys",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "style": [
+          "classic"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cardigan and dark straight-leg jeans",
+      "short": "cardigan and jeans",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "style": [
+          "classic"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} flannel shirt and {neutral} denim jeans",
+      "short": "flannel shirt and jeans",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "style": [
+          "workwear"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} polo shirt and {neutral} chinos",
+      "short": "polo shirt and chinos",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "style": [
+          "preppy"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} linen blouse and wide {neutral} pants",
+      "short": "linen blouse, wide pants",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "style": [
+          "bohemian"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      }
+    },
+    {
+      "text": "a {main} ribbed top and loose {neutral} jeans",
+      "short": "ribbed top, loose jeans",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "style": [
+          "minimal"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} short-sleeved cotton tunic and {neutral} leggings",
+      "short": "tunic and leggings",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "style": [
+          "classic"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a cotton shirt with {main} and {accent} checks and stonewashed denim overalls",
+      "short": "checked shirt, overalls",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "style": [
+          "workwear"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} sweatshirt and {neutral} jersey leggings",
+      "short": "sweatshirt and leggings",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "style": [
+          "sporty"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} henley shirt and {neutral} canvas pants",
+      "short": "henley and canvas pants",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "style": [
+          "workwear"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cotton blouse and a blue denim skirt",
+      "short": "blouse and denim skirt",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "style": [
+          "classic"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      }
+    },
+    {
+      "text": "a {main} knee-length jersey dress with short sleeves",
+      "short": "jersey dress",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "style": [
+          "minimal"
+        ],
+        "coverage": [
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cotton midi shirt dress with a fabric belt",
+      "short": "shirt dress",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "style": [
+          "classic"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      }
+    },
+    {
+      "text": "a {main} T-shirt and a {accent} pleated midi skirt",
+      "short": "T-shirt and midi skirt",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "style": [
+          "classic"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cardigan and a {neutral} jersey maxi skirt",
+      "short": "cardigan and maxi skirt",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "style": [
+          "romantic"
+        ],
+        "coverage": [
+          "full"
+        ]
+      }
+    },
+    {
+      "text": "a {main} short-sleeved linen top and {neutral} drawstring pants",
+      "short": "linen top, drawstrings",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic",
+          "fantasy",
+          "fairy_tale"
+        ],
+        "era": [
+          "medieval",
+          "early_modern",
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "style": [
+          "minimal"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} fleece pullover and {neutral} hiking pants",
+      "short": "fleece and hiking pants",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "style": [
+          "sporty"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cotton jumpsuit with wide legs",
+      "short": "wide-leg jumpsuit",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "style": [
+          "minimal"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} canvas coverall with rolled sleeves",
+      "short": "canvas coverall",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "style": [
+          "workwear"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} hoodie and {neutral} cargo pants",
+      "short": "hoodie and cargo pants",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "style": [
+          "streetwear"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} jersey wrap dress with elbow-length sleeves",
+      "short": "jersey wrap dress",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "style": [
+          "romantic"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      }
+    },
+    {
+      "text": "a faded {main} T-shirt and patchwork denim jeans",
+      "short": "faded tee, patched jeans",
+      "tier": "plausible",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "style": [
+          "streetwear"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} knit vest over a {accent} shirt with {neutral} pants",
+      "short": "knit vest and shirt",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "style": [
+          "preppy"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} suede vest over a {accent} shirt and blue jeans",
+      "short": "suede vest and jeans",
+      "tier": "plausible",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "style": [
+          "bohemian"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {neutral} short-sleeved blouse and a {main} cotton pinafore dress",
+      "short": "blouse and pinafore",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "style": [
+          "romantic"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      }
+    },
+    {
+      "text": "an embroidered {main} kurta and loose {neutral} cotton pajama pants",
+      "short": "kurta and pajama pants",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic",
+          "fantasy",
+          "fairy_tale"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "style": [
+          "traditional"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "south_asian"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a cotton {main} salwar kameez with straight sleeves and {accent} embroidery",
+      "short": "salwar kameez",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic",
+          "fantasy",
+          "fairy_tale"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "style": [
+          "traditional"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "south_asian"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cotton sari with a {accent} short-sleeved blouse",
+      "short": "cotton sari",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "style": [
+          "traditional"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "region": [
+          "south_asian"
+        ]
+      }
+    },
+    {
+      "text": "a {main} thobe with a simple buttoned neckline",
+      "short": "thobe",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic",
+          "fantasy",
+          "fairy_tale"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "masculine"
+        ],
+        "style": [
+          "traditional"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "middle_eastern"
+        ]
+      }
+    },
+    {
+      "text": "a {main} abaya over a {neutral} ankle-length dress",
+      "short": "abaya",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic",
+          "fantasy",
+          "fairy_tale"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "style": [
+          "traditional"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "middle_eastern"
+        ]
+      }
+    },
+    {
+      "text": "a cotton djellaba with {main} and {accent} stripes over loose {neutral} pants",
+      "short": "striped djellaba",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic",
+          "fantasy",
+          "fairy_tale"
+        ],
+        "era": [
+          "medieval",
+          "early_modern",
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "style": [
+          "traditional"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "african"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a wax-print blouse in {main} and {accent} with a matching straight skirt",
+      "short": "wax-print blouse, skirt",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "style": [
+          "traditional"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "region": [
+          "african"
+        ]
+      }
+    },
+    {
+      "text": "a {main} boubou over matching cotton pants",
+      "short": "boubou and pants",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic",
+          "fantasy",
+          "fairy_tale"
+        ],
+        "era": [
+          "medieval",
+          "early_modern",
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "style": [
+          "traditional"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "african"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "an embroidered {main} dashiki with {accent} stitching and {neutral} pants",
+      "short": "dashiki and pants",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "style": [
+          "traditional"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "region": [
+          "african"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} guayabera and {neutral} linen pants",
+      "short": "guayabera, linen pants",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "style": [
+          "traditional"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "region": [
+          "latin_american"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} huipil and a {neutral} skirt",
+      "short": "huipil and skirt",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic",
+          "fantasy",
+          "fairy_tale"
+        ],
+        "era": [
+          "medieval",
+          "early_modern",
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "style": [
+          "traditional"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "region": [
+          "latin_american"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a cotton kebaya with {main} and {accent} floral motifs and a patterned {neutral} batik skirt",
+      "short": "kebaya and batik skirt",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic",
+          "fantasy",
+          "fairy_tale"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "style": [
+          "traditional"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "region": [
+          "southeast_asian"
+        ]
+      }
+    },
+    {
+      "text": "a {main} samue jacket and matching loose pants",
+      "short": "samue",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "era": [
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "style": [
+          "traditional"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "east_asian"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cotton yukata with a {accent} obi",
+      "short": "yukata",
+      "tier": "plausible",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic",
+          "fantasy",
+          "fairy_tale"
+        ],
+        "era": [
+          "early_modern",
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "style": [
+          "traditional"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "east_asian"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a loose {main} long-sleeved tunic and {neutral} harem pants",
+      "short": "tunic and harem pants",
+      "tier": "plausible",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic",
+          "fantasy",
+          "fairy_tale"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "style": [
+          "bohemian"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cropped canvas chore vest over a {accent} T-shirt and {neutral} barrel-leg pants",
+      "short": "chore vest, barrel pants",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "workwear"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} quilted pinafore with a square bib over a {accent} jersey turtleneck and {neutral} tights",
+      "short": "quilted pinafore, tights",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary"
+        ],
+        "style": [
+          "romantic"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} sleeveless hooded jersey dress with a stepped hem over {neutral} cycling shorts",
+      "short": "hooded jersey dress",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary"
+        ],
+        "style": [
+          "sporty"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} crew-neck T-shirt and {neutral} cotton chino shorts",
+      "short": "crew-neck tee and shorts",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "classic"
+        ],
+        "coverage": [
+          "light"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cotton turtleneck and {neutral} straight wool pants",
+      "short": "turtleneck, wool pants",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "classic"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} boat-neck jersey top and {neutral} cropped cotton pants",
+      "short": "boat-neck top, crops",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "classic"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} chambray shirt with rolled sleeves and {neutral} linen shorts",
+      "short": "chambray shirt, shorts",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "classic"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} jersey tank and {neutral} drawstring sweat shorts",
+      "short": "tank and sweat shorts",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "sporty"
+        ],
+        "coverage": [
+          "light"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} velour zip hoodie and matching flared track pants",
+      "short": "velour tracksuit",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "sporty"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a raglan {main} baseball T-shirt with {accent} sleeves and {neutral} joggers",
+      "short": "raglan tee and joggers",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "sporty"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} zip-neck jersey pullover and {neutral} cropped sweatpants",
+      "short": "zip-neck pullover",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "sporty"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "an oversized {main} cotton T-shirt and {neutral} parachute pants",
+      "short": "tee and parachute pants",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "streetwear"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} denim overshirt over a {accent} T-shirt and {neutral} wide-leg jeans",
+      "short": "overshirt, wide jeans",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "streetwear"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cropped jersey top and {neutral} low-rise cargo pants",
+      "short": "crop top, low-rise cargo",
+      "tier": "plausible",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "streetwear"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} mesh long-sleeved top over a {accent} tank with {neutral} baggy jeans",
+      "short": "mesh top, baggy jeans",
+      "tier": "plausible",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "streetwear"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a patchwork {main} sweatshirt with {accent} panels and {neutral} carpenter jeans",
+      "short": "patchwork sweatshirt",
+      "tier": "plausible",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "streetwear"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} gathered cotton peasant blouse and a {neutral} tiered maxi skirt",
+      "short": "peasant blouse, maxi",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "bohemian"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} crochet camisole and {neutral} wide-leg linen pants",
+      "short": "crochet cami, wide pants",
+      "tier": "plausible",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "bohemian"
+        ],
+        "coverage": [
+          "light"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a gathered {main} cotton midi dress with {accent} block-printed flowers",
+      "short": "block-print midi dress",
+      "tier": "plausible",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "bohemian"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ]
+      }
+    },
+    {
+      "text": "a {main} linen vest over a {accent} long-sleeved blouse and {neutral} palazzo pants",
+      "short": "linen vest, palazzos",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "bohemian"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cotton chore jacket over a {accent} henley and {neutral} canvas pants",
+      "short": "chore jacket and henley",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "workwear"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} ribbed tank and {neutral} denim bib overalls",
+      "short": "tank and bib overalls",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "workwear"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cotton twill shop coat over a {accent} T-shirt and {neutral} straight jeans",
+      "short": "shop coat and jeans",
+      "tier": "plausible",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "workwear"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} side-fastening seated-cut overshirt and {neutral} elastic-waist canvas pants",
+      "short": "seated-cut overshirt",
+      "tier": "plausible",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "workwear"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a long-sleeved {main} cotton rugby shirt with {accent} horizontal bands and {neutral} chinos",
+      "short": "rugby shirt and chinos",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "preppy"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} sleeveless cable-knit vest over a {accent} polo and {neutral} Bermuda shorts",
+      "short": "sweater vest, Bermudas",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "preppy"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a button-front {main} cardigan with {accent} tipping over a white Oxford shirt and {neutral} chinos",
+      "short": "cardigan, Oxford, chinos",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "preppy"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} short-sleeved knit polo and a {accent} knee-length pleated skirt",
+      "short": "knit polo, pleated skirt",
+      "tier": "plausible",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "preppy"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ]
+      }
+    },
+    {
+      "text": "a {main} fine-knit crew-neck sweater and matching straight jersey pants",
+      "short": "knit sweater set",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "minimal"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} sleeveless linen shift dress with patch pockets",
+      "short": "linen shift dress",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "minimal"
+        ],
+        "coverage": [
+          "light"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ]
+      }
+    },
+    {
+      "text": "a {main} boxy cotton top and {neutral} cropped culottes",
+      "short": "boxy top and culottes",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "minimal"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} long-sleeved jersey tunic and matching wide-leg pants",
+      "short": "tunic, wide-leg pants",
+      "tier": "plausible",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "minimal"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} puff-sleeved cotton blouse and a {neutral} A-line midi skirt",
+      "short": "puff blouse, A-line midi",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "romantic"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ]
+      }
+    },
+    {
+      "text": "a sleeveless {main} cotton sundress with a shirred bodice and {accent} floral embroidery",
+      "short": "embroidered sundress",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "romantic"
+        ],
+        "coverage": [
+          "light"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ]
+      }
+    },
+    {
+      "text": "a lace-trimmed {main} long-sleeved blouse under a {accent} knitted vest with a {neutral} gathered maxi skirt",
+      "short": "prairie blouse and vest",
+      "tier": "plausible",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "romantic"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ]
+      }
+    },
+    {
+      "text": "a {main} thobe beneath a cropped {accent} sleeveless brocade vest",
+      "short": "thobe and brocade vest",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "style": [
+          "traditional"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "genre": [
+          "realistic",
+          "fantasy",
+          "fairy_tale",
+          "horror"
+        ],
+        "era": [
+          "contemporary"
+        ],
+        "presentation": [
+          "masculine"
+        ],
+        "region": [
+          "middle_eastern"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} synthetic-leather jacket and {neutral} pleated midi skirt",
+      "short": "faux leather, midi skirt",
+      "tier": "typical",
+      "tags": {
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "style": [
+          "streetwear"
+        ],
+        "formality": [
+          "casual"
+        ]
+      }
+    },
+    {
+      "text": "a patched {main} canvas coat and faded {neutral} cargo pants",
+      "short": "patched coat, cargos",
+      "tier": "typical",
+      "tags": {
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "style": [
+          "workwear"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} hooded coat sewn from mismatched canvas panels and blue jeans",
+      "short": "patchwork canvas coat",
+      "tier": "typical",
+      "tags": {
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "style": [
+          "workwear"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "monochrome"
+        ]
+      }
+    }
+  ],
+  "slots": "person.palette",
+  "local_facets": {
+    "style": [
+      "classic",
+      "sporty",
+      "streetwear",
+      "bohemian",
+      "workwear",
+      "preppy",
+      "minimal",
+      "romantic",
+      "traditional"
+    ],
+    "coverage": [
+      "light",
+      "moderate",
+      "full"
+    ],
+    "presentation": [
+      "feminine",
+      "masculine"
+    ]
+  },
+  "context": {
+    "takes": {
+      "climate": {
+        "mismatch": "rare",
+        "factor": 0.1
+      },
+      "presentation": {
+        "mismatch": "drop"
+      }
+    }
+  }
+}

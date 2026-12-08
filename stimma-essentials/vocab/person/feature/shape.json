@@ -1,0 +1,466 @@
+{
+ "id": "person.feature.shape",
+ "label": "Face shape",
+ "description": "The overall outline, fullness, proportions and asymmetry of a face.",
+ "pos": "noun phrase",
+ "frame": "a person with ___",
+ "notes": "Whole-face structure, phrased as short visible noun phrases after “with.” Individual bones belong in person.feature.jaw_chin or person.feature.cheeks; forehead shape belongs in person.feature.forehead. Strength 1 names a mild detail; strength 2 names a clearly visible feature. Life-stage tags exclude incompatible ages. Its plain value says nothing notable about this part: when the part varies it is drawn most of the time and adds no words; picked, it is written. Values marked \"distinctive\" (scars, birthmarks, vitiligo, prominent marks, strongly unusual features) are strength 2, or strength 1 at the unusual tier, so few faces show one unasked.",
+ "facets": [],
+ "closed": true,
+ "strict": true,
+ "plain": "an evenly proportioned face",
+ "catalog": false,
+ "local_facets": {
+  "aspect": [
+   "plain",
+   "outline",
+   "fullness",
+   "proportion",
+   "symmetry"
+  ]
+ },
+ "context": {
+  "takes": {
+   "life_stage": {
+    "mismatch": "drop"
+   }
+  }
+ },
+ "shares": {
+  "aspect": {
+   "plain": 0.6,
+   "outline": 0.18,
+   "fullness": 0.12,
+   "proportion": 0.08,
+   "symmetry": 0.02
+  }
+ },
+ "values": [
+  {
+   "text": "an evenly proportioned face",
+   "short": "nothing notable",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "plain"
+    ]
+   }
+  },
+  {
+   "text": "a softly oval face",
+   "short": "soft oval face",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "outline"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a slightly rounded face",
+   "short": "slightly rounded face",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "outline"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a square face",
+   "short": "square face",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "outline"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a heart-shaped face",
+   "short": "heart-shaped face",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "outline"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a diamond-shaped face",
+   "short": "diamond-shaped face",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "outline"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a rectangular face",
+   "short": "rectangular face",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "outline"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a pear-shaped face",
+   "short": "pear-shaped face",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "outline"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a long, narrow face",
+   "short": "long, narrow face",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "outline"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a short, broad face",
+   "short": "short, broad face",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "outline"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a slightly full face",
+   "short": "slightly full face",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "fullness"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a slightly lean face",
+   "short": "slightly lean face",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "fullness"
+    ],
+    "life_stage": [
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a full face with rounded contours",
+   "short": "full, rounded face",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "fullness"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a lean face with visible bone contours",
+   "short": "lean, angular face",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "fullness"
+    ],
+    "life_stage": [
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a face with sunken temples",
+   "short": "sunken temples",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "fullness"
+    ],
+    "life_stage": [
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a slightly longer lower face",
+   "short": "longer lower face",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "proportion"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a slightly shorter lower face",
+   "short": "shorter lower face",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "proportion"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "features clustered toward the center of the face",
+   "short": "clustered features",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "proportion"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "features spaced broadly across the face",
+   "short": "broadly spaced features",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "proportion"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a long middle face between the eyes and mouth",
+   "short": "long middle face",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "proportion"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a short middle face between the eyes and mouth",
+   "short": "short middle face",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "proportion"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a face slightly fuller on one side",
+   "short": "uneven facial fullness",
+   "tier": "plausible",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "symmetry"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "one side of the face broader than the other",
+   "short": "uneven facial width",
+   "tier": "unusual",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "symmetry"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   },
+   "distinctive": true
+  }
+ ]
+}

@@ -1,0 +1,467 @@
+{
+ "id": "person.feature.cheeks",
+ "label": "Cheeks",
+ "description": "Cheekbone shape, cheek fullness, contours and dimples at rest.",
+ "pos": "noun phrase",
+ "frame": "a person with ___",
+ "notes": "Cheek structure and dimples visible at rest, phrased without expression or skin color. Overall face fullness belongs in person.feature.shape; scars and freckles belong in person.feature.skin_marks. Strength 1 names a mild detail; strength 2 names a clearly visible feature. Life-stage tags exclude incompatible ages. Its plain value says nothing notable about this part: when the part varies it is drawn most of the time and adds no words; picked, it is written. Values marked \"distinctive\" (scars, birthmarks, vitiligo, prominent marks, strongly unusual features) are strength 2, or strength 1 at the unusual tier, so few faces show one unasked.",
+ "facets": [],
+ "closed": true,
+ "strict": true,
+ "plain": "cheeks of average fullness",
+ "catalog": false,
+ "local_facets": {
+  "aspect": [
+   "plain",
+   "bones",
+   "fullness",
+   "contour",
+   "dimples"
+  ]
+ },
+ "context": {
+  "takes": {
+   "life_stage": {
+    "mismatch": "drop"
+   }
+  }
+ },
+ "shares": {
+  "aspect": {
+   "plain": 0.7,
+   "bones": 0.105,
+   "fullness": 0.09,
+   "contour": 0.06,
+   "dimples": 0.045
+  }
+ },
+ "values": [
+  {
+   "text": "cheeks of average fullness",
+   "short": "nothing notable",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "plain"
+    ]
+   }
+  },
+  {
+   "text": "slightly high cheekbones",
+   "short": "slightly high cheekbones",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "bones"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "softly rounded cheekbones",
+   "short": "rounded cheekbones",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "bones"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "subtly defined cheekbones",
+   "short": "subtle cheekbones",
+   "tier": "plausible",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "bones"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "prominent cheekbones",
+   "short": "prominent cheekbones",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "bones"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "broadly spaced cheekbones",
+   "short": "broad cheekbones",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "bones"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "low cheekbones",
+   "short": "low cheekbones",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "bones"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "forward-projecting cheekbones",
+   "short": "projecting cheekbones",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "bones"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "slightly full cheeks",
+   "short": "slightly full cheeks",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "fullness"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "slightly lean cheeks",
+   "short": "slightly lean cheeks",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "fullness"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "full, round cheeks",
+   "short": "full, round cheeks",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "fullness"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "hollow cheeks",
+   "short": "hollow cheeks",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "fullness"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "fullness high on the cheeks",
+   "short": "high cheek fullness",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "fullness"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "fullness low on the cheeks",
+   "short": "low cheek fullness",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "fullness"
+    ],
+    "life_stage": [
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "shallow hollows below the cheekbones",
+   "short": "shallow cheek hollows",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "contour"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "one cheek slightly fuller than the other",
+   "short": "uneven cheek fullness",
+   "tier": "plausible",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "contour"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "cheeks tapering sharply toward the mouth",
+   "short": "tapering cheeks",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "contour"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "flat cheek contours",
+   "short": "flat cheek contours",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "contour"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "cheeks sagging below the cheekbones",
+   "short": "sagging cheeks",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "contour"
+    ],
+    "life_stage": [
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a faint cheek dimple at rest",
+   "short": "faint cheek dimple",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "dimples"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "dimples in both cheeks at rest",
+   "short": "paired cheek dimples",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "dimples"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a deep dimple in one cheek at rest",
+   "short": "single deep dimple",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "dimples"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a long cheek dimple at rest",
+   "short": "long cheek dimple",
+   "tier": "unusual",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "dimples"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  }
+ ]
+}

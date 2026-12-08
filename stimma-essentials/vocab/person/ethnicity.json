@@ -1,0 +1,2165 @@
+{
+  "id": "person.ethnicity",
+  "label": "Descent",
+  "description": "National or ethnic descent adjectives, drawn by where the picture is set (places.json): with no place, each world region drawn by its share.",
+  "pos": "adjective",
+  "frame": "the ___ person",
+  "notes": "National or ethnic descent adjectives at a named people or country level, never continental categories. A descent word means that heritage's typical look: each value belongs to a named group that declares the coloring families typical of that heritage for drawing (skin_family, eye_family, hair_family, texture) and, where a heritage is mostly one look but often another, the families seen less commonly (less_common). A person's skin tone, eye color, hair color and texture drawn after it are weighted toward the typical families, the less common ones are drawn less often, and anything else stays possible, rarely. Groups are named per people or region, never merged across unrelated regions because their coloring coincides. These are drawing defaults, not claims about any person; nations with wide variation carry every family. Membership categories can overlap and are neither exhaustive nor a claim about citizenship. Bengali and Bangladeshi, Punjabi and Indian, Tamil and Indian or Sri Lankan, and Pashtun and Pakistani or Afghan are retained as distinct ethnic and national descent labels with overlapping membership. Each value sits in one world region (the local facet region), the way the chooser is browsed: a region is where a person looks for a descent, never its coloring, which stays with the value's group. Values also read before woman or man. Tier is by size: typical for a people of about 15 million or more, plausible for a smaller one, so with no place a small people is drawn about a third as often as a large one in its region. With no place, each world region gets its share of the draws (shares.region: about the square root of its population, damped so large regions don't crowd out the rest), split among its heritages by tier, so how many values a region lists is not its weight. White American, White Canadian, White Australian and White New Zealander are the settler majorities of those countries, named as residents name them, in place of their European ancestries. Mixed descent is left to explicit composition rather than enumerating pairs.",
+  "facets": [],
+  "closed": true,
+  "local_facets": {
+    "region": [
+      "East Asia",
+      "Southeast Asia",
+      "South Asia",
+      "Central Asia",
+      "Middle East and North Africa",
+      "Sub-Saharan Africa",
+      "Europe",
+      "North America",
+      "Latin America and the Caribbean",
+      "Oceania"
+    ]
+  },
+  "browse": "region",
+  "shares": {
+    "region": {
+      "South Asia": 0.16,
+      "East Asia": 0.15,
+      "Sub-Saharan Africa": 0.13,
+      "Europe": 0.11,
+      "Southeast Asia": 0.10,
+      "Latin America and the Caribbean": 0.10,
+      "Middle East and North Africa": 0.09,
+      "North America": 0.08,
+      "Central Asia": 0.04,
+      "Oceania": 0.04
+    }
+  },
+  "groups": {
+    "east_asian": {
+      "about": "Korean, Japanese, Chinese, Taiwanese.",
+      "tags": {
+        "skin_family": [
+          "fair",
+          "light",
+          "medium"
+        ],
+        "eye_family": [
+          "brown"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown"
+        ],
+        "texture": [
+          "straight",
+          "wavy"
+        ]
+      }
+    },
+    "mongolian_tibetan": {
+      "about": "Mongolian and Tibetan.",
+      "tags": {
+        "skin_family": [
+          "light",
+          "medium"
+        ],
+        "eye_family": [
+          "brown"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown"
+        ],
+        "texture": [
+          "straight",
+          "wavy"
+        ]
+      }
+    },
+    "central_asian": {
+      "about": "Kazakh, Uzbek, Kyrgyz, Turkmen: mostly brown eyes, hazel sometimes.",
+      "tags": {
+        "skin_family": [
+          "fair",
+          "light",
+          "medium"
+        ],
+        "eye_family": [
+          "brown"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown"
+        ],
+        "texture": [
+          "straight",
+          "wavy"
+        ]
+      },
+      "less_common": {
+        "eye_family": [
+          "hazel"
+        ]
+      }
+    },
+    "afghan": {
+      "about": "Afghan, Pashtun, Tajik: mostly brown or hazel eyes, light eyes sometimes.",
+      "tags": {
+        "skin_family": [
+          "fair",
+          "light",
+          "medium"
+        ],
+        "eye_family": [
+          "brown",
+          "hazel"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown",
+          "brown"
+        ],
+        "texture": [
+          "straight",
+          "wavy",
+          "curly"
+        ]
+      },
+      "less_common": {
+        "eye_family": [
+          "light"
+        ]
+      }
+    },
+    "caucasus_anatolia": {
+      "about": "Armenian, Georgian, Kurdish: mostly brown or hazel eyes, light eyes sometimes.",
+      "tags": {
+        "skin_family": [
+          "fair",
+          "light",
+          "medium"
+        ],
+        "eye_family": [
+          "brown",
+          "hazel"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown",
+          "brown"
+        ],
+        "texture": [
+          "straight",
+          "wavy",
+          "curly"
+        ]
+      },
+      "less_common": {
+        "eye_family": [
+          "light"
+        ]
+      }
+    },
+    "southern_european": {
+      "about": "Italian, Spanish, Portuguese, Greek, Romanian: mostly brown or hazel eyes, light eyes sometimes.",
+      "tags": {
+        "skin_family": [
+          "fair",
+          "light",
+          "medium"
+        ],
+        "eye_family": [
+          "brown",
+          "hazel"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown",
+          "brown"
+        ],
+        "texture": [
+          "straight",
+          "wavy",
+          "curly"
+        ]
+      },
+      "less_common": {
+        "eye_family": [
+          "light"
+        ]
+      }
+    },
+    "southeast_asian": {
+      "about": "Vietnamese, Thai, Cambodian, Lao, Burmese, Filipino, Indonesian, Malay.",
+      "tags": {
+        "skin_family": [
+          "light",
+          "medium",
+          "brown"
+        ],
+        "eye_family": [
+          "brown"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown"
+        ],
+        "texture": [
+          "straight",
+          "wavy"
+        ]
+      }
+    },
+    "nepali": {
+      "about": "Nepali.",
+      "tags": {
+        "skin_family": [
+          "light",
+          "medium",
+          "brown"
+        ],
+        "eye_family": [
+          "brown"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown"
+        ],
+        "texture": [
+          "straight",
+          "wavy"
+        ]
+      }
+    },
+    "central_andean_american": {
+      "about": "Guatemalan, Salvadoran, Ecuadorian, Peruvian, Bolivian.",
+      "tags": {
+        "skin_family": [
+          "light",
+          "medium",
+          "brown"
+        ],
+        "eye_family": [
+          "brown"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown"
+        ],
+        "texture": [
+          "straight",
+          "wavy"
+        ]
+      }
+    },
+    "native_american": {
+      "about": "Native American nations: Navajo, Cherokee.",
+      "tags": {
+        "skin_family": [
+          "light",
+          "medium",
+          "brown"
+        ],
+        "eye_family": [
+          "brown"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown"
+        ],
+        "texture": [
+          "straight",
+          "wavy"
+        ]
+      }
+    },
+    "indian": {
+      "about": "Indian.",
+      "tags": {
+        "skin_family": [
+          "light",
+          "medium",
+          "brown",
+          "deep"
+        ],
+        "eye_family": [
+          "brown",
+          "hazel"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown"
+        ],
+        "texture": [
+          "straight",
+          "wavy",
+          "curly"
+        ]
+      }
+    },
+    "pakistani_punjabi": {
+      "about": "Pakistani, Punjabi.",
+      "tags": {
+        "skin_family": [
+          "light",
+          "medium",
+          "brown"
+        ],
+        "eye_family": [
+          "brown",
+          "hazel"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown"
+        ],
+        "texture": [
+          "straight",
+          "wavy",
+          "curly"
+        ]
+      }
+    },
+    "arabian_peninsula": {
+      "about": "Saudi, Yemeni.",
+      "tags": {
+        "skin_family": [
+          "light",
+          "medium",
+          "brown"
+        ],
+        "eye_family": [
+          "brown",
+          "hazel"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown"
+        ],
+        "texture": [
+          "straight",
+          "wavy",
+          "curly"
+        ]
+      }
+    },
+    "bengali_south_indian": {
+      "about": "Bangladeshi, Bengali, Sri Lankan, Tamil.",
+      "tags": {
+        "skin_family": [
+          "medium",
+          "brown",
+          "deep"
+        ],
+        "eye_family": [
+          "brown"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown"
+        ],
+        "texture": [
+          "straight",
+          "wavy",
+          "curly"
+        ]
+      }
+    },
+    "middle_eastern": {
+      "about": "Iranian, Turkish, Lebanese, Iraqi, Syrian, Palestinian, Mizrahi Jewish.",
+      "tags": {
+        "skin_family": [
+          "fair",
+          "light",
+          "medium"
+        ],
+        "eye_family": [
+          "brown",
+          "hazel"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown",
+          "brown"
+        ],
+        "texture": [
+          "straight",
+          "wavy",
+          "curly"
+        ]
+      }
+    },
+    "west_central_east_african": {
+      "about": "Nigerian, Ghanaian, Senegalese, Kenyan, Ugandan, Tanzanian, Congolese, Angolan, Zimbabwean.",
+      "tags": {
+        "skin_family": [
+          "brown",
+          "deep"
+        ],
+        "eye_family": [
+          "brown"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown"
+        ],
+        "texture": [
+          "curly",
+          "coily"
+        ]
+      }
+    },
+    "melanesian": {
+      "about": "Fijian, Papua New Guinean.",
+      "tags": {
+        "skin_family": [
+          "brown",
+          "deep"
+        ],
+        "eye_family": [
+          "brown"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown"
+        ],
+        "texture": [
+          "curly",
+          "coily"
+        ]
+      }
+    },
+    "horn_of_africa": {
+      "about": "Ethiopian, Eritrean, Somali, Sudanese, Ethiopian Jewish.",
+      "tags": {
+        "skin_family": [
+          "brown",
+          "deep"
+        ],
+        "eye_family": [
+          "brown"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown"
+        ],
+        "texture": [
+          "wavy",
+          "curly",
+          "coily"
+        ]
+      }
+    },
+    "south_african": {
+      "about": "South African. A deliberately wide setting: a genuinely mixed population, so the word favors every coloring and steers none.",
+      "tags": {
+        "skin_family": [
+          "fair",
+          "light",
+          "medium",
+          "brown",
+          "deep"
+        ],
+        "eye_family": [
+          "brown",
+          "hazel",
+          "light"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown",
+          "brown",
+          "blonde",
+          "red"
+        ],
+        "texture": [
+          "straight",
+          "wavy",
+          "curly",
+          "coily"
+        ]
+      }
+    },
+    "brazilian": {
+      "about": "Brazilian. A deliberately wide setting: a genuinely mixed population, so the word favors every coloring and steers none.",
+      "tags": {
+        "skin_family": [
+          "fair",
+          "light",
+          "medium",
+          "brown",
+          "deep"
+        ],
+        "eye_family": [
+          "brown",
+          "hazel",
+          "light"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown",
+          "brown",
+          "blonde",
+          "red"
+        ],
+        "texture": [
+          "straight",
+          "wavy",
+          "curly",
+          "coily"
+        ]
+      }
+    },
+    "north_african": {
+      "about": "Moroccan, Algerian, Tunisian, Libyan, Egyptian.",
+      "tags": {
+        "skin_family": [
+          "light",
+          "medium",
+          "brown"
+        ],
+        "eye_family": [
+          "brown",
+          "hazel"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown",
+          "brown"
+        ],
+        "texture": [
+          "straight",
+          "wavy",
+          "curly"
+        ]
+      }
+    },
+    "irish_scottish_welsh": {
+      "about": "Irish, Scottish, Welsh: mostly light or hazel eyes, brown sometimes; red hair more common than anywhere else, beside dark and mid brown, blonde sometimes.",
+      "tags": {
+        "skin_family": [
+          "fair",
+          "light"
+        ],
+        "eye_family": [
+          "hazel",
+          "light"
+        ],
+        "hair_family": [
+          "dark_brown",
+          "brown",
+          "red"
+        ],
+        "texture": [
+          "straight",
+          "wavy",
+          "curly"
+        ]
+      },
+      "less_common": {
+        "eye_family": [
+          "brown"
+        ],
+        "hair_family": [
+          "blonde"
+        ]
+      }
+    },
+    "english": {
+      "about": "English: mostly light or hazel eyes, brown sometimes; brown or blonde hair, red sometimes.",
+      "tags": {
+        "skin_family": [
+          "fair",
+          "light"
+        ],
+        "eye_family": [
+          "hazel",
+          "light"
+        ],
+        "hair_family": [
+          "dark_brown",
+          "brown",
+          "blonde"
+        ],
+        "texture": [
+          "straight",
+          "wavy",
+          "curly"
+        ]
+      },
+      "less_common": {
+        "eye_family": [
+          "brown"
+        ],
+        "hair_family": [
+          "red"
+        ]
+      }
+    },
+    "french": {
+      "about": "French: brown and light eyes about equally common (between southern and northern Europe).",
+      "tags": {
+        "skin_family": [
+          "fair",
+          "light",
+          "medium"
+        ],
+        "eye_family": [
+          "brown",
+          "hazel",
+          "light"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown",
+          "brown",
+          "blonde"
+        ],
+        "texture": [
+          "straight",
+          "wavy",
+          "curly"
+        ]
+      }
+    },
+    "southern_cone": {
+      "about": "Chilean, Argentinian, Uruguayan: mostly brown or hazel eyes, light eyes sometimes; dark to mid brown hair, blonde sometimes.",
+      "tags": {
+        "skin_family": [
+          "fair",
+          "light",
+          "medium"
+        ],
+        "eye_family": [
+          "brown",
+          "hazel"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown",
+          "brown"
+        ],
+        "texture": [
+          "straight",
+          "wavy",
+          "curly"
+        ]
+      },
+      "less_common": {
+        "eye_family": [
+          "light"
+        ],
+        "hair_family": [
+          "blonde"
+        ]
+      }
+    },
+    "german_dutch": {
+      "about": "German, Dutch: mostly light or hazel eyes, brown sometimes; blonde to dark brown hair.",
+      "tags": {
+        "skin_family": [
+          "fair",
+          "light"
+        ],
+        "eye_family": [
+          "hazel",
+          "light"
+        ],
+        "hair_family": [
+          "dark_brown",
+          "brown",
+          "blonde"
+        ],
+        "texture": [
+          "straight",
+          "wavy",
+          "curly"
+        ]
+      },
+      "less_common": {
+        "eye_family": [
+          "brown"
+        ]
+      }
+    },
+    "east_slavic_polish": {
+      "about": "Polish, Ukrainian, Russian: mostly light or hazel eyes, brown sometimes; blonde to dark brown hair.",
+      "tags": {
+        "skin_family": [
+          "fair",
+          "light"
+        ],
+        "eye_family": [
+          "hazel",
+          "light"
+        ],
+        "hair_family": [
+          "dark_brown",
+          "brown",
+          "blonde"
+        ],
+        "texture": [
+          "straight",
+          "wavy",
+          "curly"
+        ]
+      },
+      "less_common": {
+        "eye_family": [
+          "brown"
+        ]
+      }
+    },
+    "nordic": {
+      "about": "Swedish, Norwegian, Danish, Finnish: mostly light eyes, brown or hazel sometimes; blonde hair most common, then light and mid brown, dark brown sometimes.",
+      "tags": {
+        "skin_family": [
+          "fair",
+          "light"
+        ],
+        "eye_family": [
+          "light"
+        ],
+        "hair_family": [
+          "brown",
+          "blonde"
+        ],
+        "texture": [
+          "straight",
+          "wavy",
+          "curly"
+        ]
+      },
+      "less_common": {
+        "eye_family": [
+          "brown",
+          "hazel"
+        ],
+        "hair_family": [
+          "dark_brown"
+        ]
+      }
+    },
+    "african_american": {
+      "about": "African American.",
+      "tags": {
+        "skin_family": [
+          "light",
+          "medium",
+          "brown",
+          "deep"
+        ],
+        "eye_family": [
+          "brown",
+          "hazel"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown"
+        ],
+        "texture": [
+          "wavy",
+          "curly",
+          "coily"
+        ]
+      }
+    },
+    "mexican": {
+      "about": "Mexican.",
+      "tags": {
+        "skin_family": [
+          "fair",
+          "light",
+          "medium",
+          "brown"
+        ],
+        "eye_family": [
+          "brown",
+          "hazel"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown",
+          "brown"
+        ],
+        "texture": [
+          "straight",
+          "wavy",
+          "curly"
+        ]
+      }
+    },
+    "jamaican_haitian": {
+      "about": "Jamaican, Haitian.",
+      "tags": {
+        "skin_family": [
+          "medium",
+          "brown",
+          "deep"
+        ],
+        "eye_family": [
+          "brown"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown"
+        ],
+        "texture": [
+          "curly",
+          "coily"
+        ]
+      }
+    },
+    "hispanic_caribbean": {
+      "about": "Cuban, Dominican, Puerto Rican.",
+      "tags": {
+        "skin_family": [
+          "fair",
+          "light",
+          "medium",
+          "brown",
+          "deep"
+        ],
+        "eye_family": [
+          "brown",
+          "hazel"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown",
+          "brown"
+        ],
+        "texture": [
+          "straight",
+          "wavy",
+          "curly",
+          "coily"
+        ]
+      }
+    },
+    "colombian_venezuelan": {
+      "about": "Colombian, Venezuelan.",
+      "tags": {
+        "skin_family": [
+          "fair",
+          "light",
+          "medium",
+          "brown"
+        ],
+        "eye_family": [
+          "brown",
+          "hazel"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown",
+          "brown"
+        ],
+        "texture": [
+          "straight",
+          "wavy",
+          "curly",
+          "coily"
+        ]
+      }
+    },
+    "polynesian": {
+      "about": "Māori, Native Hawaiian, Samoan, Tongan.",
+      "tags": {
+        "skin_family": [
+          "medium",
+          "brown"
+        ],
+        "eye_family": [
+          "brown"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown"
+        ],
+        "texture": [
+          "straight",
+          "wavy",
+          "curly"
+        ]
+      }
+    },
+    "aboriginal_australian": {
+      "about": "Aboriginal Australian.",
+      "tags": {
+        "skin_family": [
+          "brown",
+          "deep"
+        ],
+        "eye_family": [
+          "brown"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown",
+          "brown"
+        ],
+        "texture": [
+          "wavy",
+          "curly"
+        ]
+      }
+    },
+    "inuit": {
+      "about": "Inuit.",
+      "tags": {
+        "skin_family": [
+          "light",
+          "medium"
+        ],
+        "eye_family": [
+          "brown"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown"
+        ],
+        "texture": [
+          "straight"
+        ]
+      }
+    },
+    "white_north_american": {
+      "about": "White American, White Canadian: North Americans of mixed European descent: brown, hazel and light eyes all common; dark brown to blonde hair, black or red sometimes.",
+      "tags": {
+        "skin_family": [
+          "fair",
+          "light"
+        ],
+        "eye_family": [
+          "brown",
+          "hazel",
+          "light"
+        ],
+        "hair_family": [
+          "dark_brown",
+          "brown",
+          "blonde"
+        ],
+        "texture": [
+          "straight",
+          "wavy",
+          "curly"
+        ]
+      },
+      "less_common": {
+        "hair_family": [
+          "black",
+          "red"
+        ]
+      }
+    },
+    "white_australasian": {
+      "about": "White Australian, White New Zealander: Australians and New Zealanders of mostly British and Irish descent: mostly light or hazel eyes, brown sometimes; dark brown to blonde hair, red sometimes.",
+      "tags": {
+        "skin_family": [
+          "fair",
+          "light"
+        ],
+        "eye_family": [
+          "hazel",
+          "light"
+        ],
+        "hair_family": [
+          "dark_brown",
+          "brown",
+          "blonde"
+        ],
+        "texture": [
+          "straight",
+          "wavy",
+          "curly"
+        ]
+      },
+      "less_common": {
+        "eye_family": [
+          "brown"
+        ],
+        "hair_family": [
+          "red",
+          "black"
+        ]
+      }
+    },
+    "ashkenazi_jewish": {
+      "about": "Ashkenazi Jewish: mostly brown or hazel eyes, light eyes sometimes; dark brown to black hair, often wavy or curly, red or blonde sometimes.",
+      "tags": {
+        "skin_family": [
+          "fair",
+          "light"
+        ],
+        "eye_family": [
+          "brown",
+          "hazel"
+        ],
+        "hair_family": [
+          "black",
+          "dark_brown",
+          "brown"
+        ],
+        "texture": [
+          "straight",
+          "wavy",
+          "curly"
+        ]
+      },
+      "less_common": {
+        "eye_family": [
+          "light"
+        ],
+        "hair_family": [
+          "red",
+          "blonde"
+        ]
+      }
+    }
+  },
+  "values": [
+    {
+      "text": "Korean",
+      "tier": "typical",
+      "group": "east_asian",
+      "tags": {
+        "region": [
+          "East Asia"
+        ]
+      }
+    },
+    {
+      "text": "Japanese",
+      "tier": "typical",
+      "group": "east_asian",
+      "tags": {
+        "region": [
+          "East Asia"
+        ]
+      }
+    },
+    {
+      "text": "Chinese",
+      "tier": "typical",
+      "group": "east_asian",
+      "tags": {
+        "region": [
+          "East Asia"
+        ]
+      }
+    },
+    {
+      "text": "Taiwanese",
+      "tier": "typical",
+      "group": "east_asian",
+      "tags": {
+        "region": [
+          "East Asia"
+        ]
+      }
+    },
+    {
+      "text": "Mongolian",
+      "tier": "plausible",
+      "group": "mongolian_tibetan",
+      "tags": {
+        "region": [
+          "East Asia"
+        ]
+      }
+    },
+    {
+      "text": "Tibetan",
+      "tier": "plausible",
+      "group": "mongolian_tibetan",
+      "tags": {
+        "region": [
+          "East Asia"
+        ]
+      }
+    },
+    {
+      "text": "Kazakh",
+      "tier": "typical",
+      "group": "central_asian",
+      "tags": {
+        "region": [
+          "Central Asia"
+        ]
+      }
+    },
+    {
+      "text": "Uzbek",
+      "tier": "typical",
+      "group": "central_asian",
+      "tags": {
+        "region": [
+          "Central Asia"
+        ]
+      }
+    },
+    {
+      "text": "Tajik",
+      "tier": "typical",
+      "group": "afghan",
+      "tags": {
+        "region": [
+          "Central Asia"
+        ]
+      }
+    },
+    {
+      "text": "Kyrgyz",
+      "tier": "plausible",
+      "group": "central_asian",
+      "tags": {
+        "region": [
+          "Central Asia"
+        ]
+      }
+    },
+    {
+      "text": "Turkmen",
+      "tier": "plausible",
+      "group": "central_asian",
+      "tags": {
+        "region": [
+          "Central Asia"
+        ]
+      }
+    },
+    {
+      "text": "Vietnamese",
+      "tier": "typical",
+      "group": "southeast_asian",
+      "tags": {
+        "region": [
+          "Southeast Asia"
+        ]
+      }
+    },
+    {
+      "text": "Thai",
+      "tier": "typical",
+      "group": "southeast_asian",
+      "tags": {
+        "region": [
+          "Southeast Asia"
+        ]
+      }
+    },
+    {
+      "text": "Cambodian",
+      "tier": "typical",
+      "group": "southeast_asian",
+      "tags": {
+        "region": [
+          "Southeast Asia"
+        ]
+      }
+    },
+    {
+      "text": "Lao",
+      "tier": "plausible",
+      "group": "southeast_asian",
+      "tags": {
+        "region": [
+          "Southeast Asia"
+        ]
+      }
+    },
+    {
+      "text": "Burmese",
+      "tier": "typical",
+      "group": "southeast_asian",
+      "tags": {
+        "region": [
+          "Southeast Asia"
+        ]
+      }
+    },
+    {
+      "text": "Filipino",
+      "tier": "typical",
+      "group": "southeast_asian",
+      "tags": {
+        "region": [
+          "Southeast Asia"
+        ]
+      }
+    },
+    {
+      "text": "Indonesian",
+      "tier": "typical",
+      "group": "southeast_asian",
+      "tags": {
+        "region": [
+          "Southeast Asia"
+        ]
+      }
+    },
+    {
+      "text": "Malay",
+      "tier": "typical",
+      "group": "southeast_asian",
+      "tags": {
+        "region": [
+          "Southeast Asia"
+        ]
+      }
+    },
+    {
+      "text": "Indian",
+      "tier": "typical",
+      "group": "indian",
+      "tags": {
+        "region": [
+          "South Asia"
+        ]
+      }
+    },
+    {
+      "text": "Pakistani",
+      "tier": "typical",
+      "group": "pakistani_punjabi",
+      "tags": {
+        "region": [
+          "South Asia"
+        ]
+      }
+    },
+    {
+      "text": "Bangladeshi",
+      "tier": "typical",
+      "group": "bengali_south_indian",
+      "tags": {
+        "region": [
+          "South Asia"
+        ]
+      }
+    },
+    {
+      "text": "Sri Lankan",
+      "tier": "typical",
+      "group": "bengali_south_indian",
+      "tags": {
+        "region": [
+          "South Asia"
+        ]
+      }
+    },
+    {
+      "text": "Nepali",
+      "tier": "typical",
+      "group": "nepali",
+      "tags": {
+        "region": [
+          "South Asia"
+        ]
+      }
+    },
+    {
+      "text": "Punjabi",
+      "tier": "typical",
+      "group": "pakistani_punjabi",
+      "tags": {
+        "region": [
+          "South Asia"
+        ]
+      }
+    },
+    {
+      "text": "Tamil",
+      "tier": "typical",
+      "group": "bengali_south_indian",
+      "tags": {
+        "region": [
+          "South Asia"
+        ]
+      }
+    },
+    {
+      "text": "Bengali",
+      "tier": "typical",
+      "group": "bengali_south_indian",
+      "tags": {
+        "region": [
+          "South Asia"
+        ]
+      }
+    },
+    {
+      "text": "Pashtun",
+      "tier": "typical",
+      "group": "afghan",
+      "tags": {
+        "region": [
+          "South Asia"
+        ]
+      }
+    },
+    {
+      "text": "Afghan",
+      "tier": "typical",
+      "group": "afghan",
+      "tags": {
+        "region": [
+          "South Asia"
+        ]
+      }
+    },
+    {
+      "text": "Iranian",
+      "tier": "typical",
+      "group": "middle_eastern",
+      "tags": {
+        "region": [
+          "Middle East and North Africa"
+        ]
+      }
+    },
+    {
+      "text": "Kurdish",
+      "tier": "typical",
+      "group": "caucasus_anatolia",
+      "tags": {
+        "region": [
+          "Middle East and North Africa"
+        ]
+      }
+    },
+    {
+      "text": "Turkish",
+      "tier": "typical",
+      "group": "middle_eastern",
+      "tags": {
+        "region": [
+          "Middle East and North Africa"
+        ]
+      }
+    },
+    {
+      "text": "Armenian",
+      "tier": "plausible",
+      "group": "caucasus_anatolia",
+      "tags": {
+        "region": [
+          "Middle East and North Africa"
+        ]
+      }
+    },
+    {
+      "text": "Georgian",
+      "tier": "plausible",
+      "group": "caucasus_anatolia",
+      "tags": {
+        "region": [
+          "Middle East and North Africa"
+        ]
+      }
+    },
+    {
+      "text": "Lebanese",
+      "tier": "plausible",
+      "group": "middle_eastern",
+      "tags": {
+        "region": [
+          "Middle East and North Africa"
+        ]
+      }
+    },
+    {
+      "text": "Iraqi",
+      "tier": "typical",
+      "group": "middle_eastern",
+      "tags": {
+        "region": [
+          "Middle East and North Africa"
+        ]
+      }
+    },
+    {
+      "text": "Syrian",
+      "tier": "typical",
+      "group": "middle_eastern",
+      "tags": {
+        "region": [
+          "Middle East and North Africa"
+        ]
+      }
+    },
+    {
+      "text": "Palestinian",
+      "tier": "plausible",
+      "group": "middle_eastern",
+      "tags": {
+        "region": [
+          "Middle East and North Africa"
+        ]
+      }
+    },
+    {
+      "text": "Mizrahi Jewish",
+      "tier": "plausible",
+      "group": "middle_eastern",
+      "tags": {
+        "region": [
+          "Middle East and North Africa"
+        ]
+      }
+    },
+    {
+      "text": "Saudi",
+      "tier": "typical",
+      "group": "arabian_peninsula",
+      "tags": {
+        "region": [
+          "Middle East and North Africa"
+        ]
+      }
+    },
+    {
+      "text": "Yemeni",
+      "tier": "typical",
+      "group": "arabian_peninsula",
+      "tags": {
+        "region": [
+          "Middle East and North Africa"
+        ]
+      }
+    },
+    {
+      "text": "Nigerian",
+      "tier": "typical",
+      "group": "west_central_east_african",
+      "tags": {
+        "region": [
+          "Sub-Saharan Africa"
+        ]
+      }
+    },
+    {
+      "text": "Ghanaian",
+      "tier": "typical",
+      "group": "west_central_east_african",
+      "tags": {
+        "region": [
+          "Sub-Saharan Africa"
+        ]
+      }
+    },
+    {
+      "text": "Senegalese",
+      "tier": "typical",
+      "group": "west_central_east_african",
+      "tags": {
+        "region": [
+          "Sub-Saharan Africa"
+        ]
+      }
+    },
+    {
+      "text": "Ethiopian",
+      "tier": "typical",
+      "group": "horn_of_africa",
+      "tags": {
+        "region": [
+          "Sub-Saharan Africa"
+        ]
+      }
+    },
+    {
+      "text": "Eritrean",
+      "tier": "plausible",
+      "group": "horn_of_africa",
+      "tags": {
+        "region": [
+          "Sub-Saharan Africa"
+        ]
+      }
+    },
+    {
+      "text": "Ethiopian Jewish",
+      "tier": "plausible",
+      "group": "horn_of_africa",
+      "tags": {
+        "region": [
+          "Sub-Saharan Africa"
+        ]
+      }
+    },
+    {
+      "text": "Somali",
+      "tier": "typical",
+      "group": "horn_of_africa",
+      "tags": {
+        "region": [
+          "Sub-Saharan Africa"
+        ]
+      }
+    },
+    {
+      "text": "Sudanese",
+      "tier": "typical",
+      "group": "horn_of_africa",
+      "tags": {
+        "region": [
+          "Sub-Saharan Africa"
+        ]
+      }
+    },
+    {
+      "text": "Kenyan",
+      "tier": "typical",
+      "group": "west_central_east_african",
+      "tags": {
+        "region": [
+          "Sub-Saharan Africa"
+        ]
+      }
+    },
+    {
+      "text": "Ugandan",
+      "tier": "typical",
+      "group": "west_central_east_african",
+      "tags": {
+        "region": [
+          "Sub-Saharan Africa"
+        ]
+      }
+    },
+    {
+      "text": "Tanzanian",
+      "tier": "typical",
+      "group": "west_central_east_african",
+      "tags": {
+        "region": [
+          "Sub-Saharan Africa"
+        ]
+      }
+    },
+    {
+      "text": "Congolese",
+      "tier": "typical",
+      "group": "west_central_east_african",
+      "tags": {
+        "region": [
+          "Sub-Saharan Africa"
+        ]
+      }
+    },
+    {
+      "text": "Angolan",
+      "tier": "typical",
+      "group": "west_central_east_african",
+      "tags": {
+        "region": [
+          "Sub-Saharan Africa"
+        ]
+      }
+    },
+    {
+      "text": "Zimbabwean",
+      "tier": "typical",
+      "group": "west_central_east_african",
+      "tags": {
+        "region": [
+          "Sub-Saharan Africa"
+        ]
+      }
+    },
+    {
+      "text": "South African",
+      "tier": "typical",
+      "group": "south_african",
+      "tags": {
+        "region": [
+          "Sub-Saharan Africa"
+        ]
+      }
+    },
+    {
+      "text": "Moroccan",
+      "tier": "typical",
+      "group": "north_african",
+      "tags": {
+        "region": [
+          "Middle East and North Africa"
+        ]
+      }
+    },
+    {
+      "text": "Algerian",
+      "tier": "typical",
+      "group": "north_african",
+      "tags": {
+        "region": [
+          "Middle East and North Africa"
+        ]
+      }
+    },
+    {
+      "text": "Tunisian",
+      "tier": "plausible",
+      "group": "north_african",
+      "tags": {
+        "region": [
+          "Middle East and North Africa"
+        ]
+      }
+    },
+    {
+      "text": "Libyan",
+      "tier": "plausible",
+      "group": "north_african",
+      "tags": {
+        "region": [
+          "Middle East and North Africa"
+        ]
+      }
+    },
+    {
+      "text": "Egyptian",
+      "tier": "typical",
+      "group": "north_african",
+      "tags": {
+        "region": [
+          "Middle East and North Africa"
+        ]
+      }
+    },
+    {
+      "text": "Irish",
+      "tier": "plausible",
+      "group": "irish_scottish_welsh",
+      "tags": {
+        "region": [
+          "Europe"
+        ]
+      }
+    },
+    {
+      "text": "Scottish",
+      "tier": "plausible",
+      "group": "irish_scottish_welsh",
+      "tags": {
+        "region": [
+          "Europe"
+        ]
+      }
+    },
+    {
+      "text": "Welsh",
+      "tier": "plausible",
+      "group": "irish_scottish_welsh",
+      "tags": {
+        "region": [
+          "Europe"
+        ]
+      }
+    },
+    {
+      "text": "English",
+      "tier": "typical",
+      "group": "english",
+      "tags": {
+        "region": [
+          "Europe"
+        ]
+      }
+    },
+    {
+      "text": "French",
+      "tier": "typical",
+      "group": "french",
+      "tags": {
+        "region": [
+          "Europe"
+        ]
+      }
+    },
+    {
+      "text": "German",
+      "tier": "typical",
+      "group": "german_dutch",
+      "tags": {
+        "region": [
+          "Europe"
+        ]
+      }
+    },
+    {
+      "text": "Dutch",
+      "tier": "typical",
+      "group": "german_dutch",
+      "tags": {
+        "region": [
+          "Europe"
+        ]
+      }
+    },
+    {
+      "text": "Polish",
+      "tier": "typical",
+      "group": "east_slavic_polish",
+      "tags": {
+        "region": [
+          "Europe"
+        ]
+      }
+    },
+    {
+      "text": "Romanian",
+      "tier": "typical",
+      "group": "southern_european",
+      "tags": {
+        "region": [
+          "Europe"
+        ]
+      }
+    },
+    {
+      "text": "Ukrainian",
+      "tier": "typical",
+      "group": "east_slavic_polish",
+      "tags": {
+        "region": [
+          "Europe"
+        ]
+      }
+    },
+    {
+      "text": "Russian",
+      "tier": "typical",
+      "group": "east_slavic_polish",
+      "tags": {
+        "region": [
+          "Europe"
+        ]
+      }
+    },
+    {
+      "text": "Italian",
+      "tier": "typical",
+      "group": "southern_european",
+      "tags": {
+        "region": [
+          "Europe"
+        ]
+      }
+    },
+    {
+      "text": "Spanish",
+      "tier": "typical",
+      "group": "southern_european",
+      "tags": {
+        "region": [
+          "Europe"
+        ]
+      }
+    },
+    {
+      "text": "Portuguese",
+      "tier": "plausible",
+      "group": "southern_european",
+      "tags": {
+        "region": [
+          "Europe"
+        ]
+      }
+    },
+    {
+      "text": "Greek",
+      "tier": "plausible",
+      "group": "southern_european",
+      "tags": {
+        "region": [
+          "Europe"
+        ]
+      }
+    },
+    {
+      "text": "Swedish",
+      "tier": "plausible",
+      "group": "nordic",
+      "tags": {
+        "region": [
+          "Europe"
+        ]
+      }
+    },
+    {
+      "text": "Norwegian",
+      "tier": "plausible",
+      "group": "nordic",
+      "tags": {
+        "region": [
+          "Europe"
+        ]
+      }
+    },
+    {
+      "text": "Danish",
+      "tier": "plausible",
+      "group": "nordic",
+      "tags": {
+        "region": [
+          "Europe"
+        ]
+      }
+    },
+    {
+      "text": "Finnish",
+      "tier": "plausible",
+      "group": "nordic",
+      "tags": {
+        "region": [
+          "Europe"
+        ]
+      }
+    },
+    {
+      "text": "Ashkenazi Jewish",
+      "tier": "plausible",
+      "group": "ashkenazi_jewish",
+      "tags": {
+        "region": [
+          "Europe"
+        ]
+      }
+    },
+    {
+      "text": "African American",
+      "tier": "typical",
+      "group": "african_american",
+      "tags": {
+        "region": [
+          "North America"
+        ]
+      }
+    },
+    {
+      "text": "White American",
+      "tier": "typical",
+      "group": "white_north_american",
+      "tags": {
+        "region": [
+          "North America"
+        ]
+      }
+    },
+    {
+      "text": "White Canadian",
+      "tier": "typical",
+      "group": "white_north_american",
+      "tags": {
+        "region": [
+          "North America"
+        ]
+      }
+    },
+    {
+      "text": "Mexican",
+      "tier": "typical",
+      "group": "mexican",
+      "tags": {
+        "region": [
+          "Latin America and the Caribbean"
+        ]
+      }
+    },
+    {
+      "text": "Guatemalan",
+      "tier": "typical",
+      "group": "central_andean_american",
+      "tags": {
+        "region": [
+          "Latin America and the Caribbean"
+        ]
+      }
+    },
+    {
+      "text": "Salvadoran",
+      "tier": "plausible",
+      "group": "central_andean_american",
+      "tags": {
+        "region": [
+          "Latin America and the Caribbean"
+        ]
+      }
+    },
+    {
+      "text": "Jamaican",
+      "tier": "plausible",
+      "group": "jamaican_haitian",
+      "tags": {
+        "region": [
+          "Latin America and the Caribbean"
+        ]
+      }
+    },
+    {
+      "text": "Haitian",
+      "tier": "plausible",
+      "group": "jamaican_haitian",
+      "tags": {
+        "region": [
+          "Latin America and the Caribbean"
+        ]
+      }
+    },
+    {
+      "text": "Cuban",
+      "tier": "plausible",
+      "group": "hispanic_caribbean",
+      "tags": {
+        "region": [
+          "Latin America and the Caribbean"
+        ]
+      }
+    },
+    {
+      "text": "Dominican",
+      "tier": "plausible",
+      "group": "hispanic_caribbean",
+      "tags": {
+        "region": [
+          "Latin America and the Caribbean"
+        ]
+      }
+    },
+    {
+      "text": "Puerto Rican",
+      "tier": "plausible",
+      "group": "hispanic_caribbean",
+      "tags": {
+        "region": [
+          "Latin America and the Caribbean"
+        ]
+      }
+    },
+    {
+      "text": "Brazilian",
+      "tier": "typical",
+      "group": "brazilian",
+      "tags": {
+        "region": [
+          "Latin America and the Caribbean"
+        ]
+      }
+    },
+    {
+      "text": "Colombian",
+      "tier": "typical",
+      "group": "colombian_venezuelan",
+      "tags": {
+        "region": [
+          "Latin America and the Caribbean"
+        ]
+      }
+    },
+    {
+      "text": "Venezuelan",
+      "tier": "typical",
+      "group": "colombian_venezuelan",
+      "tags": {
+        "region": [
+          "Latin America and the Caribbean"
+        ]
+      }
+    },
+    {
+      "text": "Ecuadorian",
+      "tier": "typical",
+      "group": "central_andean_american",
+      "tags": {
+        "region": [
+          "Latin America and the Caribbean"
+        ]
+      }
+    },
+    {
+      "text": "Peruvian",
+      "tier": "typical",
+      "group": "central_andean_american",
+      "tags": {
+        "region": [
+          "Latin America and the Caribbean"
+        ]
+      }
+    },
+    {
+      "text": "Bolivian",
+      "tier": "plausible",
+      "group": "central_andean_american",
+      "tags": {
+        "region": [
+          "Latin America and the Caribbean"
+        ]
+      }
+    },
+    {
+      "text": "Chilean",
+      "tier": "typical",
+      "group": "southern_cone",
+      "tags": {
+        "region": [
+          "Latin America and the Caribbean"
+        ]
+      }
+    },
+    {
+      "text": "Argentinian",
+      "tier": "typical",
+      "group": "southern_cone",
+      "tags": {
+        "region": [
+          "Latin America and the Caribbean"
+        ]
+      }
+    },
+    {
+      "text": "Uruguayan",
+      "tier": "plausible",
+      "group": "southern_cone",
+      "tags": {
+        "region": [
+          "Latin America and the Caribbean"
+        ]
+      }
+    },
+    {
+      "text": "Māori",
+      "tier": "plausible",
+      "group": "polynesian",
+      "tags": {
+        "region": [
+          "Oceania"
+        ]
+      }
+    },
+    {
+      "text": "Native Hawaiian",
+      "tier": "plausible",
+      "group": "polynesian",
+      "tags": {
+        "region": [
+          "Oceania"
+        ]
+      }
+    },
+    {
+      "text": "Samoan",
+      "tier": "plausible",
+      "group": "polynesian",
+      "tags": {
+        "region": [
+          "Oceania"
+        ]
+      }
+    },
+    {
+      "text": "Tongan",
+      "tier": "plausible",
+      "group": "polynesian",
+      "tags": {
+        "region": [
+          "Oceania"
+        ]
+      }
+    },
+    {
+      "text": "Fijian",
+      "tier": "plausible",
+      "group": "melanesian",
+      "tags": {
+        "region": [
+          "Oceania"
+        ]
+      }
+    },
+    {
+      "text": "Papua New Guinean",
+      "tier": "plausible",
+      "group": "melanesian",
+      "tags": {
+        "region": [
+          "Oceania"
+        ]
+      }
+    },
+    {
+      "text": "Aboriginal Australian",
+      "tier": "plausible",
+      "group": "aboriginal_australian",
+      "tags": {
+        "region": [
+          "Oceania"
+        ]
+      }
+    },
+    {
+      "text": "White Australian",
+      "tier": "typical",
+      "group": "white_australasian",
+      "tags": {
+        "region": [
+          "Oceania"
+        ]
+      }
+    },
+    {
+      "text": "White New Zealander",
+      "tier": "plausible",
+      "group": "white_australasian",
+      "tags": {
+        "region": [
+          "Oceania"
+        ]
+      }
+    },
+    {
+      "text": "Navajo",
+      "tier": "plausible",
+      "group": "native_american",
+      "tags": {
+        "region": [
+          "North America"
+        ]
+      }
+    },
+    {
+      "text": "Cherokee",
+      "tier": "plausible",
+      "group": "native_american",
+      "tags": {
+        "region": [
+          "North America"
+        ]
+      }
+    },
+    {
+      "text": "Inuit",
+      "tier": "plausible",
+      "group": "inuit",
+      "tags": {
+        "region": [
+          "North America"
+        ]
+      }
+    }
+  ],
+  "context": {
+    "gives": [
+      "skin_family",
+      "eye_family",
+      "hair_family",
+      "texture"
+    ],
+    "stated": true
+  }
+}

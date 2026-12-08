@@ -1,0 +1,2205 @@
+{
+  "id": "person.age_band",
+  "label": "Age",
+  "description": "A person's age in years.",
+  "pos": "adjective",
+  "frame": "a ___ person",
+  "notes": "One age in years, as an adjective before the person: “a 23-year-old woman” (“a newborn” for the first year). Covers babies, children, teens and adults, from newborn to 110. A person is drawn as an adult unless asked: the ages under 18 are opt_in, drawn only when the user's words narrow the list to them (where=) or the user picks one. Adult ages up to 59 are typical, 18 to 19 and 60 to 84 plausible, and those above unusual. Each value carries its age facet (child, teen, adult, elderly) so a context can narrow it, its life stage, and how gray hair is at that age (graying). The age ranges this list held before (“20–24-year-old”) are kept as retired values: never drawn or offered, they keep their tags so an image made with one replays exactly.",
+  "facets": [
+    "age"
+  ],
+  "closed": true,
+  "values": [
+    {
+      "text": "newborn",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "child"
+        ],
+        "life_stage": [
+          "baby"
+        ],
+        "graying": [
+          "none"
+        ]
+      },
+      "opt_in": true
+    },
+    {
+      "text": "1-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "child"
+        ],
+        "life_stage": [
+          "baby"
+        ],
+        "graying": [
+          "none"
+        ]
+      },
+      "opt_in": true
+    },
+    {
+      "text": "2-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "child"
+        ],
+        "life_stage": [
+          "baby",
+          "child"
+        ],
+        "graying": [
+          "none"
+        ]
+      },
+      "opt_in": true
+    },
+    {
+      "text": "3-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "child"
+        ],
+        "life_stage": [
+          "child"
+        ],
+        "graying": [
+          "none"
+        ]
+      },
+      "opt_in": true
+    },
+    {
+      "text": "4-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "child"
+        ],
+        "life_stage": [
+          "child"
+        ],
+        "graying": [
+          "none"
+        ]
+      },
+      "opt_in": true
+    },
+    {
+      "text": "5-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "child"
+        ],
+        "life_stage": [
+          "child"
+        ],
+        "graying": [
+          "none"
+        ]
+      },
+      "opt_in": true
+    },
+    {
+      "text": "6-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "child"
+        ],
+        "life_stage": [
+          "child"
+        ],
+        "graying": [
+          "none"
+        ]
+      },
+      "opt_in": true
+    },
+    {
+      "text": "7-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "child"
+        ],
+        "life_stage": [
+          "child"
+        ],
+        "graying": [
+          "none"
+        ]
+      },
+      "opt_in": true
+    },
+    {
+      "text": "8-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "child"
+        ],
+        "life_stage": [
+          "child"
+        ],
+        "graying": [
+          "none"
+        ]
+      },
+      "opt_in": true
+    },
+    {
+      "text": "9-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "child"
+        ],
+        "life_stage": [
+          "child"
+        ],
+        "graying": [
+          "none"
+        ]
+      },
+      "opt_in": true
+    },
+    {
+      "text": "10-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "child"
+        ],
+        "life_stage": [
+          "child"
+        ],
+        "graying": [
+          "none"
+        ]
+      },
+      "opt_in": true
+    },
+    {
+      "text": "11-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "child"
+        ],
+        "life_stage": [
+          "child"
+        ],
+        "graying": [
+          "none"
+        ]
+      },
+      "opt_in": true
+    },
+    {
+      "text": "12-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "child"
+        ],
+        "life_stage": [
+          "child"
+        ],
+        "graying": [
+          "none"
+        ]
+      },
+      "opt_in": true
+    },
+    {
+      "text": "13-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "teen"
+        ],
+        "life_stage": [
+          "teen"
+        ],
+        "graying": [
+          "none"
+        ]
+      },
+      "opt_in": true
+    },
+    {
+      "text": "14-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "teen"
+        ],
+        "life_stage": [
+          "teen"
+        ],
+        "graying": [
+          "none"
+        ]
+      },
+      "opt_in": true
+    },
+    {
+      "text": "15-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "teen"
+        ],
+        "life_stage": [
+          "teen"
+        ],
+        "graying": [
+          "none"
+        ]
+      },
+      "opt_in": true
+    },
+    {
+      "text": "16-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "teen"
+        ],
+        "life_stage": [
+          "teen"
+        ],
+        "graying": [
+          "none"
+        ]
+      },
+      "opt_in": true
+    },
+    {
+      "text": "17-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "teen"
+        ],
+        "life_stage": [
+          "teen"
+        ],
+        "graying": [
+          "none"
+        ]
+      },
+      "opt_in": true
+    },
+    {
+      "text": "18-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "teen",
+          "young adult"
+        ],
+        "graying": [
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "19-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "teen",
+          "young adult"
+        ],
+        "graying": [
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "20-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "young adult"
+        ],
+        "graying": [
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "21-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "young adult"
+        ],
+        "graying": [
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "22-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "young adult"
+        ],
+        "graying": [
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "23-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "young adult"
+        ],
+        "graying": [
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "24-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "young adult"
+        ],
+        "graying": [
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "25-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "young adult"
+        ],
+        "graying": [
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "26-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "young adult"
+        ],
+        "graying": [
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "27-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "young adult"
+        ],
+        "graying": [
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "28-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "young adult"
+        ],
+        "graying": [
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "29-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "young adult"
+        ],
+        "graying": [
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "30-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "young adult"
+        ],
+        "graying": [
+          "none"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some"
+        ]
+      }
+    },
+    {
+      "text": "31-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "young adult"
+        ],
+        "graying": [
+          "none"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some"
+        ]
+      }
+    },
+    {
+      "text": "32-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "young adult"
+        ],
+        "graying": [
+          "none"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some"
+        ]
+      }
+    },
+    {
+      "text": "33-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "young adult"
+        ],
+        "graying": [
+          "none"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some"
+        ]
+      }
+    },
+    {
+      "text": "34-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "young adult"
+        ],
+        "graying": [
+          "none"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some"
+        ]
+      }
+    },
+    {
+      "text": "35-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "young adult",
+          "middle-aged"
+        ],
+        "graying": [
+          "none"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some"
+        ]
+      }
+    },
+    {
+      "text": "36-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "young adult",
+          "middle-aged"
+        ],
+        "graying": [
+          "none"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some"
+        ]
+      }
+    },
+    {
+      "text": "37-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "young adult",
+          "middle-aged"
+        ],
+        "graying": [
+          "none"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some"
+        ]
+      }
+    },
+    {
+      "text": "38-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "young adult",
+          "middle-aged"
+        ],
+        "graying": [
+          "none"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some"
+        ]
+      }
+    },
+    {
+      "text": "39-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "young adult",
+          "middle-aged"
+        ],
+        "graying": [
+          "none"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some"
+        ]
+      }
+    },
+    {
+      "text": "40-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "middle-aged"
+        ],
+        "graying": [
+          "none",
+          "some"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "full"
+        ]
+      }
+    },
+    {
+      "text": "41-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "middle-aged"
+        ],
+        "graying": [
+          "none",
+          "some"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "full"
+        ]
+      }
+    },
+    {
+      "text": "42-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "middle-aged"
+        ],
+        "graying": [
+          "none",
+          "some"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "full"
+        ]
+      }
+    },
+    {
+      "text": "43-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "middle-aged"
+        ],
+        "graying": [
+          "none",
+          "some"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "full"
+        ]
+      }
+    },
+    {
+      "text": "44-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "middle-aged"
+        ],
+        "graying": [
+          "none",
+          "some"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "full"
+        ]
+      }
+    },
+    {
+      "text": "45-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "middle-aged"
+        ],
+        "graying": [
+          "none",
+          "some"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "full"
+        ]
+      }
+    },
+    {
+      "text": "46-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "middle-aged"
+        ],
+        "graying": [
+          "none",
+          "some"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "full"
+        ]
+      }
+    },
+    {
+      "text": "47-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "middle-aged"
+        ],
+        "graying": [
+          "none",
+          "some"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "full"
+        ]
+      }
+    },
+    {
+      "text": "48-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "middle-aged"
+        ],
+        "graying": [
+          "none",
+          "some"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "full"
+        ]
+      }
+    },
+    {
+      "text": "49-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "middle-aged"
+        ],
+        "graying": [
+          "none",
+          "some"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "full"
+        ]
+      }
+    },
+    {
+      "text": "50-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "middle-aged"
+        ],
+        "graying": [
+          "none",
+          "some",
+          "full"
+        ]
+      }
+    },
+    {
+      "text": "51-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "middle-aged"
+        ],
+        "graying": [
+          "none",
+          "some",
+          "full"
+        ]
+      }
+    },
+    {
+      "text": "52-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "middle-aged"
+        ],
+        "graying": [
+          "none",
+          "some",
+          "full"
+        ]
+      }
+    },
+    {
+      "text": "53-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "middle-aged"
+        ],
+        "graying": [
+          "none",
+          "some",
+          "full"
+        ]
+      }
+    },
+    {
+      "text": "54-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "middle-aged"
+        ],
+        "graying": [
+          "none",
+          "some",
+          "full"
+        ]
+      }
+    },
+    {
+      "text": "55-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "middle-aged",
+          "older"
+        ],
+        "graying": [
+          "none",
+          "some",
+          "full"
+        ]
+      }
+    },
+    {
+      "text": "56-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "middle-aged",
+          "older"
+        ],
+        "graying": [
+          "none",
+          "some",
+          "full"
+        ]
+      }
+    },
+    {
+      "text": "57-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "middle-aged",
+          "older"
+        ],
+        "graying": [
+          "none",
+          "some",
+          "full"
+        ]
+      }
+    },
+    {
+      "text": "58-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "middle-aged",
+          "older"
+        ],
+        "graying": [
+          "none",
+          "some",
+          "full"
+        ]
+      }
+    },
+    {
+      "text": "59-year-old",
+      "tier": "typical",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "middle-aged",
+          "older"
+        ],
+        "graying": [
+          "none",
+          "some",
+          "full"
+        ]
+      }
+    },
+    {
+      "text": "60-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "older"
+        ],
+        "graying": [
+          "some",
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "61-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "older"
+        ],
+        "graying": [
+          "some",
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "62-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "older"
+        ],
+        "graying": [
+          "some",
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "63-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "older"
+        ],
+        "graying": [
+          "some",
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "64-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "older"
+        ],
+        "graying": [
+          "some",
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "65-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "older"
+        ],
+        "graying": [
+          "some",
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "66-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "older"
+        ],
+        "graying": [
+          "some",
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "67-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "older"
+        ],
+        "graying": [
+          "some",
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "68-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "older"
+        ],
+        "graying": [
+          "some",
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "69-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "adult"
+        ],
+        "life_stage": [
+          "older"
+        ],
+        "graying": [
+          "some",
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "70-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "71-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "72-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "73-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "74-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "75-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "76-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "77-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "78-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "79-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "80-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "81-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "82-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "83-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "84-year-old",
+      "tier": "plausible",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "85-year-old",
+      "tier": "unusual",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "86-year-old",
+      "tier": "unusual",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "87-year-old",
+      "tier": "unusual",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "88-year-old",
+      "tier": "unusual",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "89-year-old",
+      "tier": "unusual",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "90-year-old",
+      "tier": "unusual",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "91-year-old",
+      "tier": "unusual",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "92-year-old",
+      "tier": "unusual",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "93-year-old",
+      "tier": "unusual",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "94-year-old",
+      "tier": "unusual",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "95-year-old",
+      "tier": "unusual",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "96-year-old",
+      "tier": "unusual",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "97-year-old",
+      "tier": "unusual",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "98-year-old",
+      "tier": "unusual",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "99-year-old",
+      "tier": "unusual",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "100-year-old",
+      "tier": "unusual",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "101-year-old",
+      "tier": "unusual",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "102-year-old",
+      "tier": "unusual",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "103-year-old",
+      "tier": "unusual",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "104-year-old",
+      "tier": "unusual",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "105-year-old",
+      "tier": "unusual",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "106-year-old",
+      "tier": "unusual",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "107-year-old",
+      "tier": "unusual",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "108-year-old",
+      "tier": "unusual",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "109-year-old",
+      "tier": "unusual",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    },
+    {
+      "text": "110-year-old",
+      "tier": "unusual",
+      "tags": {
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "life_stage": [
+          "elderly"
+        ],
+        "graying": [
+          "full"
+        ]
+      },
+      "less_common": {
+        "graying": [
+          "some",
+          "none"
+        ]
+      }
+    }
+  ],
+  "local_facets": {
+    "life_stage": [
+      "baby",
+      "child",
+      "teen",
+      "young adult",
+      "middle-aged",
+      "older",
+      "elderly"
+    ]
+  },
+  "context": {
+    "gives": [
+      "life_stage",
+      "graying"
+    ]
+  },
+  "strict": true
+}

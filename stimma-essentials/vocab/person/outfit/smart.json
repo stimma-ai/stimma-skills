@@ -1,0 +1,2765 @@
+{
+  "id": "person.outfit.smart",
+  "label": "Smart outfits",
+  "description": "Business and smart casual looks with tailored or polished everyday garments.",
+  "pos": "noun phrase",
+  "frame": "wearing ___",
+  "notes": "Complete workwear and smart casual outfits. Casual owns relaxed daily clothes; formal owns evening and ceremonial dress. Garments define presentation rather than wearer identity; excludes occupational equipment, accessories, and uniforms with insignia. Garments never imply descent or body type. Cultural garments are available in any region. Use subject-appropriate pronouns. Picks require writer compatibility with the setting and activity. Palette roles color garments as one coordinated look. Coverage describes garment extent. Historical fabrics use muted or earthy schemes.",
+  "facets": [
+    "presentation",
+    "age",
+    "era",
+    "genre",
+    "climate",
+    "formality",
+    "budget",
+    "region"
+  ],
+  "closed": false,
+  "untagged": {
+    "genre": [
+      "realistic"
+    ],
+    "era": [
+      "contemporary"
+    ]
+  },
+  "values": [
+    {
+      "text": "a {main} blazer, {accent} shirt, and {neutral} tailored pants",
+      "short": "blazer, shirt and pants",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "steampunk"
+        ],
+        "occasion": [
+          "business formal",
+          "client meeting",
+          "interview"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} wool suit with a {accent} shirt",
+      "short": "wool suit",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "steampunk"
+        ],
+        "occasion": [
+          "business formal",
+          "client meeting",
+          "interview"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} linen blazer and matching tapered pants",
+      "short": "linen blazer set",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "steampunk"
+        ],
+        "occasion": [
+          "smart casual",
+          "business casual"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {accent} silk blouse and {main} cigarette pants",
+      "short": "blouse, cigarette pants",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "business formal",
+          "client meeting"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} turtleneck and {neutral} wool dress pants",
+      "short": "turtleneck, dress pants",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "occasion": [
+          "smart casual",
+          "business casual"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} tweed blazer and {neutral} straight-leg jeans",
+      "short": "tweed blazer and jeans",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "occasion": [
+          "smart casual",
+          "business casual"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} knit polo and {neutral} tailored chinos",
+      "short": "knit polo and chinos",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "occasion": [
+          "smart casual",
+          "business casual"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {accent} Oxford shirt and {main} pleated pants",
+      "short": "Oxford, pleated pants",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "steampunk"
+        ],
+        "occasion": [
+          "smart casual",
+          "business casual"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} blouse and a {neutral} pencil skirt",
+      "short": "blouse and pencil skirt",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "business formal",
+          "client meeting"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cardigan over a {accent} shirt and {neutral} pants",
+      "short": "cardigan over shirt",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "steampunk"
+        ],
+        "occasion": [
+          "smart casual",
+          "business casual"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} pinstriped suit with a {accent} cotton shirt",
+      "short": "pinstriped suit",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "steampunk"
+        ],
+        "occasion": [
+          "business formal",
+          "client meeting",
+          "interview"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} vest over a {accent} shirt and {neutral} pants",
+      "short": "vest, shirt and pants",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "occasion": [
+          "business formal",
+          "client meeting"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {accent} jersey top and a {main} pantsuit",
+      "short": "pantsuit",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "occasion": [
+          "business formal",
+          "client meeting",
+          "interview"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} sheath dress with a cropped {accent} jacket",
+      "short": "sheath dress and jacket",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "business formal",
+          "client meeting"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} wool skirt suit with a {accent} silk blouse",
+      "short": "skirt suit",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "steampunk"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "business formal",
+          "client meeting",
+          "interview"
+        ],
+        "coverage": [
+          "full"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} collarless jacket and matching straight pants",
+      "short": "collarless jacket set",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "occasion": [
+          "business formal",
+          "client meeting",
+          "interview"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} shift dress with three-quarter sleeves",
+      "short": "shift dress",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "business formal",
+          "client meeting"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} shirt dress with a structured waist",
+      "short": "shirt dress",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "business formal",
+          "client meeting"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {accent} knit twinset and a {main} pencil skirt",
+      "short": "twinset, pencil skirt",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "smart casual",
+          "business casual"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} sweater vest over a {accent} shirt and {neutral} pants",
+      "short": "sweater vest over shirt",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "occasion": [
+          "smart casual",
+          "business casual"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {accent} turtleneck and a {main} checked midi skirt",
+      "short": "turtleneck, checked midi",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "smart casual",
+          "business casual"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} belted jumpsuit with a tailored collar",
+      "short": "belted jumpsuit",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "occasion": [
+          "smart casual",
+          "business casual"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {accent} blouse and a {main} pinafore midi dress",
+      "short": "blouse and pinafore",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "business formal",
+          "client meeting"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} linen vest and matching pleated pants",
+      "short": "linen vest set",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "occasion": [
+          "smart casual",
+          "business casual"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {accent} tunic blouse and {neutral} palazzo pants",
+      "short": "tunic blouse, palazzos",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "business formal",
+          "client meeting"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} silk kurta and {neutral} straight pants",
+      "short": "silk kurta",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "occasion": [
+          "business formal",
+          "client meeting"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "south_asian"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} band-collar jacket and matching tailored pants",
+      "short": "band-collar suit",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "occasion": [
+          "business formal",
+          "client meeting",
+          "interview"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cotton sari with a {accent} tailored blouse",
+      "short": "sari, tailored blouse",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "business formal",
+          "client meeting"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "region": [
+          "south_asian"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} salwar kameez with fine tonal embroidery",
+      "short": "tonal salwar kameez",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "business formal",
+          "client meeting"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "south_asian"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} tailored abaya over a {accent} crepe dress",
+      "short": "tailored abaya",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "business formal",
+          "client meeting"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "middle_eastern"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a crisp white kandura with structured collar and cuffs",
+      "short": "kandura",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "masculine"
+        ],
+        "occasion": [
+          "business formal",
+          "client meeting"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "middle_eastern"
+        ]
+      }
+    },
+    {
+      "text": "a {main} batik shirt and pressed {neutral} pants",
+      "short": "batik shirt",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "occasion": [
+          "smart casual",
+          "business casual"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "southeast_asian"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a short-sleeved cotton barong Tagalog and {neutral} tailored pants",
+      "short": "barong Tagalog",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "occasion": [
+          "smart casual",
+          "business casual"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "masculine"
+        ],
+        "region": [
+          "southeast_asian"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {accent} silk blouse and a tailored {main} batik skirt",
+      "short": "blouse and batik skirt",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "creative workplace",
+          "smart casual"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "region": [
+          "southeast_asian"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} embroidered guayabera and {neutral} dress pants",
+      "short": "embroidered guayabera",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "occasion": [
+          "smart casual",
+          "business casual"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "region": [
+          "latin_american"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} tang jacket and {neutral} tailored pants",
+      "short": "tang jacket",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "occasion": [
+          "business formal",
+          "client meeting"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "east_asian"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} wax-print jacket and {neutral} tailored pants",
+      "short": "wax-print jacket",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "occasion": [
+          "creative workplace",
+          "smart casual"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "african"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} kaftan with structured shoulders and matching pants",
+      "short": "structured kaftan set",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "occasion": [
+          "creative workplace",
+          "smart casual"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "african"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} sleeveless knee-length tailored vest over a {accent} shirt dress and {neutral} opaque tights",
+      "short": "vest over shirt dress",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary"
+        ],
+        "occasion": [
+          "business casual",
+          "creative workplace"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cape-back blazer over a {accent} shell top and {neutral} split-hem cigarette pants",
+      "short": "cape-back blazer",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "era": [
+          "contemporary"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "occasion": [
+          "client meeting",
+          "creative workplace"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} structured sleeveless coatdress with a notched collar and a flared knee-length hem",
+      "short": "coatdress",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary"
+        ],
+        "occasion": [
+          "smart casual",
+          "creative workplace"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cropped wrap jacket over a {accent} mock-neck top and a {neutral} asymmetrically pleated midi skirt",
+      "short": "wrap jacket, midi skirt",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "era": [
+          "contemporary"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "occasion": [
+          "business casual",
+          "creative workplace"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} sleeveless longline blazer over a {accent} fine-knit top and {neutral} flared pants",
+      "short": "longline vest, flares",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "era": [
+          "contemporary"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "occasion": [
+          "smart casual",
+          "creative workplace"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} fitted peplum jacket over a {accent} silk shell and a {neutral} calf-length trumpet skirt",
+      "short": "peplum jacket, trumpet",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "era": [
+          "contemporary"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "occasion": [
+          "client meeting",
+          "business formal"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} box-pleated overshirt with a wide belt over a {accent} cotton top and {neutral} tapered pants",
+      "short": "belted overshirt",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "era": [
+          "contemporary"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "occasion": [
+          "smart casual",
+          "creative workplace"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cropped bolero jacket over a {accent} poplin shirt and matching high-waisted wide-leg pants",
+      "short": "bolero, wide-leg pants",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "occasion": [
+          "business formal",
+          "interview",
+          "client meeting"
+        ],
+        "era": [
+          "contemporary"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} herringbone jacket over a {accent} merino crew-neck and {neutral} flannel slacks",
+      "short": "herringbone and flannels",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "occasion": [
+          "business formal",
+          "client meeting"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} short-sleeved camp-collar linen shirt and {neutral} pressed cotton pants",
+      "short": "camp-collar linen shirt",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "occasion": [
+          "business casual",
+          "smart casual"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} sleeveless tailored vest and matching Bermuda shorts",
+      "short": "vest and Bermudas",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "coverage": [
+          "light"
+        ],
+        "occasion": [
+          "smart casual",
+          "creative workplace"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} sleeveless mock-neck top and {neutral} high-waisted culottes",
+      "short": "mock-neck and culottes",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "occasion": [
+          "business casual",
+          "creative workplace"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} longline crepe blazer over a {accent} silk shell and {neutral} wide-leg pants",
+      "short": "longline crepe blazer",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "occasion": [
+          "business formal",
+          "client meeting"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} belted cotton midi dress with a wide sailor collar and a sharply pleated skirt",
+      "short": "sailor-collar midi dress",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "occasion": [
+          "business casual",
+          "smart casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "era": [
+          "contemporary"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cropped box jacket over a {accent} ribbed tank and {neutral} pleated pants",
+      "short": "box jacket, pleats",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "occasion": [
+          "creative workplace",
+          "smart casual"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} wrap-front long-sleeved blouse and {neutral} straight wool pants",
+      "short": "wrap blouse, wool pants",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "occasion": [
+          "business formal",
+          "client meeting"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} fine-knit short-sleeved sweater and a {accent} pleated midi skirt",
+      "short": "knit tee, pleated midi",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "occasion": [
+          "business casual",
+          "smart casual"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} long-sleeved crepe tunic with side slits and matching ankle-length pants",
+      "short": "crepe tunic set",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "occasion": [
+          "business formal",
+          "client meeting"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} seated-cut blazer with front patch pockets and matching elastic-back dress pants over a {accent} cotton shirt",
+      "short": "seated-cut suit",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "occasion": [
+          "business formal",
+          "interview"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} magnetic-button cotton shirt and {neutral} side-opening tailored pants",
+      "short": "magnetic-button shirt",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "occasion": [
+          "business casual",
+          "smart casual"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} sleeveless wrap jumpsuit with wide legs and a tied waist",
+      "short": "wrap jumpsuit",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "occasion": [
+          "creative workplace",
+          "smart casual"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} long-sleeved silk shirt with a concealed placket and {neutral} tapered dress pants",
+      "short": "silk shirt, dress pants",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "occasion": [
+          "business formal",
+          "client meeting"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} short-sleeved peplum blouse and a {neutral} knee-length pencil skirt",
+      "short": "peplum blouse, pencil",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "occasion": [
+          "business formal",
+          "client meeting"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} corduroy blazer over a {accent} jersey turtleneck and {neutral} pleated chinos",
+      "short": "corduroy blazer",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "occasion": [
+          "creative workplace",
+          "smart casual"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} ribbed knitted capelet over a {accent} cotton shirt and {neutral} wool pants",
+      "short": "knitted capelet",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "occasion": [
+          "business casual",
+          "smart casual"
+        ],
+        "era": [
+          "contemporary"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} asymmetric crepe tunic with elbow sleeves and {neutral} cropped pants",
+      "short": "asymmetric tunic",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "occasion": [
+          "business casual",
+          "creative workplace"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} long-sleeved cotton kurta beneath a {accent} woven vest with {neutral} straight pants",
+      "short": "kurta and woven vest",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "occasion": [
+          "business formal",
+          "client meeting"
+        ],
+        "presentation": [
+          "masculine"
+        ],
+        "region": [
+          "south_asian"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} long-sleeved belted tunic and matching tapered pants with pintucked seams",
+      "short": "pintucked tunic set",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "occasion": [
+          "business casual",
+          "smart casual"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} sleeveless linen shift dress with a square neckline and knee-length hem",
+      "short": "square-neck shift dress",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "coverage": [
+          "light"
+        ],
+        "occasion": [
+          "smart casual",
+          "creative workplace"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} knitted polo dress with elbow-length sleeves and a calf-length flared skirt",
+      "short": "knitted polo dress",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "occasion": [
+          "business casual",
+          "smart casual"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} double-breasted wool blazer over a {accent} silk shirt and {neutral} straight pants",
+      "short": "double-breasted blazer",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "occasion": [
+          "business formal",
+          "client meeting"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "a {main} patch-pocket cotton jacket over a {accent} knitted polo and {neutral} tailored drawstring pants",
+      "short": "patch-pocket jacket",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "smart"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "occasion": [
+          "creative workplace",
+          "smart casual"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light",
+          "pastel",
+          "monochrome"
+        ]
+      }
+    }
+  ],
+  "slots": "person.palette",
+  "local_facets": {
+    "occasion": [
+      "business formal",
+      "business casual",
+      "interview",
+      "smart casual",
+      "client meeting",
+      "creative workplace"
+    ],
+    "coverage": [
+      "light",
+      "moderate",
+      "full"
+    ],
+    "presentation": [
+      "feminine",
+      "masculine"
+    ]
+  },
+  "context": {
+    "takes": {
+      "climate": {
+        "mismatch": "rare",
+        "factor": 0.1
+      },
+      "presentation": {
+        "mismatch": "drop"
+      }
+    }
+  }
+}

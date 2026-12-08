@@ -1,0 +1,2149 @@
+{
+  "id": "person.outfit.summer",
+  "label": "Summer outfits",
+  "description": "Lightweight hot-weather outfits, beach separates, and recreational swimwear.",
+  "pos": "noun phrase",
+  "frame": "wearing ___",
+  "notes": "Complete looks for heat, including swimwear described by garment construction. Casual owns year-round daily separates; athletic owns competitive swim and exercise clothing; sleep_lounge owns nightwear. Excludes bodies, tanning, props, and named locations. Palette roles coordinate garment colors; undyed linen and white thobes retain intrinsic colors. Coverage describes garment extent. Historical dyed looks use muted, earthy or light schemes.",
+  "facets": [
+    "presentation",
+    "age",
+    "era",
+    "genre",
+    "climate",
+    "formality",
+    "budget",
+    "region"
+  ],
+  "closed": false,
+  "untagged": {
+    "genre": [
+      "realistic"
+    ],
+    "era": [
+      "contemporary"
+    ]
+  },
+  "values": [
+    {
+      "text": "a {main} linen shirt and {neutral} cotton shorts",
+      "short": "linen shirt and shorts",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "setting": [
+          "city",
+          "resort"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cotton tank and {neutral} drawstring shorts",
+      "short": "tank, drawstring shorts",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "setting": [
+          "beach",
+          "pool",
+          "resort"
+        ],
+        "coverage": [
+          "light"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} linen tunic and loose {neutral} pants",
+      "short": "linen tunic, loose pants",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic",
+          "fantasy",
+          "fairy_tale"
+        ],
+        "era": [
+          "medieval",
+          "early_modern",
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "setting": [
+          "city",
+          "countryside"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cotton sundress with a gathered waist",
+      "short": "gathered sundress",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "setting": [
+          "city",
+          "countryside"
+        ],
+        "coverage": [
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} sleeveless jersey dress with a straight hem",
+      "short": "sleeveless jersey dress",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "setting": [
+          "city"
+        ],
+        "coverage": [
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cotton blouse and {neutral} linen culottes",
+      "short": "blouse and culottes",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "setting": [
+          "city",
+          "resort"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      }
+    },
+    {
+      "text": "a short-sleeved shirt with {main} and {accent} stripes and {neutral} chino shorts",
+      "short": "striped shirt, shorts",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "setting": [
+          "city",
+          "resort"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} linen jumpsuit with cropped wide legs",
+      "short": "cropped linen jumpsuit",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "setting": [
+          "city",
+          "resort"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a {accent} eyelet blouse and a {main} cotton skirt",
+      "short": "eyelet blouse and skirt",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "setting": [
+          "city",
+          "countryside"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cotton wrap dress with short sleeves",
+      "short": "cotton wrap dress",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "setting": [
+          "city",
+          "resort"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      }
+    },
+    {
+      "text": "a {accent} crochet top and loose {neutral} linen pants",
+      "short": "crochet top, linen pants",
+      "tier": "plausible",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "setting": [
+          "resort"
+        ],
+        "coverage": [
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} seersucker shirt and matching cotton shorts",
+      "short": "seersucker set",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "setting": [
+          "resort"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cotton tank and {neutral} drawstring pants",
+      "short": "tank, drawstring pants",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "setting": [
+          "city",
+          "countryside"
+        ],
+        "coverage": [
+          "light"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} sleeveless blouse and {neutral} cropped jeans",
+      "short": "blouse and cropped jeans",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "setting": [
+          "city"
+        ],
+        "coverage": [
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cotton romper with {accent} floral print and an elastic waist",
+      "short": "floral romper",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "setting": [
+          "resort"
+        ],
+        "coverage": [
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cotton playsuit with short legs",
+      "short": "playsuit",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "age": [
+          "child"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "setting": [
+          "countryside"
+        ],
+        "coverage": [
+          "light"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} and white gingham sundress with broad shoulder straps",
+      "short": "gingham sundress",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "setting": [
+          "countryside",
+          "resort"
+        ],
+        "coverage": [
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} linen shirt dress with rolled sleeves",
+      "short": "linen shirt dress",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "setting": [
+          "city",
+          "resort"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cotton polo and {accent} shorts",
+      "short": "polo and shorts",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "setting": [
+          "city",
+          "resort"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "an oversized {main} muslin poncho top with fringed edges over {neutral} fitted cycling shorts",
+      "short": "poncho top, bike shorts",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "era": [
+          "contemporary",
+          "future"
+        ],
+        "setting": [
+          "city",
+          "resort"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cotton kurta with {accent} printed motifs and {neutral} linen pants",
+      "short": "kurta and linen pants",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "region": [
+          "south_asian"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic",
+          "fantasy",
+          "fairy_tale"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "setting": [
+          "city",
+          "countryside"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cotton sari with a {accent} blouse",
+      "short": "cotton sari",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "region": [
+          "south_asian"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "setting": [
+          "city"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a white linen thobe with loose long sleeves",
+      "short": "thobe",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "region": [
+          "middle_eastern"
+        ],
+        "presentation": [
+          "masculine"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic",
+          "fantasy",
+          "fairy_tale"
+        ],
+        "era": [
+          "medieval",
+          "early_modern",
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "setting": [
+          "city",
+          "countryside"
+        ],
+        "coverage": [
+          "full"
+        ]
+      }
+    },
+    {
+      "text": "a {neutral} cotton caftan with {main} woven borders",
+      "short": "caftan",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "region": [
+          "african"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic",
+          "fantasy",
+          "fairy_tale"
+        ],
+        "era": [
+          "medieval",
+          "early_modern",
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "setting": [
+          "city",
+          "resort"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} aloha shirt with {accent} leaf motifs and {neutral} linen shorts",
+      "short": "aloha shirt and shorts",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "region": [
+          "oceanian"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "setting": [
+          "resort"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {accent} sleeveless blouse and a {main} batik sarong",
+      "short": "blouse and batik sarong",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "region": [
+          "southeast_asian"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "setting": [
+          "resort",
+          "countryside"
+        ],
+        "coverage": [
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cotton ao ba ba with loose {neutral} pants",
+      "short": "ao ba ba",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "region": [
+          "southeast_asian"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "setting": [
+          "countryside"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} pareo with {accent} printed motifs over a {neutral} swimsuit",
+      "short": "pareo over swimsuit",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "region": [
+          "oceanian"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "setting": [
+          "beach",
+          "pool"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      }
+    },
+    {
+      "text": "a {main} one-piece swimsuit with a square neckline",
+      "short": "square-neck swimsuit",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "setting": [
+          "beach",
+          "pool"
+        ],
+        "coverage": [
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} strapless one-piece swimsuit with a sculpted bandeau top and high-cut legs",
+      "short": "bandeau swimsuit",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "setting": [
+          "beach",
+          "pool"
+        ],
+        "coverage": [
+          "light"
+        ]
+      },
+      "adult_only": true
+    },
+    {
+      "text": "a {main} long-sleeved swimsuit with full-length legs",
+      "short": "full-length swimsuit",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "setting": [
+          "beach",
+          "pool"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} asymmetric one-shoulder swimsuit with a broad waist cutout",
+      "short": "one-shoulder swimsuit",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "setting": [
+          "beach",
+          "pool"
+        ],
+        "coverage": [
+          "light"
+        ]
+      },
+      "adult_only": true
+    },
+    {
+      "text": "a {main} tankini top and matching swim shorts",
+      "short": "tankini",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "setting": [
+          "beach",
+          "pool"
+        ],
+        "coverage": [
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} bikini with a high-waisted bottom",
+      "short": "high-waisted bikini",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "setting": [
+          "beach",
+          "pool"
+        ],
+        "coverage": [
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} string bikini with a triangle top and tie-side bottoms",
+      "short": "string bikini",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "setting": [
+          "beach",
+          "pool"
+        ],
+        "coverage": [
+          "light"
+        ]
+      },
+      "adult_only": true
+    },
+    {
+      "text": "a rash guard with {main} and {accent} stripes and {neutral} knee-length swim shorts",
+      "short": "rash guard, swim shorts",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "setting": [
+          "beach",
+          "pool"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} swim tunic and {neutral} ankle-length swim pants",
+      "short": "swim tunic and pants",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "setting": [
+          "beach",
+          "pool"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} swim shirt and {accent} elastic-waist swim shorts",
+      "short": "swim shirt and shorts",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "age": [
+          "child",
+          "teen"
+        ],
+        "era": [
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "setting": [
+          "beach",
+          "pool"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a pair of {main} knee-length swim trunks",
+      "short": "swim trunks",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "setting": [
+          "beach",
+          "pool"
+        ],
+        "coverage": [
+          "light"
+        ],
+        "presentation": [
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a pair of {main} low-rise swim briefs with {accent} side panels",
+      "short": "swim briefs",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "setting": [
+          "beach",
+          "pool"
+        ],
+        "coverage": [
+          "light"
+        ],
+        "presentation": [
+          "masculine"
+        ]
+      },
+      "adult_only": true
+    },
+    {
+      "text": "a {accent} linen cover-up over a {main} one-piece swimsuit",
+      "short": "cover-up over swimsuit",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "setting": [
+          "beach",
+          "pool"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      }
+    },
+    {
+      "text": "a {accent} cotton overshirt and {main} swim shorts",
+      "short": "overshirt, swim shorts",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "setting": [
+          "beach",
+          "pool"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} swim dress with attached fitted shorts",
+      "short": "swim dress",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "setting": [
+          "beach",
+          "pool"
+        ],
+        "coverage": [
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} linen vest and matching loose shorts",
+      "short": "linen vest and shorts",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "setting": [
+          "resort"
+        ],
+        "coverage": [
+          "light"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} smocked top and {neutral} cotton pants",
+      "short": "smocked top and pants",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "setting": [
+          "city",
+          "resort"
+        ],
+        "coverage": [
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {accent} cotton peasant blouse and a {main} tiered skirt",
+      "short": "peasant blouse, tiered",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "setting": [
+          "countryside"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} chambray halter top and matching wrap-front skort with {accent} topstitching",
+      "short": "halter top and skort",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "setting": [
+          "resort"
+        ],
+        "coverage": [
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} sleeveless tunic and {neutral} ankle-length pants",
+      "short": "sleeveless tunic, pants",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "post_apocalyptic",
+          "fantasy",
+          "fairy_tale"
+        ],
+        "era": [
+          "medieval",
+          "early_modern",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "setting": [
+          "city",
+          "resort"
+        ],
+        "coverage": [
+          "light"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a cotton T-shirt dress with {main} and {accent} stripes and side slits",
+      "short": "striped T-shirt dress",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "setting": [
+          "beach",
+          "resort"
+        ],
+        "coverage": [
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cotton crop top and high-waisted {neutral} linen shorts",
+      "short": "crop top, linen shorts",
+      "tier": "typical",
+      "tags": {
+        "climate": [
+          "hot"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "setting": [
+          "city",
+          "resort"
+        ],
+        "coverage": [
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a sleeveless undyed linen tunic and loose knee-length linen breeches",
+      "short": "tunic and breeches",
+      "tier": "typical",
+      "tags": {
+        "genre": [
+          "realistic",
+          "fantasy",
+          "fairy_tale",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "era": [
+          "medieval",
+          "early_modern"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "climate": [
+          "hot",
+          "temperate"
+        ],
+        "setting": [
+          "countryside"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a pale flax gown with short sleeves and a woven girdle",
+      "short": "flax gown",
+      "tier": "typical",
+      "tags": {
+        "genre": [
+          "realistic",
+          "fantasy",
+          "fairy_tale",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "era": [
+          "medieval",
+          "early_modern"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "climate": [
+          "hot",
+          "temperate"
+        ],
+        "setting": [
+          "countryside"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      }
+    },
+    {
+      "text": "a lightweight {main} cotton wrap tunic and loosely gathered {neutral} linen pants",
+      "short": "wrap tunic, linen pants",
+      "tier": "typical",
+      "tags": {
+        "genre": [
+          "realistic",
+          "fantasy",
+          "fairy_tale",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "era": [
+          "medieval",
+          "early_modern"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "climate": [
+          "hot",
+          "temperate"
+        ],
+        "setting": [
+          "countryside"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a thin cream linen shift beneath a {main} sleeveless overdress",
+      "short": "linen shift, overdress",
+      "tier": "typical",
+      "tags": {
+        "genre": [
+          "realistic",
+          "fantasy",
+          "fairy_tale",
+          "horror",
+          "post_apocalyptic"
+        ],
+        "era": [
+          "medieval",
+          "early_modern"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "climate": [
+          "hot",
+          "temperate"
+        ],
+        "setting": [
+          "countryside"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a cotton seaside dress with {main} and {accent} stripes and a broad sailor collar",
+      "short": "striped seaside dress",
+      "tier": "typical",
+      "tags": {
+        "genre": [
+          "realistic",
+          "fantasy",
+          "fairy_tale",
+          "steampunk",
+          "horror"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "climate": [
+          "hot",
+          "temperate"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "setting": [
+          "beach",
+          "resort"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light"
+        ]
+      }
+    }
+  ],
+  "slots": "person.palette",
+  "local_facets": {
+    "setting": [
+      "beach",
+      "pool",
+      "city",
+      "resort",
+      "countryside"
+    ],
+    "coverage": [
+      "light",
+      "moderate",
+      "full"
+    ],
+    "presentation": [
+      "feminine",
+      "masculine"
+    ]
+  },
+  "context": {
+    "takes": {
+      "climate": {
+        "mismatch": "rare",
+        "factor": 0.1
+      },
+      "presentation": {
+        "mismatch": "drop"
+      }
+    }
+  }
+}

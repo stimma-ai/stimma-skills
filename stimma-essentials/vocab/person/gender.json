@@ -1,0 +1,95 @@
+{
+ "id": "person.gender",
+ "label": "Gender",
+ "description": "A person's gender: woman, man, trans woman, trans man or non-binary person. Words for a woman fit woman and words for a man fit man; trans woman, trans man and non-binary person fit only words that say so. Words that name a kind of being or a role rather than a gender (an elf, a robot, a vampire, a chef, a farmer) say nothing about gender, so every item fits them.",
+ "pos": "noun phrase",
+ "frame": "a ___",
+ "notes": "A comprehensive list: every value is browsable and pickable, and none is left out. It seeds a person's variants one value per variant, drawn by its shares: woman and man half each. Trans woman, trans man and non-binary person have share 0, so they are opt-in: drawn only when a person's words ask for one ('trans woman', 'non-binary') or a pick pins it, never as unasked variety. A person's words narrow it ('woman' keeps woman). Each value carries the presentation facet where it has one, so the rest of the vocabulary can be fitted to it. Not a slot's list: the reader never binds a slot to it; the chooser offers it beside descent for a person slot, and a pick pins it. A value's short form is what a person's variant must say of it (\"non-binary\").",
+ "facets": [
+  "presentation"
+ ],
+ "closed": true,
+ "catalog": false,
+ "local_facets": {
+  "gender": [
+   "woman",
+   "man",
+   "trans woman",
+   "trans man",
+   "non-binary person"
+  ]
+ },
+ "shares": {
+  "gender": {
+   "woman": 0.5,
+   "man": 0.5,
+   "trans woman": 0,
+   "trans man": 0,
+   "non-binary person": 0
+  }
+ },
+ "values": [
+  {
+   "text": "woman",
+   "tier": "typical",
+   "tags": {
+    "gender": [
+     "woman"
+    ],
+    "presentation": [
+     "feminine"
+    ]
+   },
+   "short": "woman"
+  },
+  {
+   "text": "man",
+   "tier": "typical",
+   "tags": {
+    "gender": [
+     "man"
+    ],
+    "presentation": [
+     "masculine"
+    ]
+   },
+   "short": "man"
+  },
+  {
+   "text": "trans woman",
+   "tier": "typical",
+   "tags": {
+    "gender": [
+     "trans woman"
+    ],
+    "presentation": [
+     "feminine"
+    ]
+   },
+   "short": "trans woman"
+  },
+  {
+   "text": "trans man",
+   "tier": "typical",
+   "tags": {
+    "gender": [
+     "trans man"
+    ],
+    "presentation": [
+     "masculine"
+    ]
+   },
+   "short": "trans man"
+  },
+  {
+   "text": "non-binary person",
+   "tier": "typical",
+   "tags": {
+    "gender": [
+     "non-binary person"
+    ]
+   },
+   "short": "non-binary"
+  }
+ ]
+}

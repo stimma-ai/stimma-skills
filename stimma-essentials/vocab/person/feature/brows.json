@@ -1,0 +1,519 @@
+{
+ "id": "person.feature.brows",
+ "label": "Eyebrows",
+ "description": "Eyebrow thickness, shape, position and grooming.",
+ "pos": "noun phrase",
+ "frame": "a person with ___",
+ "notes": "Eyebrow hair and placement, phrased as visible features without implied expression. Forehead and brow-ridge structure belong in person.feature.forehead; eyebrow scars belong in person.feature.skin_marks. Strength 1 names a mild detail; strength 2 names a clearly visible feature. Life-stage tags exclude incompatible ages. Its plain value says nothing notable about this part: when the part varies it is drawn most of the time and adds no words; picked, it is written. Values marked \"distinctive\" (scars, birthmarks, vitiligo, prominent marks, strongly unusual features) are strength 2, or strength 1 at the unusual tier, so few faces show one unasked.",
+ "facets": [],
+ "closed": true,
+ "strict": true,
+ "plain": "eyebrows of average thickness",
+ "catalog": false,
+ "local_facets": {
+  "aspect": [
+   "plain",
+   "weight",
+   "shape",
+   "position",
+   "grooming"
+  ]
+ },
+ "context": {
+  "takes": {
+   "life_stage": {
+    "mismatch": "drop"
+   }
+  }
+ },
+ "shares": {
+  "aspect": {
+   "plain": 0.65,
+   "weight": 0.105,
+   "shape": 0.1225,
+   "position": 0.07,
+   "grooming": 0.0525
+  }
+ },
+ "values": [
+  {
+   "text": "eyebrows of average thickness",
+   "short": "nothing notable",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "plain"
+    ]
+   }
+  },
+  {
+   "text": "slightly full eyebrows",
+   "short": "slightly full brows",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "weight"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "slightly fine eyebrows",
+   "short": "slightly fine brows",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "weight"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "eyebrows with softly tapered tails",
+   "short": "tapered brow tails",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "weight"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "thick, dense eyebrows",
+   "short": "thick, dense brows",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "weight"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "sparse eyebrows",
+   "short": "sparse brows",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "weight"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "bushy eyebrows with long stray hairs",
+   "short": "bushy brows",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "weight"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "patchy eyebrows",
+   "short": "patchy brows",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "weight"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   },
+   "distinctive": true
+  },
+  {
+   "text": "eyebrows thinning at the outer ends",
+   "short": "thinning brow tails",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "weight"
+    ],
+    "life_stage": [
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "gently curved eyebrows",
+   "short": "gently curved brows",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "shape"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "nearly straight eyebrows",
+   "short": "nearly straight brows",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "shape"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "highly arched eyebrows",
+   "short": "high-arched brows",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "shape"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "eyebrows with angular peaks",
+   "short": "angular brows",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "shape"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "short eyebrows",
+   "short": "short brows",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "shape"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "long eyebrows extending past the eyes",
+   "short": "long brows",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "shape"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "eyebrows slanting up toward the temples",
+   "short": "upward-slanting brows",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "shape"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "slightly low-set eyebrows",
+   "short": "slightly low brows",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "position"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "high-set eyebrows",
+   "short": "high-set brows",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "position"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "widely spaced eyebrows",
+   "short": "widely spaced brows",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "position"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "closely spaced eyebrows",
+   "short": "closely spaced brows",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "position"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "eyebrows meeting above the nose",
+   "short": "joined brows",
+   "tier": "unusual",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "position"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   },
+   "distinctive": true
+  },
+  {
+   "text": "eyebrows with a few stray hairs",
+   "short": "stray brow hairs",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "grooming"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "neatly trimmed eyebrows",
+   "short": "trimmed brows",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "grooming"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "thin, sharply plucked eyebrows",
+   "short": "thin, plucked brows",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "grooming"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ],
+    "presentation": [
+     "feminine"
+    ]
+   }
+  },
+  {
+   "text": "a shaved slit in one eyebrow",
+   "short": "brow slit",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "grooming"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   },
+   "distinctive": true
+  }
+ ]
+}

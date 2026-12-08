@@ -1,0 +1,395 @@
+{
+ "id": "camera.lens",
+ "label": "Camera lens",
+ "description": "Camera lenses by focal length and type, each named for what it does to the picture: how wide it sees, how it renders perspective and depth, and its optical character.",
+ "pos": "noun phrase",
+ "frame": "shot with ___",
+ "notes": "Lenses belong here: focal lengths and lens types, each with a look that says what it does to the picture. Effects any lens can make (depth of field, shutter and motion treatments, filters, double exposures) belong in camera.effect. camera.shot_size owns framing, camera.angle owns viewpoint, and camera.film_look owns capture media and photographic processes. Perspective descriptions assume the camera is moved to keep similar subject framing. Values are noun phrases after “shot with”. Focus: \"shallow\" for a lens whose look is a blurred or separated background or a narrow band of focus, \"deep\" for the rest. A whole camera's seeds draw only deep-focus lenses (vocab/kinds/camera.json), so a photo is not blurred behind its subject by default; a lens slot (\"<lens>\") draws them all.",
+ "facets": [],
+ "closed": true,
+ "local_facets": {
+  "kind": [
+   "wide",
+   "normal",
+   "telephoto",
+   "macro",
+   "specialty",
+   "character"
+  ],
+  "focus": [
+   "deep",
+   "shallow"
+  ]
+ },
+ "values": [
+  {
+   "text": "a wide-angle lens",
+   "short": "wide-angle",
+   "tier": "typical",
+   "look": "A broad view with nearby objects enlarged and more space opening behind them.",
+   "tags": {
+    "kind": [
+     "wide"
+    ],
+    "focus": [
+     "deep"
+    ]
+   }
+  },
+  {
+   "text": "an ultra-wide-angle lens",
+   "short": "ultra-wide",
+   "tier": "plausible",
+   "look": "An expansive view with straight lines preserved, dramatic foreground scale, and stretched objects near the edges.",
+   "tags": {
+    "kind": [
+     "wide"
+    ],
+    "focus": [
+     "deep"
+    ]
+   }
+  },
+  {
+   "text": "a 14mm ultra-wide lens",
+   "short": "14mm ultra-wide",
+   "tier": "plausible",
+   "look": "A sweeping view where nearby objects loom large and things near the frame corners stretch outward.",
+   "tags": {
+    "kind": [
+     "wide"
+    ],
+    "focus": [
+     "deep"
+    ]
+   }
+  },
+  {
+   "text": "a 24mm wide-angle lens",
+   "short": "24mm wide-angle",
+   "tier": "typical",
+   "look": "A wide view that takes in the surroundings, with nearby things slightly enlarged and depth exaggerated.",
+   "tags": {
+    "kind": [
+     "wide"
+    ],
+    "focus": [
+     "deep"
+    ]
+   }
+  },
+  {
+   "text": "a 35mm lens",
+   "short": "35mm",
+   "tier": "typical",
+   "look": "A slightly wide, natural view that shows the subject together with a good deal of its surroundings.",
+   "tags": {
+    "kind": [
+     "wide",
+     "normal"
+    ],
+    "focus": [
+     "deep"
+    ]
+   }
+  },
+  {
+   "text": "a normal lens",
+   "short": "normal lens",
+   "tier": "typical",
+   "look": "A moderate view with natural-looking proportions and little obvious stretching.",
+   "tags": {
+    "kind": [
+     "normal"
+    ],
+    "focus": [
+     "deep"
+    ]
+   }
+  },
+  {
+   "text": "a 50mm lens",
+   "short": "50mm",
+   "tier": "typical",
+   "look": "A view close to the eye's own, with undistorted proportions and a moderate amount of background.",
+   "tags": {
+    "kind": [
+     "normal"
+    ],
+    "focus": [
+     "deep"
+    ]
+   }
+  },
+  {
+   "text": "a short telephoto portrait lens",
+   "short": "portrait telephoto",
+   "tier": "typical",
+   "look": "A narrow portrait view with gently flattened facial proportions and a softly separated background.",
+   "tags": {
+    "kind": [
+     "telephoto"
+    ],
+    "focus": [
+     "shallow"
+    ]
+   }
+  },
+  {
+   "text": "a telephoto lens with strong compression",
+   "short": "telephoto compression",
+   "tier": "typical",
+   "look": "Distant layers appear crowded together, with large background features behind the subject.",
+   "tags": {
+    "kind": [
+     "telephoto"
+    ],
+    "focus": [
+     "deep"
+    ]
+   }
+  },
+  {
+   "text": "a super-telephoto lens",
+   "short": "super-telephoto",
+   "tier": "plausible",
+   "look": "A distant subject fills a very narrow view against an enlarged, strongly flattened background.",
+   "tags": {
+    "kind": [
+     "telephoto"
+    ],
+    "focus": [
+     "shallow"
+    ]
+   }
+  },
+  {
+   "text": "an 85mm portrait lens",
+   "short": "85mm portrait",
+   "tier": "typical",
+   "look": "A tighter view that flatters faces and softly separates the subject from a blurred background.",
+   "tags": {
+    "kind": [
+     "telephoto"
+    ],
+    "focus": [
+     "shallow"
+    ]
+   }
+  },
+  {
+   "text": "a 135mm telephoto lens",
+   "short": "135mm telephoto",
+   "tier": "plausible",
+   "look": "A narrow view that isolates the subject and pulls the background close behind it.",
+   "tags": {
+    "kind": [
+     "telephoto"
+    ],
+    "focus": [
+     "shallow"
+    ]
+   }
+  },
+  {
+   "text": "a 200mm telephoto lens",
+   "short": "200mm telephoto",
+   "tier": "plausible",
+   "look": "A distant subject fills the frame against a strongly compressed, heavily blurred background.",
+   "tags": {
+    "kind": [
+     "telephoto"
+    ],
+    "focus": [
+     "shallow"
+    ]
+   }
+  },
+  {
+   "text": "a macro lens",
+   "short": "macro",
+   "tier": "typical",
+   "look": "Tiny subjects fill the image, revealing surface textures and details normally too small to see.",
+   "tags": {
+    "kind": [
+     "macro"
+    ],
+    "focus": [
+     "shallow"
+    ]
+   }
+  },
+  {
+   "text": "a probe macro lens",
+   "short": "probe macro",
+   "tier": "unusual",
+   "look": "A tiny subject looms in the foreground while a wide view reveals its surrounding environment.",
+   "tags": {
+    "kind": [
+     "macro",
+     "specialty"
+    ],
+    "focus": [
+     "deep"
+    ]
+   }
+  },
+  {
+   "text": "a selective-focus art lens",
+   "short": "selective-focus art lens",
+   "tier": "plausible",
+   "look": "One small off-center area stays sharp while the surrounding image stretches into blur.",
+   "tags": {
+    "kind": [
+     "specialty"
+    ],
+    "focus": [
+     "shallow"
+    ]
+   }
+  },
+  {
+   "text": "a perspective-control lens",
+   "short": "perspective control",
+   "tier": "plausible",
+   "look": "Tall structures keep parallel vertical edges rather than appearing to lean inward at the top.",
+   "tags": {
+    "kind": [
+     "specialty"
+    ],
+    "focus": [
+     "deep"
+    ]
+   }
+  },
+  {
+   "text": "a full-frame fisheye lens",
+   "short": "full-frame fisheye",
+   "tier": "plausible",
+   "look": "An extremely wide rectangular image with straight lines bowing outward around the center.",
+   "tags": {
+    "kind": [
+     "specialty",
+     "wide"
+    ],
+    "focus": [
+     "deep"
+    ]
+   }
+  },
+  {
+   "text": "a circular fisheye lens",
+   "short": "circular fisheye",
+   "tier": "unusual",
+   "look": "A round image floats inside black corners, with extreme curved perspective around its rim.",
+   "tags": {
+    "kind": [
+     "specialty",
+     "wide"
+    ],
+    "focus": [
+     "deep"
+    ]
+   }
+  },
+  {
+   "text": "an anamorphic widescreen lens with oval bokeh and horizontal flares",
+   "short": "anamorphic widescreen",
+   "tier": "plausible",
+   "look": "A wide cinematic view with vertically oval blurred lights and horizontal streaks across bright sources.",
+   "tags": {
+    "kind": [
+     "specialty"
+    ],
+    "focus": [
+     "shallow"
+    ]
+   }
+  },
+  {
+   "text": "a tilt-shift lens",
+   "short": "tilt-shift lens",
+   "tier": "plausible",
+   "look": "A tilted plane of focus keeps one slanted band sharp, so focus falls off in unexpected places across the scene.",
+   "tags": {
+    "kind": [
+     "specialty"
+    ],
+    "focus": [
+     "shallow"
+    ]
+   }
+  },
+  {
+   "text": "a Petzval lens with swirl bokeh",
+   "short": "Petzval swirl bokeh",
+   "tier": "plausible",
+   "look": "A sharp center is surrounded by blurred highlights that curve into a circular swirl.",
+   "tags": {
+    "kind": [
+     "character"
+    ],
+    "focus": [
+     "shallow"
+    ]
+   }
+  },
+  {
+   "text": "a soft-focus lens",
+   "short": "soft-focus",
+   "tier": "plausible",
+   "look": "Fine details soften and bright areas spread into a gentle glow without becoming uniform defocus.",
+   "tags": {
+    "kind": [
+     "character"
+    ],
+    "focus": [
+     "deep"
+    ]
+   }
+  },
+  {
+   "text": "a pinhole lens",
+   "short": "pinhole",
+   "tier": "unusual",
+   "look": "The scene has soft detail across a deep range of distances, dim corners, and gently smeared moving objects.",
+   "tags": {
+    "kind": [
+     "character"
+    ],
+    "focus": [
+     "deep"
+    ]
+   }
+  },
+  {
+   "text": "a mirror telephoto lens with donut bokeh",
+   "short": "donut bokeh",
+   "tier": "unusual",
+   "look": "Out-of-focus highlights form bright rings with dark centers behind a compressed distant subject.",
+   "tags": {
+    "kind": [
+     "character",
+     "telephoto"
+    ],
+    "focus": [
+     "shallow"
+    ]
+   }
+  },
+  {
+   "text": "a vintage lens with strong flare",
+   "short": "vintage lens flare",
+   "tier": "plausible",
+   "look": "Bright light washes out contrast and creates colored ghost shapes across the image.",
+   "tags": {
+    "kind": [
+     "character"
+    ],
+    "focus": [
+     "deep"
+    ]
+   }
+  }
+ ]
+}

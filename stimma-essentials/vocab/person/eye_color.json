@@ -1,0 +1,307 @@
+{
+  "id": "person.eye_color",
+  "label": "Eye color",
+  "description": "Iris colors, with supernatural colors separated from realistic eyes.",
+  "pos": "adjective",
+  "frame": "___ eyes",
+  "notes": "Iris color only; expressions and eye shape belong to other person leaves. Common color variations stay realistic; crimson and luminous colors use genre filters. Bare silver means a fantastical metallic iris, while gray is realistic. Natural colors carry an eye_family; drawn after a person's descent, families the descent gives as less common are drawn less often (weight x0.25), and families outside both are rare (weight x0.03), never excluded. Genre colors are untagged and fit everyone.",
+  "facets": [
+    "genre"
+  ],
+  "closed": true,
+  "values": [
+    {
+      "text": "dark brown",
+      "tier": "typical",
+      "tags": {
+        "shade": [
+          "brown"
+        ],
+        "eye_family": [
+          "brown"
+        ]
+      }
+    },
+    {
+      "text": "medium brown",
+      "tier": "typical",
+      "tags": {
+        "shade": [
+          "brown"
+        ],
+        "eye_family": [
+          "brown"
+        ]
+      }
+    },
+    {
+      "text": "light brown",
+      "tier": "typical",
+      "tags": {
+        "shade": [
+          "brown"
+        ],
+        "eye_family": [
+          "brown"
+        ]
+      }
+    },
+    {
+      "text": "hazel",
+      "tier": "typical",
+      "tags": {
+        "shade": [
+          "hazel"
+        ],
+        "eye_family": [
+          "hazel"
+        ]
+      }
+    },
+    {
+      "text": "blue",
+      "tier": "typical",
+      "tags": {
+        "shade": [
+          "blue"
+        ],
+        "eye_family": [
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "gray",
+      "tier": "plausible",
+      "tags": {
+        "shade": [
+          "gray"
+        ],
+        "eye_family": [
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "green",
+      "tier": "plausible",
+      "tags": {
+        "shade": [
+          "green"
+        ],
+        "eye_family": [
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "amber",
+      "tier": "plausible",
+      "tags": {
+        "shade": [
+          "amber"
+        ],
+        "eye_family": [
+          "hazel"
+        ]
+      }
+    },
+    {
+      "text": "blue-gray",
+      "tier": "plausible",
+      "tags": {
+        "shade": [
+          "blue",
+          "gray"
+        ],
+        "eye_family": [
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "gray-green",
+      "tier": "plausible",
+      "tags": {
+        "shade": [
+          "gray",
+          "green"
+        ],
+        "eye_family": [
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "dark blue",
+      "tier": "plausible",
+      "tags": {
+        "shade": [
+          "blue"
+        ],
+        "eye_family": [
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "pale blue",
+      "tier": "plausible",
+      "tags": {
+        "shade": [
+          "blue"
+        ],
+        "eye_family": [
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "mismatched blue and brown",
+      "short": "mismatched blue, brown",
+      "tier": "unusual",
+      "tags": {
+        "shade": [
+          "blue",
+          "brown",
+          "unusual"
+        ],
+        "eye_family": [
+          "brown",
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "crimson",
+      "tier": "plausible",
+      "tags": {
+        "genre": [
+          "fantasy",
+          "fairy_tale",
+          "horror"
+        ],
+        "shade": [
+          "unusual"
+        ]
+      }
+    },
+    {
+      "text": "glowing violet",
+      "tier": "plausible",
+      "tags": {
+        "genre": [
+          "fantasy",
+          "fairy_tale",
+          "horror"
+        ],
+        "shade": [
+          "unusual"
+        ]
+      }
+    },
+    {
+      "text": "silver",
+      "tier": "plausible",
+      "tags": {
+        "genre": [
+          "fantasy",
+          "fairy_tale",
+          "horror"
+        ],
+        "shade": [
+          "unusual"
+        ]
+      }
+    },
+    {
+      "text": "luminous gold",
+      "tier": "plausible",
+      "tags": {
+        "genre": [
+          "fantasy",
+          "fairy_tale",
+          "horror"
+        ],
+        "shade": [
+          "unusual"
+        ]
+      }
+    },
+    {
+      "text": "solid black",
+      "tier": "plausible",
+      "tags": {
+        "genre": [
+          "fantasy",
+          "fairy_tale",
+          "horror"
+        ],
+        "shade": [
+          "unusual"
+        ]
+      }
+    },
+    {
+      "text": "opal-white",
+      "tier": "plausible",
+      "tags": {
+        "genre": [
+          "fantasy",
+          "fairy_tale",
+          "horror"
+        ],
+        "shade": [
+          "unusual"
+        ]
+      }
+    },
+    {
+      "text": "glowing turquoise",
+      "tier": "plausible",
+      "tags": {
+        "genre": [
+          "fantasy",
+          "fairy_tale",
+          "horror"
+        ],
+        "shade": [
+          "unusual"
+        ]
+      }
+    },
+    {
+      "text": "neon cyan",
+      "tier": "plausible",
+      "tags": {
+        "genre": [
+          "scifi",
+          "cyberpunk"
+        ],
+        "shade": [
+          "unusual"
+        ]
+      }
+    }
+  ],
+  "local_facets": {
+    "shade": [
+      "brown",
+      "hazel",
+      "blue",
+      "green",
+      "gray",
+      "amber",
+      "unusual"
+    ]
+  },
+  "context": {
+    "takes": {
+      "eye_family": {
+        "mismatch": "rare",
+        "factor": 0.03,
+        "less_common": 0.25
+      }
+    }
+  }
+}

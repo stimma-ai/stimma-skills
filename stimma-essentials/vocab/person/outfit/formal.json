@@ -1,0 +1,2442 @@
+{
+  "id": "person.outfit.formal",
+  "label": "Formal outfits",
+  "description": "Evening, wedding, and ceremonial outfits made from concrete formal garments.",
+  "pos": "noun phrase",
+  "frame": "wearing ___",
+  "notes": "Complete formal looks across presentations and regions. Smart owns business tailoring; period owns deliberately historical dress; fantasy owns imaginary ceremonial clothing. Culturally specific dress is ordinary within its region, and bridal clothing is not restricted to a particular age beyond adulthood. Garments never imply descent or body type. Cultural garments are available in any region. Use subject-appropriate pronouns. Picks require writer compatibility with the setting and activity. Palette roles color garments as one coordinated look. Coverage describes garment extent. Historical fabrics use muted or earthy schemes.",
+  "facets": [
+    "presentation",
+    "age",
+    "era",
+    "genre",
+    "climate",
+    "formality",
+    "budget",
+    "region"
+  ],
+  "closed": false,
+  "untagged": {
+    "genre": [
+      "realistic"
+    ],
+    "era": [
+      "contemporary"
+    ]
+  },
+  "values": [
+    {
+      "text": "a {main} tuxedo with a white pleated dress shirt",
+      "short": "tuxedo",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "steampunk"
+        ],
+        "occasion": [
+          "black tie",
+          "gala",
+          "prom"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "dark"
+        ]
+      }
+    },
+    {
+      "text": "a {main} three-piece suit and a crisp {accent} shirt",
+      "short": "three-piece suit",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "steampunk"
+        ],
+        "occasion": [
+          "cocktail",
+          "wedding guest",
+          "gala",
+          "prom"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "dark",
+          "muted"
+        ]
+      }
+    },
+    {
+      "text": "a white dinner jacket and black tailored pants",
+      "short": "white dinner jacket",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "occasion": [
+          "black tie",
+          "gala",
+          "prom"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} velvet suit and {neutral} silk shirt",
+      "short": "velvet suit",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "steampunk"
+        ],
+        "occasion": [
+          "cocktail",
+          "wedding guest",
+          "gala",
+          "prom"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "dark",
+          "muted"
+        ]
+      }
+    },
+    {
+      "text": "a {main} tailcoat, white vest, and gray striped formal pants",
+      "short": "white tie and tails",
+      "tier": "plausible",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "occasion": [
+          "ceremonial",
+          "wedding guest"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "dark"
+        ]
+      }
+    },
+    {
+      "text": "a {main} double-breasted suit and {accent} shirt",
+      "short": "double-breasted suit",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "steampunk"
+        ],
+        "occasion": [
+          "cocktail",
+          "wedding guest",
+          "gala",
+          "prom"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "dark",
+          "muted"
+        ]
+      }
+    },
+    {
+      "text": "a {main} silk gown with a square neckline",
+      "short": "square-neck silk gown",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "black tie",
+          "gala",
+          "prom",
+          "wedding guest"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      }
+    },
+    {
+      "text": "a {main} satin gown with a full skirt",
+      "short": "full-skirted satin gown",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "black tie",
+          "gala",
+          "prom",
+          "wedding guest"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      }
+    },
+    {
+      "text": "a {main} velvet dress with long fitted sleeves",
+      "short": "velvet long-sleeve dress",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "black tie",
+          "gala",
+          "prom",
+          "wedding guest"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      }
+    },
+    {
+      "text": "a {main} sequined gown with a straight silhouette",
+      "short": "sequined column gown",
+      "tier": "plausible",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "black tie",
+          "gala",
+          "prom",
+          "wedding guest"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      }
+    },
+    {
+      "text": "a {main} chiffon gown with layered sleeves",
+      "short": "chiffon gown",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "black tie",
+          "gala",
+          "prom",
+          "wedding guest"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      }
+    },
+    {
+      "text": "a {main} crepe jumpsuit with wide tailored legs",
+      "short": "tailored crepe jumpsuit",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "occasion": [
+          "cocktail",
+          "wedding guest",
+          "gala",
+          "prom"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a {accent} silk blouse and a floor-length {main} skirt",
+      "short": "blouse and long skirt",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "black tie",
+          "gala",
+          "prom",
+          "wedding guest"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      }
+    },
+    {
+      "text": "a {main} tulle gown with an embroidered bodice",
+      "short": "embroidered tulle gown",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "black tie",
+          "gala",
+          "prom",
+          "wedding guest"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      }
+    },
+    {
+      "text": "a {main} lace dress with elbow-length sleeves",
+      "short": "lace dress",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "cocktail",
+          "wedding guest",
+          "gala",
+          "prom"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      }
+    },
+    {
+      "text": "a {main} high-neck silk gown with an accordion-pleated skirt and a sculpted fan-shaped back",
+      "short": "fan-backed silk gown",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "black tie",
+          "gala",
+          "prom",
+          "wedding guest"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      }
+    },
+    {
+      "text": "a {main} crepe evening suit with a draped {accent} blouse",
+      "short": "crepe evening suit",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "cocktail",
+          "wedding guest",
+          "gala",
+          "prom"
+        ],
+        "coverage": [
+          "full"
+        ]
+      }
+    },
+    {
+      "text": "a white satin bridal gown with lace sleeves",
+      "short": "lace-sleeved bridal gown",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "age": [
+          "adult",
+          "elderly"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "ceremonial"
+        ],
+        "coverage": [
+          "full"
+        ]
+      }
+    },
+    {
+      "text": "a {main} embroidered pantsuit with a {accent} satin shell",
+      "short": "embroidered pantsuit",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "occasion": [
+          "cocktail",
+          "wedding guest",
+          "gala",
+          "prom"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} silk sari with a {accent} brocade blouse",
+      "short": "silk sari",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "ceremonial",
+          "wedding guest"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "region": [
+          "south_asian"
+        ]
+      }
+    },
+    {
+      "text": "a {main} embroidered lehenga and matching long-sleeved choli",
+      "short": "lehenga choli",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "ceremonial",
+          "wedding guest"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "region": [
+          "south_asian"
+        ]
+      }
+    },
+    {
+      "text": "a {main} sherwani and {accent} silk churidar pants",
+      "short": "sherwani",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "masculine"
+        ],
+        "occasion": [
+          "ceremonial",
+          "wedding guest"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "south_asian"
+        ]
+      }
+    },
+    {
+      "text": "a {main} anarkali suit with a flared embroidered tunic",
+      "short": "anarkali suit",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "steampunk"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "ceremonial",
+          "wedding guest"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "south_asian"
+        ]
+      }
+    },
+    {
+      "text": "a {main} silk abaya over a {accent} evening dress",
+      "short": "evening abaya",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "ceremonial",
+          "wedding guest"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "middle_eastern"
+        ]
+      }
+    },
+    {
+      "text": "a white thobe beneath a {main} gold-trimmed bisht",
+      "short": "bisht over thobe",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "masculine"
+        ],
+        "occasion": [
+          "ceremonial",
+          "wedding guest"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "middle_eastern"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "dark",
+          "muted"
+        ]
+      }
+    },
+    {
+      "text": "a {main} embroidered takchita with a matching underdress",
+      "short": "takchita",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "ceremonial",
+          "wedding guest"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "african"
+        ]
+      }
+    },
+    {
+      "text": "a {main} agbada over a matching tunic and pants",
+      "short": "agbada",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "masculine"
+        ],
+        "occasion": [
+          "ceremonial",
+          "wedding guest"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "african"
+        ]
+      }
+    },
+    {
+      "text": "a {main} lace boubou with a matching long skirt",
+      "short": "lace boubou",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "ceremonial",
+          "wedding guest"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "african"
+        ]
+      }
+    },
+    {
+      "text": "a {main} aso-oke blouse and a matching wrapper skirt",
+      "short": "aso-oke blouse, wrapper",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "ceremonial",
+          "wedding guest"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "region": [
+          "african"
+        ]
+      }
+    },
+    {
+      "text": "a white embroidered habesha kemis with woven {accent} borders",
+      "short": "habesha kemis",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "ceremonial",
+          "wedding guest"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "african"
+        ]
+      }
+    },
+    {
+      "text": "a {main} silk qipao with gold floral embroidery",
+      "short": "qipao",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "ceremonial",
+          "wedding guest"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "east_asian"
+        ]
+      }
+    },
+    {
+      "text": "a black formal kimono with a gold brocade obi",
+      "short": "formal kimono",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "occasion": [
+          "ceremonial"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "region": [
+          "east_asian"
+        ]
+      }
+    },
+    {
+      "text": "a {accent} jeogori and a full {main} chima",
+      "short": "hanbok",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "ceremonial",
+          "wedding guest"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "east_asian"
+        ]
+      }
+    },
+    {
+      "text": "{neutral} baji and a {accent} jeogori beneath a {main} silk durumagi",
+      "short": "hanbok and durumagi",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "masculine"
+        ],
+        "occasion": [
+          "ceremonial",
+          "wedding guest"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "east_asian"
+        ]
+      }
+    },
+    {
+      "text": "a {main} embroidered ao dai over {neutral} silk pants",
+      "short": "ao dai",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "ceremonial",
+          "wedding guest"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "southeast_asian"
+        ]
+      }
+    },
+    {
+      "text": "a cream silk barong Tagalog and {neutral} dress pants",
+      "short": "barong Tagalog",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "occasion": [
+          "ceremonial",
+          "wedding guest"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "masculine"
+        ],
+        "region": [
+          "southeast_asian"
+        ]
+      }
+    },
+    {
+      "text": "a {accent} brocade kebaya and a {main} batik sarong",
+      "short": "kebaya and sarong",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "ceremonial",
+          "wedding guest"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "region": [
+          "southeast_asian"
+        ]
+      }
+    },
+    {
+      "text": "a {main} silk baju kurung with a matching long skirt",
+      "short": "baju kurung",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "ceremonial",
+          "wedding guest"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "southeast_asian"
+        ]
+      }
+    },
+    {
+      "text": "a {main} baju Melayu with matching pants and a woven {accent} sampin",
+      "short": "baju Melayu",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "masculine"
+        ],
+        "occasion": [
+          "ceremonial",
+          "wedding guest"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "southeast_asian"
+        ]
+      }
+    },
+    {
+      "text": "a {main} terno gown with structured butterfly sleeves",
+      "short": "terno gown",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "ceremonial",
+          "wedding guest"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "region": [
+          "southeast_asian"
+        ]
+      }
+    },
+    {
+      "text": "a black formal jacket and a {main} tartan kilt",
+      "short": "kilt and formal jacket",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "occasion": [
+          "ceremonial",
+          "wedding guest"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "masculine"
+        ],
+        "region": [
+          "european"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "dark",
+          "muted"
+        ]
+      }
+    },
+    {
+      "text": "a {main} bunad with an embroidered bodice and white blouse",
+      "short": "bunad",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "ceremonial",
+          "wedding guest"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "region": [
+          "european"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "dark",
+          "muted"
+        ]
+      }
+    },
+    {
+      "text": "a {main} charro suit with silver embroidery and matching pants",
+      "short": "charro suit",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "steampunk"
+        ],
+        "occasion": [
+          "ceremonial",
+          "wedding guest"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "masculine"
+        ],
+        "region": [
+          "latin_american"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "dark",
+          "muted"
+        ]
+      }
+    },
+    {
+      "text": "a {accent} embroidered blouse and a full {main} skirt trimmed with {neutral} ribbons",
+      "short": "ribboned folk skirt",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "ceremonial",
+          "wedding guest"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      }
+    },
+    {
+      "text": "a black tailcoat and a finely woven tan kiekie over a black tupenu",
+      "short": "tailcoat and kiekie",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "occasion": [
+          "ceremonial"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "masculine"
+        ],
+        "region": [
+          "oceanian"
+        ]
+      }
+    },
+    {
+      "text": "a {accent} formal shirt and {main} tailored sulu",
+      "short": "sulu and formal shirt",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "occasion": [
+          "ceremonial",
+          "wedding guest"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "masculine"
+        ],
+        "region": [
+          "oceanian"
+        ]
+      }
+    },
+    {
+      "text": "a hand-beaded {main} couture gown with a sweeping train",
+      "short": "couture gown with train",
+      "tier": "plausible",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "budget": [
+          "luxury"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale",
+          "steampunk"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "occasion": [
+          "black tie",
+          "gala",
+          "prom",
+          "wedding guest"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      }
+    },
+    {
+      "text": "a {main} sculpted opera coat with a high standing collar over a {accent} silk column dress",
+      "short": "opera coat, column dress",
+      "tier": "plausible",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "budget": [
+          "luxury"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary"
+        ],
+        "occasion": [
+          "gala",
+          "ceremonial"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} architectural satin jacket with a flared peplum and a matching narrow ankle-length skirt",
+      "short": "peplum jacket set",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary"
+        ],
+        "occasion": [
+          "wedding guest",
+          "ceremonial"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} collarless silk tunic with a broad {accent} sash and matching wide palazzo pants",
+      "short": "tunic, sash, palazzos",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "era": [
+          "contemporary"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "occasion": [
+          "ceremonial",
+          "gala"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} fitted satin fishtail gown with a flared knee-length tier and long {accent} opera sleeves",
+      "short": "fishtail gown",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary"
+        ],
+        "occasion": [
+          "gala",
+          "black tie",
+          "prom"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} silk cape-sleeved evening tunic over matching tailored knee-length shorts",
+      "short": "cape-sleeved evening set",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "era": [
+          "contemporary"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "occasion": [
+          "cocktail",
+          "gala"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} satin mini dress with spaghetti straps and a draped neckline",
+      "short": "satin slip mini dress",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "coverage": [
+          "light"
+        ],
+        "occasion": [
+          "cocktail",
+          "prom"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      },
+      "adult_only": true
+    },
+    {
+      "text": "a {main} backless silk halter gown with a thigh-high side slit",
+      "short": "backless halter gown",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "occasion": [
+          "black tie",
+          "gala",
+          "prom"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      },
+      "adult_only": true
+    },
+    {
+      "text": "a {main} strapless velvet column gown with a structured bodice",
+      "short": "strapless velvet gown",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "occasion": [
+          "black tie",
+          "gala",
+          "prom"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} one-shoulder crepe midi dress with a folded neckline",
+      "short": "one-shoulder midi dress",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "occasion": [
+          "cocktail",
+          "wedding guest"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} sequined crop top and a matching high-waisted mini skirt",
+      "short": "sequined crop and mini",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "coverage": [
+          "light"
+        ],
+        "occasion": [
+          "cocktail",
+          "prom"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      },
+      "adult_only": true
+    },
+    {
+      "text": "a {main} silk gown with waist cutouts and a gathered floor-length skirt",
+      "short": "cutout silk gown",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "occasion": [
+          "black tie",
+          "gala"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} long-sleeved velvet evening jumpsuit with a {accent} satin sash",
+      "short": "velvet evening jumpsuit",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "occasion": [
+          "black tie",
+          "gala",
+          "wedding guest"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} brocade dinner suit over a {accent} long-sleeved silk shirt",
+      "short": "brocade dinner suit",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "occasion": [
+          "cocktail",
+          "wedding guest"
+        ],
+        "presentation": [
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} morning coat over a {accent} vest with a white shirt and gray striped pants",
+      "short": "morning suit",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "occasion": [
+          "ceremonial"
+        ],
+        "presentation": [
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "dark",
+          "muted"
+        ]
+      }
+    },
+    {
+      "text": "a {main} velvet smoking jacket with a quilted {accent} shawl collar over a white dress shirt and black straight pants",
+      "short": "velvet smoking jacket",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "occasion": [
+          "black tie",
+          "gala"
+        ],
+        "presentation": [
+          "masculine"
+        ],
+        "era": [
+          "contemporary"
+        ],
+        "genre": [
+          "realistic",
+          "horror"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "dark"
+        ]
+      }
+    },
+    {
+      "text": "a {main} organza ball gown with puff sleeves and {accent} embroidered flowers",
+      "short": "organza ball gown",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "occasion": [
+          "black tie",
+          "gala",
+          "prom"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} pleated chiffon midi dress with cap sleeves and a tied neckline",
+      "short": "chiffon midi dress",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "occasion": [
+          "cocktail",
+          "wedding guest"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a white crepe bridal jumpsuit with long lace sleeves and a sweeping overskirt",
+      "short": "bridal jumpsuit",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "occasion": [
+          "ceremonial"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "age": [
+          "adult",
+          "elderly"
+        ]
+      }
+    },
+    {
+      "text": "a {main} seated-cut tuxedo jacket with matching side-opening pants and a white dress shirt",
+      "short": "seated-cut tuxedo",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "occasion": [
+          "black tie",
+          "gala"
+        ],
+        "presentation": [
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "dark"
+        ]
+      }
+    },
+    {
+      "text": "a {main} draped satin cape gown with a floor-length train",
+      "short": "satin cape gown",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "occasion": [
+          "gala",
+          "black tie"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} embroidered long-sleeved kaftan over a matching silk underdress",
+      "short": "embroidered kaftan",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "occasion": [
+          "ceremonial"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "region": [
+          "african"
+        ]
+      }
+    },
+    {
+      "text": "a {main} high-collared silk blouse with bishop sleeves and {neutral} flowing satin pants",
+      "short": "bishop-sleeve blouse set",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "occasion": [
+          "cocktail",
+          "wedding guest"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} asymmetric satin top with a single sleeve and {neutral} flared evening pants",
+      "short": "one-sleeve evening top",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "formal"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "occasion": [
+          "cocktail",
+          "prom"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    }
+  ],
+  "slots": "person.palette",
+  "local_facets": {
+    "occasion": [
+      "black tie",
+      "cocktail",
+      "wedding guest",
+      "ceremonial",
+      "gala",
+      "prom"
+    ],
+    "coverage": [
+      "light",
+      "moderate",
+      "full"
+    ],
+    "presentation": [
+      "feminine",
+      "masculine"
+    ]
+  },
+  "context": {
+    "takes": {
+      "climate": {
+        "mismatch": "rare",
+        "factor": 0.1
+      },
+      "presentation": {
+        "mismatch": "drop"
+      }
+    }
+  }
+}

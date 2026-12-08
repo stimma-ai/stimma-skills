@@ -1,0 +1,236 @@
+{
+  "id": "person.skin_tone",
+  "label": "Skin tone",
+  "description": "Skin color and visible complexion variation across the full tonal range.",
+  "pos": "adjective phrase",
+  "frame": "___ skin",
+  "notes": "Literal tone and visible complexion variation only. Each tone carries its broad skin_family; drawn after a person's descent, tones outside that descent's typical families are rare (weight x0.02), never excluded. Broad base tones have equal typical tiers; freckles, sun spots and depigmentation are separate visual variations within this leaf, never typical: freckled and sun-spotted tones are plausible, depigmented ones unusual. No food comparisons, group labels or health judgments.",
+  "facets": [
+    "genre"
+  ],
+  "closed": true,
+  "values": [
+    {
+      "text": "very fair",
+      "tier": "typical",
+      "tags": {
+        "skin_family": [
+          "fair"
+        ]
+      }
+    },
+    {
+      "text": "fair",
+      "tier": "typical",
+      "tags": {
+        "skin_family": [
+          "fair"
+        ]
+      }
+    },
+    {
+      "text": "light beige",
+      "tier": "typical",
+      "tags": {
+        "skin_family": [
+          "fair",
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "warm beige",
+      "tier": "typical",
+      "tags": {
+        "skin_family": [
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "medium beige",
+      "tier": "typical",
+      "tags": {
+        "skin_family": [
+          "light",
+          "medium"
+        ]
+      }
+    },
+    {
+      "text": "light brown",
+      "tier": "typical",
+      "tags": {
+        "skin_family": [
+          "medium",
+          "brown"
+        ]
+      }
+    },
+    {
+      "text": "medium brown",
+      "tier": "typical",
+      "tags": {
+        "skin_family": [
+          "brown"
+        ]
+      }
+    },
+    {
+      "text": "deep brown",
+      "tier": "typical",
+      "tags": {
+        "skin_family": [
+          "brown",
+          "deep"
+        ]
+      }
+    },
+    {
+      "text": "very deep brown",
+      "tier": "typical",
+      "tags": {
+        "skin_family": [
+          "deep"
+        ]
+      }
+    },
+    {
+      "text": "golden-brown",
+      "tier": "typical",
+      "tags": {
+        "skin_family": [
+          "medium",
+          "brown"
+        ]
+      }
+    },
+    {
+      "text": "olive",
+      "tier": "typical",
+      "tags": {
+        "skin_family": [
+          "light",
+          "medium"
+        ]
+      }
+    },
+    {
+      "text": "fair and freckled",
+      "tier": "plausible",
+      "tags": {
+        "skin_family": [
+          "fair"
+        ]
+      }
+    },
+    {
+      "text": "light brown and freckled",
+      "tier": "plausible",
+      "tags": {
+        "skin_family": [
+          "medium",
+          "brown"
+        ]
+      }
+    },
+    {
+      "text": "deep brown and freckled",
+      "tier": "plausible",
+      "tags": {
+        "skin_family": [
+          "brown",
+          "deep"
+        ]
+      }
+    },
+    {
+      "text": "fair and patchily depigmented",
+      "short": "fair, depigmented",
+      "tier": "unusual",
+      "tags": {
+        "skin_family": [
+          "fair"
+        ]
+      }
+    },
+    {
+      "text": "medium brown and patchily depigmented",
+      "short": "brown, depigmented",
+      "tier": "unusual",
+      "tags": {
+        "skin_family": [
+          "brown"
+        ]
+      }
+    },
+    {
+      "text": "deep brown and patchily depigmented",
+      "short": "deep brown, depigmented",
+      "tier": "unusual",
+      "tags": {
+        "skin_family": [
+          "brown",
+          "deep"
+        ]
+      }
+    },
+    {
+      "text": "fair and sun-spotted",
+      "tier": "plausible",
+      "tags": {
+        "skin_family": [
+          "fair"
+        ],
+        "life_stage": [
+          "middle-aged",
+          "older",
+          "elderly"
+        ]
+      }
+    },
+    {
+      "text": "light brown and sun-spotted",
+      "short": "light brown, sun-spotted",
+      "tier": "plausible",
+      "tags": {
+        "skin_family": [
+          "medium",
+          "brown"
+        ],
+        "life_stage": [
+          "middle-aged",
+          "older",
+          "elderly"
+        ]
+      }
+    },
+    {
+      "text": "deep brown and sun-spotted",
+      "short": "deep brown, sun-spotted",
+      "tier": "plausible",
+      "tags": {
+        "skin_family": [
+          "brown",
+          "deep"
+        ],
+        "life_stage": [
+          "middle-aged",
+          "older",
+          "elderly"
+        ]
+      }
+    }
+  ],
+  "context": {
+    "takes": {
+      "skin_family": {
+        "mismatch": "rare",
+        "factor": 0.02
+      },
+      "life_stage": {
+        "mismatch": "drop"
+      }
+    }
+  }
+}

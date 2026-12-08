@@ -1,0 +1,947 @@
+{
+ "id": "lighting.natural",
+ "label": "Natural light",
+ "description": "Named sunlight, skylight, window light, twilight, moonlight, and weather-shaped natural lighting looks.",
+ "pos": "noun phrase",
+ "frame": "lit by ___",
+ "notes": "Named natural illumination belongs here, phrased to follow “lit by.” lighting.indoor_practical owns flames and visible fixtures; lighting.studio owns photographic setups, and lighting.dramatic owns designed cinematic effects. Time-of-day, space, and climate tags keep each look tied to compatible conditions. The space tag is the setting a look needs: window sources need an indoor subject, sky and sun looks an outdoor one (or either, for sunlight through a window), underwater sunlight an underwater scene; such a look is drawn only once the prompt or a drawn place states that setting (context.takes.space.unstated), and soft natural light and bright natural daylight need none. Looks that place the scene somewhere more specific than its space (ice caves, auroras, canyons, snowfields, beaches, mountains, forests, an eclipse) are opt-in: drawn only when the prompt's words or the user ask for them. The two golden-hour entries distinguish broad warmth from low raking light.",
+ "facets": [
+  "space",
+  "time_of_day",
+  "climate"
+ ],
+ "closed": false,
+ "values": [
+  {
+   "text": "golden hour sunlight",
+   "short": "golden hour sun",
+   "look": "Low warm sunlight bathes the scene in amber, with soft golden highlights and long shadows.",
+   "tier": "typical",
+   "tags": {
+    "space": [
+     "indoor",
+     "outdoor"
+    ],
+    "time_of_day": [
+     "golden_hour"
+    ],
+    "mood": [
+     "warm",
+     "dramatic"
+    ],
+    "source": [
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": "low golden-hour sun raking across the scene",
+   "short": "golden hour",
+   "look": "Nearly horizontal sunlight skims surfaces, emphasizing texture and casting very long lateral shadows.",
+   "tier": "plausible",
+   "tags": {
+    "space": [
+     "indoor",
+     "outdoor"
+    ],
+    "time_of_day": [
+     "golden_hour"
+    ],
+    "mood": [
+     "warm",
+     "dramatic"
+    ],
+    "source": [
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": "overcast daylight",
+   "short": "overcast daylight",
+   "look": "A cloud-covered sky spreads soft, cool light evenly, with faint shadows and subdued highlights.",
+   "tier": "typical",
+   "tags": {
+    "space": [
+     "outdoor"
+    ],
+    "time_of_day": [
+     "day"
+    ],
+    "mood": [
+     "soft",
+     "cool"
+    ],
+    "source": [
+     "sky"
+    ]
+   }
+  },
+  {
+   "text": "harsh midday sun",
+   "short": "midday sun",
+   "look": "Bright overhead sun makes short, hard shadows, deep eye sockets, and strong highlights.",
+   "tier": "typical",
+   "tags": {
+    "space": [
+     "outdoor"
+    ],
+    "time_of_day": [
+     "day"
+    ],
+    "mood": [
+     "harsh"
+    ],
+    "source": [
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": "open shade",
+   "short": "open shade",
+   "look": "Cool skylight fills a shaded subject while the sunlit background stays brighter and warmer.",
+   "tier": "typical",
+   "tags": {
+    "space": [
+     "outdoor"
+    ],
+    "time_of_day": [
+     "day"
+    ],
+    "mood": [
+     "soft",
+     "cool"
+    ],
+    "source": [
+     "sky"
+    ]
+   }
+  },
+  {
+   "text": "dappled sunlight through leaves",
+   "short": "dappled sunlight",
+   "look": "Small irregular patches of bright sun and leaf-shaped shadow scatter over the subject.",
+   "tier": "typical",
+   "tags": {
+    "space": [
+     "outdoor"
+    ],
+    "time_of_day": [
+     "dawn",
+     "day",
+     "golden_hour"
+    ],
+    "mood": [
+     "dramatic"
+    ],
+    "source": [
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": "window light",
+   "short": "window light",
+   "look": "Daylight enters from one side through a window, falling off into soft shadow across the room.",
+   "tier": "typical",
+   "tags": {
+    "space": [
+     "indoor"
+    ],
+    "time_of_day": [
+     "dawn",
+     "day",
+     "golden_hour"
+    ],
+    "mood": [
+     "soft"
+    ],
+    "source": [
+     "window",
+     "sky"
+    ]
+   }
+  },
+  {
+   "text": "north-facing window light",
+   "short": "north window light",
+   "look": "Cool, steady indirect daylight from a window shapes the subject without a direct sun patch.",
+   "tier": "plausible",
+   "tags": {
+    "space": [
+     "indoor"
+    ],
+    "time_of_day": [
+     "dawn",
+     "day",
+     "golden_hour"
+    ],
+    "mood": [
+     "soft"
+    ],
+    "source": [
+     "window",
+     "sky"
+    ]
+   }
+  },
+  {
+   "text": "sun backlight with lens flare",
+   "short": "sun flare backlight",
+   "look": "Sun behind the subject outlines hair and edges, with washed highlights and flare across the lens.",
+   "tier": "typical",
+   "tags": {
+    "space": [
+     "outdoor"
+    ],
+    "time_of_day": [
+     "dawn",
+     "day",
+     "golden_hour"
+    ],
+    "mood": [
+     "warm",
+     "dramatic"
+    ],
+    "source": [
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": "bright-sky silhouette lighting",
+   "short": "sky silhouette",
+   "look": "A bright sky leaves the foreground subject as a nearly black outline with little interior detail.",
+   "tier": "plausible",
+   "tags": {
+    "space": [
+     "outdoor"
+    ],
+    "time_of_day": [
+     "dawn",
+     "day",
+     "golden_hour",
+     "dusk"
+    ],
+    "mood": [
+     "dramatic"
+    ],
+    "source": [
+     "sky"
+    ]
+   }
+  },
+  {
+   "text": "sunset afterglow",
+   "short": "sunset afterglow",
+   "look": "After the sun drops below the horizon, peach and rose sky light softly colors the scene without direct shadows.",
+   "tier": "typical",
+   "tags": {
+    "space": [
+     "indoor",
+     "outdoor"
+    ],
+    "time_of_day": [
+     "dusk"
+    ],
+    "mood": [
+     "soft",
+     "warm"
+    ],
+    "source": [
+     "sky"
+    ]
+   }
+  },
+  {
+   "text": "blue hour light",
+   "short": "blue hour",
+   "look": "Deep blue twilight wraps the scene in cool, low-contrast light after sunset or before sunrise.",
+   "tier": "typical",
+   "tags": {
+    "space": [
+     "indoor",
+     "outdoor"
+    ],
+    "time_of_day": [
+     "dawn",
+     "dusk"
+    ],
+    "mood": [
+     "soft",
+     "cool",
+     "moody"
+    ],
+    "source": [
+     "sky"
+    ]
+   }
+  },
+  {
+   "text": "moonlight",
+   "short": "moonlight",
+   "look": "Dim silvery light creates cool highlights and long shadows against a dark night scene.",
+   "tier": "typical",
+   "tags": {
+    "space": [
+     "indoor",
+     "outdoor"
+    ],
+    "time_of_day": [
+     "night"
+    ],
+    "mood": [
+     "soft",
+     "cool",
+     "moody"
+    ],
+    "source": [
+     "moon"
+    ]
+   }
+  },
+  {
+   "text": "starlight",
+   "short": "starlight",
+   "look": "Extremely faint light leaves the landscape dark, with a clear star-filled sky and barely visible contours.",
+   "tier": "unusual",
+   "tags": {
+    "space": [
+     "outdoor"
+    ],
+    "time_of_day": [
+     "night"
+    ],
+    "mood": [
+     "soft",
+     "cool",
+     "moody"
+    ],
+    "source": [
+     "sky"
+    ]
+   }
+  },
+  {
+   "text": "foggy diffuse light",
+   "short": "foggy light",
+   "look": "Pale light fills thick fog, dissolving distant edges and greatly reducing contrast.",
+   "tier": "typical",
+   "tags": {
+    "space": [
+     "outdoor"
+    ],
+    "time_of_day": [
+     "dawn",
+     "day",
+     "golden_hour"
+    ],
+    "mood": [
+     "soft"
+    ],
+    "source": [
+     "sky"
+    ]
+   }
+  },
+  {
+   "text": "snow-bounce light",
+   "short": "snow bounce",
+   "look": "Bright snow reflects cool daylight upward, filling shadows under faces and making the scene unusually luminous.",
+   "tier": "plausible",
+   "tags": {
+    "space": [
+     "outdoor"
+    ],
+    "time_of_day": [
+     "day"
+    ],
+    "climate": [
+     "cold"
+    ],
+    "mood": [
+     "harsh",
+     "cool"
+    ],
+    "source": [
+     "sun"
+    ]
+   },
+   "opt_in": true
+  },
+  {
+   "text": "post-rain sunlight",
+   "short": "after-rain sunlight",
+   "look": "Clear sunlight catches wet surfaces in bright reflections against freshly darkened ground.",
+   "tier": "plausible",
+   "tags": {
+    "space": [
+     "outdoor"
+    ],
+    "time_of_day": [
+     "dawn",
+     "day",
+     "golden_hour"
+    ],
+    "mood": [
+     "dramatic"
+    ],
+    "source": [
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": "god rays through mist",
+   "short": "mist god rays",
+   "look": "Distinct shafts of sunlight become visible in mist between trees, with soft glowing air around each beam.",
+   "tier": "plausible",
+   "tags": {
+    "space": [
+     "outdoor"
+    ],
+    "time_of_day": [
+     "dawn",
+     "day",
+     "golden_hour"
+    ],
+    "mood": [
+     "soft",
+     "dramatic"
+    ],
+    "source": [
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": "crepuscular rays",
+   "short": "crepuscular rays",
+   "look": "Broad fans of sunbeams spread from breaks in clouds toward the horizon.",
+   "tier": "plausible",
+   "tags": {
+    "space": [
+     "outdoor"
+    ],
+    "time_of_day": [
+     "dawn",
+     "day",
+     "golden_hour"
+    ],
+    "mood": [
+     "dramatic"
+    ],
+    "source": [
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": "dawn light",
+   "short": "dawn light",
+   "look": "Pale light gathers along the horizon before sunrise, leaving the foreground cool and dim.",
+   "tier": "plausible",
+   "tags": {
+    "space": [
+     "outdoor"
+    ],
+    "time_of_day": [
+     "dawn"
+    ],
+    "mood": [
+     "soft"
+    ],
+    "source": [
+     "sky"
+    ]
+   }
+  },
+  {
+   "text": "alpenglow",
+   "short": "alpenglow",
+   "look": "High peaks catch pink or reddish light while lower slopes remain in cool shadow.",
+   "tier": "plausible",
+   "tags": {
+    "space": [
+     "outdoor"
+    ],
+    "time_of_day": [
+     "dawn",
+     "dusk"
+    ],
+    "mood": [
+     "soft",
+     "warm"
+    ],
+    "source": [
+     "sky"
+    ]
+   },
+   "opt_in": true
+  },
+  {
+   "text": "canyon bounce light",
+   "short": "canyon bounce",
+   "look": "Sunlit red rock reflects warm orange light into shaded canyon walls and recesses.",
+   "tier": "plausible",
+   "tags": {
+    "space": [
+     "outdoor"
+    ],
+    "time_of_day": [
+     "dawn",
+     "day",
+     "golden_hour"
+    ],
+    "mood": [
+     "warm"
+    ],
+    "source": [
+     "sun"
+    ]
+   },
+   "opt_in": true
+  },
+  {
+   "text": "sand-bounced sunlight",
+   "short": "sand bounce",
+   "look": "Pale sand reflects warm sunlight upward, brightening lower faces and shadows beneath objects.",
+   "tier": "plausible",
+   "tags": {
+    "space": [
+     "outdoor"
+    ],
+    "time_of_day": [
+     "dawn",
+     "day",
+     "golden_hour"
+    ],
+    "mood": [
+     "harsh"
+    ],
+    "source": [
+     "sun"
+    ]
+   },
+   "opt_in": true
+  },
+  {
+   "text": "water-bounced sunlight",
+   "short": "water bounce",
+   "look": "Sunlight reflected from nearby water throws a shimmering wash upward onto the subject.",
+   "tier": "plausible",
+   "tags": {
+    "space": [
+     "outdoor"
+    ],
+    "time_of_day": [
+     "dawn",
+     "day",
+     "golden_hour"
+    ],
+    "mood": [
+     "soft"
+    ],
+    "source": [
+     "sun"
+    ]
+   },
+   "opt_in": true
+  },
+  {
+   "text": "curtain-filtered daylight",
+   "short": "curtain-filtered light",
+   "look": "Sheer curtains spread window light into a broad gentle glow, with softened edges on shadows.",
+   "tier": "typical",
+   "tags": {
+    "space": [
+     "indoor"
+    ],
+    "time_of_day": [
+     "dawn",
+     "day",
+     "golden_hour"
+    ],
+    "mood": [
+     "soft"
+    ],
+    "source": [
+     "window",
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": "skylight daylight",
+   "short": "skylight",
+   "look": "Cool daylight falls from an opening overhead, brightening upper surfaces and leaving recesses below darker.",
+   "tier": "plausible",
+   "tags": {
+    "space": [
+     "indoor"
+    ],
+    "time_of_day": [
+     "dawn",
+     "day",
+     "golden_hour"
+    ],
+    "mood": [
+     "soft"
+    ],
+    "source": [
+     "window",
+     "sky"
+    ]
+   }
+  },
+  {
+   "text": "sunlight through window blinds",
+   "short": "sun through blinds",
+   "look": "Parallel bars of direct sunlight and dark shadow cross the room and subject.",
+   "tier": "plausible",
+   "tags": {
+    "space": [
+     "indoor"
+    ],
+    "time_of_day": [
+     "dawn",
+     "day",
+     "golden_hour"
+    ],
+    "mood": [
+     "harsh",
+     "dramatic"
+    ],
+    "source": [
+     "window",
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": "paper-screen daylight",
+   "short": "paper-screen daylight",
+   "look": "A translucent paper window becomes a softly glowing rectangle with flat, even light close to it.",
+   "tier": "plausible",
+   "tags": {
+    "space": [
+     "indoor"
+    ],
+    "time_of_day": [
+     "dawn",
+     "day",
+     "golden_hour"
+    ],
+    "mood": [
+     "soft"
+    ],
+    "source": [
+     "window",
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": "clerestory window light",
+   "short": "clerestory light",
+   "look": "Daylight enters high side windows, making bright bands near the ceiling above a darker lower room.",
+   "tier": "plausible",
+   "tags": {
+    "space": [
+     "indoor"
+    ],
+    "time_of_day": [
+     "dawn",
+     "day",
+     "golden_hour"
+    ],
+    "mood": [
+     "soft"
+    ],
+    "source": [
+     "window",
+     "sky"
+    ]
+   }
+  },
+  {
+   "text": "sunlight through a lattice",
+   "short": "lattice sunlight",
+   "look": "A lattice casts a repeating grid of small sunlit shapes across nearby surfaces.",
+   "tier": "plausible",
+   "tags": {
+    "space": [
+     "indoor"
+    ],
+    "time_of_day": [
+     "dawn",
+     "day",
+     "golden_hour"
+    ],
+    "mood": [
+     "dramatic"
+    ],
+    "source": [
+     "window",
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": "hazy sunlight",
+   "short": "hazy sunlight",
+   "look": "Thin atmospheric haze gives distant objects a pale warm veil while nearby shadows remain visible.",
+   "tier": "plausible",
+   "tags": {
+    "space": [
+     "outdoor"
+    ],
+    "time_of_day": [
+     "dawn",
+     "day",
+     "golden_hour"
+    ],
+    "mood": [
+     "soft",
+     "warm"
+    ],
+    "source": [
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": "storm light",
+   "short": "storm light",
+   "look": "A break in heavy clouds lights the foreground brightly against a dark blue-gray sky.",
+   "tier": "plausible",
+   "tags": {
+    "space": [
+     "outdoor"
+    ],
+    "time_of_day": [
+     "dawn",
+     "day",
+     "golden_hour"
+    ],
+    "mood": [
+     "dramatic",
+     "cool"
+    ],
+    "source": [
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": "ice-cave daylight",
+   "short": "ice-cave light",
+   "look": "Daylight passing through thick ice fills the scene with saturated blue and glowing translucent walls.",
+   "tier": "unusual",
+   "tags": {
+    "space": [
+     "outdoor"
+    ],
+    "time_of_day": [
+     "day"
+    ],
+    "climate": [
+     "cold"
+    ],
+    "mood": [
+     "soft",
+     "cool",
+     "moody"
+    ],
+    "source": [
+     "sky"
+    ]
+   },
+   "opt_in": true
+  },
+  {
+   "text": "aurora light",
+   "short": "aurora",
+   "look": "Green and violet curtains of light glow across the night sky above a dim landscape.",
+   "tier": "unusual",
+   "tags": {
+    "space": [
+     "outdoor"
+    ],
+    "time_of_day": [
+     "night"
+    ],
+    "mood": [
+     "soft",
+     "cool",
+     "moody"
+    ],
+    "source": [
+     "sky"
+    ],
+    "climate": [
+     "cold"
+    ]
+   },
+   "opt_in": true
+  },
+  {
+   "text": "solar-eclipse light",
+   "short": "eclipse light",
+   "look": "An eclipsed sun leaves the daytime landscape dim and eerie beneath a darkened sky.",
+   "tier": "unusual",
+   "tags": {
+    "space": [
+     "outdoor"
+    ],
+    "time_of_day": [
+     "day"
+    ],
+    "mood": [
+     "cool",
+     "dramatic",
+     "moody"
+    ],
+    "source": [
+     "sun"
+    ]
+   },
+   "opt_in": true
+  },
+  {
+   "text": "underwater sunlight",
+   "short": "underwater sunlight",
+   "look": "Sunbeams descend through blue-green water, fading with depth and catching suspended particles.",
+   "tier": "plausible",
+   "tags": {
+    "space": [
+     "underwater"
+    ],
+    "time_of_day": [
+     "day"
+    ],
+    "source": [
+     "sun"
+    ],
+    "mood": [
+     "cool",
+     "dramatic"
+    ]
+   }
+  },
+  {
+   "text": "forest shade",
+   "short": "forest shade",
+   "look": "A dense leafy canopy gives deep shade a green cast, with soft light reflected from surrounding foliage.",
+   "tier": "plausible",
+   "tags": {
+    "space": [
+     "outdoor"
+    ],
+    "time_of_day": [
+     "day"
+    ],
+    "source": [
+     "sky"
+    ],
+    "mood": [
+     "soft",
+     "cool"
+    ]
+   },
+   "opt_in": true
+  },
+  {
+   "text": "whiteout daylight",
+   "short": "whiteout daylight",
+   "look": "Snow and overcast sky merge into a nearly seamless white field with little horizon or shadow definition.",
+   "tier": "unusual",
+   "tags": {
+    "space": [
+     "outdoor"
+    ],
+    "time_of_day": [
+     "day"
+    ],
+    "climate": [
+     "cold"
+    ],
+    "mood": [
+     "soft",
+     "cool"
+    ],
+    "source": [
+     "sky"
+    ]
+   },
+   "opt_in": true
+  },
+  {
+   "text": "soft natural light",
+   "tier": "typical",
+   "look": "Gentle daylight from no single visible source wraps the subject softly, with mild shadows and true colors.",
+   "tags": {
+    "space": "any",
+    "time_of_day": [
+     "dawn",
+     "day",
+     "golden_hour"
+    ],
+    "source": [
+     "sky"
+    ],
+    "mood": [
+     "soft"
+    ]
+   }
+  },
+  {
+   "text": "bright natural daylight",
+   "short": "bright daylight",
+   "tier": "typical",
+   "look": "Clear daylight lights the subject brightly and evenly, with crisp but unforced shadows and clean color.",
+   "tags": {
+    "space": "any",
+    "time_of_day": [
+     "day"
+    ],
+    "source": [
+     "sky",
+     "sun"
+    ]
+   }
+  }
+ ],
+ "local_facets": {
+  "source": [
+   "sun",
+   "sky",
+   "window",
+   "moon"
+  ],
+  "mood": [
+   "soft",
+   "cool",
+   "harsh",
+   "dramatic",
+   "warm",
+   "moody"
+  ]
+ },
+ "context": {
+  "takes": {
+   "time_of_day": {
+    "mismatch": "never"
+   },
+   "space": {
+    "mismatch": "never",
+    "unstated": "opt_in"
+   },
+   "climate": {
+    "mismatch": "rare",
+    "factor": 0.2
+   }
+  }
+ }
+}

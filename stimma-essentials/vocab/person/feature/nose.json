@@ -1,0 +1,484 @@
+{
+ "id": "person.feature.nose",
+ "label": "Nose",
+ "description": "Nose size, bridge, tip and nostril shape in restrained visual terms.",
+ "pos": "noun phrase",
+ "frame": "a person with ___",
+ "notes": "Short descriptions of visible nose anatomy, avoiding extreme shapes that invite caricature. Scars belong in person.feature.skin_marks and pores belong in person.feature.skin_texture. Strength 1 names a mild detail; strength 2 names a clearly visible feature. Life-stage tags exclude incompatible ages. Its plain value says nothing notable about this part: when the part varies it is drawn most of the time and adds no words; picked, it is written. Values marked \"distinctive\" (scars, birthmarks, vitiligo, prominent marks, strongly unusual features) are strength 2, or strength 1 at the unusual tier, so few faces show one unasked.",
+ "facets": [],
+ "closed": true,
+ "strict": true,
+ "plain": "a nose of average size and shape",
+ "catalog": false,
+ "local_facets": {
+  "aspect": [
+   "plain",
+   "size",
+   "bridge",
+   "tip",
+   "nostrils"
+  ]
+ },
+ "context": {
+  "takes": {
+   "life_stage": {
+    "mismatch": "drop"
+   }
+  }
+ },
+ "shares": {
+  "aspect": {
+   "plain": 0.7,
+   "size": 0.075,
+   "bridge": 0.09,
+   "tip": 0.075,
+   "nostrils": 0.06
+  }
+ },
+ "values": [
+  {
+   "text": "a nose of average size and shape",
+   "short": "nothing notable",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "plain"
+    ]
+   }
+  },
+  {
+   "text": "a slightly small nose",
+   "short": "slightly small nose",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "size"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a slightly long nose",
+   "short": "slightly long nose",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "size"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a broad nose",
+   "short": "broad nose",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "size"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a narrow nose",
+   "short": "narrow nose",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "size"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a short nose",
+   "short": "short nose",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "size"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a gently curved nose bridge",
+   "short": "gently curved bridge",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "bridge"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a nearly straight nose bridge",
+   "short": "nearly straight bridge",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "bridge"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a low nose bridge",
+   "short": "low nose bridge",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "bridge"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a high nose bridge",
+   "short": "high nose bridge",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "bridge"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a broad nose bridge",
+   "short": "broad nose bridge",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "bridge"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a narrow nose bridge",
+   "short": "narrow nose bridge",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "bridge"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a small bump on the nose bridge",
+   "short": "bridge bump",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "bridge"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a nose bridge bent to one side",
+   "short": "off-center nose bridge",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "bridge"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   },
+   "distinctive": true
+  },
+  {
+   "text": "a softly rounded nose tip",
+   "short": "softly rounded tip",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "tip"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a slightly upturned nose tip",
+   "short": "slightly upturned tip",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "tip"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a full nose tip",
+   "short": "full nose tip",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "tip"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a narrow nose tip",
+   "short": "narrow nose tip",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "tip"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a shallow cleft in the nose tip",
+   "short": "cleft nose tip",
+   "tier": "unusual",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "tip"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   },
+   "distinctive": true
+  },
+  {
+   "text": "slightly narrow nostrils",
+   "short": "slightly narrow nostrils",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "nostrils"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "rounded nostrils",
+   "short": "rounded nostrils",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "nostrils"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a broad nostril base",
+   "short": "broad nostril base",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "nostrils"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "nostrils of visibly different sizes",
+   "short": "unequal nostrils",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "nostrils"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   },
+   "distinctive": true
+  }
+ ]
+}

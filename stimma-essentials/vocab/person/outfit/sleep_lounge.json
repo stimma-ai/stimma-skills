@@ -1,0 +1,1575 @@
+{
+  "id": "person.outfit.sleep_lounge",
+  "label": "Sleep and lounge outfits",
+  "description": "Sleepwear and soft indoor leisure outfits described as complete garment combinations.",
+  "pos": "noun phrase",
+  "frame": "wearing ___",
+  "notes": "Complete pajamas, nightgowns, robes over underlayers, and relaxed home clothes. Casual owns everyday streetwear; athletic owns workout clothes; summer owns swimwear. Excludes underwear-only looks, bedclothes, props, locations, and body descriptions. Palette roles coordinate garment colors; white and undyed historical shifts retain intrinsic colors. Coverage describes garment extent. Historical dyed looks use muted, earthy or light schemes.",
+  "facets": [
+    "presentation",
+    "age",
+    "era",
+    "genre",
+    "climate",
+    "formality",
+    "budget",
+    "region"
+  ],
+  "closed": false,
+  "untagged": {
+    "genre": [
+      "realistic"
+    ],
+    "era": [
+      "contemporary"
+    ]
+  },
+  "values": [
+    {
+      "text": "a {main} cotton pajama shirt and matching loose pants",
+      "short": "cotton pajamas",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "kind": [
+          "pajamas"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} jersey T-shirt and soft {neutral} lounge pants",
+      "short": "tee and lounge pants",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "kind": [
+          "loungewear"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} waffle-knit top and matching drawstring bottoms",
+      "short": "waffle-knit set",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "kind": [
+          "loungewear"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} flannel pajama shirt and pants with {main} and {accent} checks",
+      "short": "flannel check pajamas",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "kind": [
+          "pajamas"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a white cotton nightgown with long sleeves",
+      "short": "long-sleeved nightgown",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale"
+        ],
+        "era": [
+          "medieval",
+          "early_modern",
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "kind": [
+          "nightdress"
+        ],
+        "coverage": [
+          "full"
+        ]
+      }
+    },
+    {
+      "text": "a {main} satin pajama shirt and matching wide-leg pants",
+      "short": "satin pajamas",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "kind": [
+          "pajamas"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cotton tank and {neutral} jersey sleep shorts",
+      "short": "tank and sleep shorts",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "kind": [
+          "pajamas"
+        ],
+        "coverage": [
+          "light"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} fleece pullover and {neutral} lounge leggings",
+      "short": "fleece and leggings",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "kind": [
+          "loungewear"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cotton robe over pajamas with {accent} and {neutral} stripes",
+      "short": "robe over pajamas",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "kind": [
+          "robe"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} terrycloth robe over a {neutral} cotton nightgown",
+      "short": "robe over nightgown",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "kind": [
+          "robe"
+        ],
+        "coverage": [
+          "full"
+        ]
+      }
+    },
+    {
+      "text": "a {main} fleece onesie with ribbed ankle cuffs",
+      "short": "fleece onesie",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "kind": [
+          "other"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} lounge cardigan and matching knitted pants",
+      "short": "knit lounge set",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "kind": [
+          "loungewear"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} thermal top and {neutral} ribbed leggings",
+      "short": "thermal top, leggings",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "climate": [
+          "cold",
+          "temperate"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "kind": [
+          "loungewear"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} flannel nightshirt with {accent} plaid and a curved hem",
+      "short": "flannel nightshirt",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "kind": [
+          "other"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cotton sleep romper with short sleeves",
+      "short": "sleep romper",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "age": [
+          "child"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "kind": [
+          "other"
+        ],
+        "coverage": [
+          "light"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} fleece sleepsuit with covered feet",
+      "short": "footed sleepsuit",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "age": [
+          "child"
+        ],
+        "climate": [
+          "cold",
+          "temperate"
+        ],
+        "era": [
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "kind": [
+          "other"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cotton pajama top and matching capri pants",
+      "short": "pajamas with capris",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "kind": [
+          "pajamas"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} jersey nightgown with short sleeves",
+      "short": "jersey nightgown",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "kind": [
+          "nightdress"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      }
+    },
+    {
+      "text": "a {main} knit hoodie and {neutral} lounge joggers",
+      "short": "hoodie and joggers",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "kind": [
+          "loungewear"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} silk camisole and matching loose pajama pants",
+      "short": "cami and pajama pants",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "kind": [
+          "pajamas"
+        ],
+        "coverage": [
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} satin robe over a matching knee-length nightgown",
+      "short": "satin robe and nightgown",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "kind": [
+          "robe"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cotton kurta and loose {neutral} pajama pants",
+      "short": "kurta and pajama pants",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "region": [
+          "south_asian"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror",
+          "fantasy",
+          "fairy_tale"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "kind": [
+          "pajamas"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} jinbei jacket and matching cotton shorts",
+      "short": "jinbei",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "region": [
+          "east_asian"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "kind": [
+          "pajamas"
+        ],
+        "coverage": [
+          "light"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} quilted robe over {neutral} thermal pajamas",
+      "short": "robe over thermals",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "climate": [
+          "cold"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "kind": [
+          "robe"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} sleeveless quilted lounge vest over a {accent} ribbed top and {neutral} wide cropped pants",
+      "short": "quilted lounge vest",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary"
+        ],
+        "kind": [
+          "loungewear"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} velour zip jacket and matching lounge pants",
+      "short": "velour lounge set",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "kind": [
+          "loungewear"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cotton tunic and {neutral} sleep leggings",
+      "short": "tunic and sleep leggings",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "kind": [
+          "loungewear"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} waffle-knit henley and {neutral} lounge shorts",
+      "short": "henley and lounge shorts",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "19th_century",
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "kind": [
+          "loungewear"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} jersey lounge dress with loose elbow-length sleeves",
+      "short": "jersey lounge dress",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "kind": [
+          "loungewear"
+        ],
+        "coverage": [
+          "moderate"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cotton sleep shirt and matching cuffed shorts",
+      "short": "sleep shirt and shorts",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "kind": [
+          "pajamas"
+        ],
+        "coverage": [
+          "light"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} fleece robe over {neutral} jersey pajamas",
+      "short": "fleece robe, pajamas",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "climate": [
+          "cold",
+          "temperate"
+        ],
+        "era": [
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "kind": [
+          "robe"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} hooded lounge tunic and {neutral} stretch pants",
+      "short": "hooded lounge tunic",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "kind": [
+          "loungewear"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} pointelle-knit long-sleeved sleep top and matching flared pants with broad {accent} lace ankle ruffles",
+      "short": "pointelle ruffle pajamas",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "kind": [
+          "pajamas"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} cotton wrap robe over {neutral} sleep shorts",
+      "short": "wrap robe, sleep shorts",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "1900s_1940s",
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "kind": [
+          "robe"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "an oversized {main} sweatshirt and {accent} jersey lounge shorts",
+      "short": "sweatshirt and shorts",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "kind": [
+          "loungewear"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} ankle-length jersey sleep dress with a racerback and deep side slits",
+      "short": "racerback sleep dress",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary"
+        ],
+        "kind": [
+          "nightdress"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      }
+    },
+    {
+      "text": "a soft {main} wool bedgown over a white linen underdress",
+      "short": "bedgown",
+      "tier": "typical",
+      "tags": {
+        "genre": [
+          "realistic",
+          "fantasy",
+          "fairy_tale",
+          "horror"
+        ],
+        "era": [
+          "medieval",
+          "early_modern"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "kind": [
+          "robe"
+        ],
+        "coverage": [
+          "full"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a pair of {main} loose cotton boxer sleep shorts with a {accent} drawstring",
+      "short": "boxer sleep shorts",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary"
+        ],
+        "kind": [
+          "other"
+        ],
+        "coverage": [
+          "light"
+        ],
+        "presentation": [
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} short-sleeved jersey sleep top and matching cropped harem pants",
+      "short": "harem pajamas",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary"
+        ],
+        "kind": [
+          "pajamas"
+        ],
+        "coverage": [
+          "moderate"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      }
+    },
+    {
+      "text": "a {main} bias-cut silk nightgown with a plunging lace-inset neckline and an open back",
+      "short": "silk slip nightgown",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary"
+        ],
+        "kind": [
+          "nightdress"
+        ],
+        "coverage": [
+          "light"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      },
+      "adult_only": true
+    },
+    {
+      "text": "a {main} sheer chiffon floor-length robe over a {accent} lace camisole and matching briefs",
+      "short": "sheer robe, cami, briefs",
+      "tier": "typical",
+      "tags": {
+        "formality": [
+          "casual"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ],
+        "era": [
+          "contemporary"
+        ],
+        "kind": [
+          "robe"
+        ],
+        "coverage": [
+          "light"
+        ],
+        "presentation": [
+          "feminine"
+        ]
+      },
+      "adult_only": true
+    },
+    {
+      "text": "a quilted {main} silk sleeping robe over a white linen tunic",
+      "short": "quilted sleeping robe",
+      "tier": "typical",
+      "tags": {
+        "genre": [
+          "realistic",
+          "fantasy",
+          "fairy_tale",
+          "horror"
+        ],
+        "era": [
+          "medieval",
+          "early_modern"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "kind": [
+          "robe"
+        ],
+        "coverage": [
+          "full"
+        ],
+        "presentation": [
+          "feminine",
+          "masculine"
+        ]
+      },
+      "palette": {
+        "tone": [
+          "muted",
+          "earthy",
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "a {main} silk camisole with {accent} piping and matching sleep shorts",
+      "short": "silk cami, sleep shorts",
+      "tier": "typical",
+      "tags": {
+        "kind": [
+          "pajamas"
+        ],
+        "coverage": [
+          "light"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ]
+      },
+      "adult_only": true
+    },
+    {
+      "text": "a short {main} cotton nightgown with narrow straps and a gathered neckline",
+      "short": "short strappy nightgown",
+      "tier": "typical",
+      "tags": {
+        "kind": [
+          "nightdress"
+        ],
+        "coverage": [
+          "light"
+        ],
+        "presentation": [
+          "feminine"
+        ],
+        "formality": [
+          "casual"
+        ],
+        "era": [
+          "1950s_1970s",
+          "1980s_1990s",
+          "contemporary",
+          "future"
+        ],
+        "genre": [
+          "realistic",
+          "scifi",
+          "cyberpunk",
+          "horror"
+        ]
+      }
+    }
+  ],
+  "slots": "person.palette",
+  "local_facets": {
+    "kind": [
+      "pajamas",
+      "nightdress",
+      "robe",
+      "loungewear",
+      "other"
+    ],
+    "coverage": [
+      "light",
+      "moderate",
+      "full"
+    ],
+    "presentation": [
+      "feminine",
+      "masculine"
+    ]
+  },
+  "context": {
+    "takes": {
+      "climate": {
+        "mismatch": "rare",
+        "factor": 0.1
+      },
+      "presentation": {
+        "mismatch": "drop"
+      }
+    }
+  }
+}

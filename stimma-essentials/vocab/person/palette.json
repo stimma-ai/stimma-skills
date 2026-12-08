@@ -1,0 +1,1002 @@
+{
+  "id": "person.palette",
+  "label": "Colors",
+  "description": "a coordinated color scheme for what a person wears",
+  "pos": "color scheme",
+  "frame": "in ___",
+  "notes": "One scheme supplies main, accent and neutral color adjectives to an outfit template. The color family describes the main color; tones describe the scheme as a whole.",
+  "facets": [],
+  "closed": true,
+  "local_facets": {
+    "color_family": [
+      "red",
+      "orange",
+      "yellow",
+      "green",
+      "teal",
+      "blue",
+      "purple",
+      "pink",
+      "brown",
+      "beige",
+      "black",
+      "white",
+      "gray"
+    ],
+    "tone": [
+      "dark",
+      "light",
+      "muted",
+      "bright",
+      "pastel",
+      "earthy",
+      "neon",
+      "monochrome"
+    ]
+  },
+  "values": [
+    {
+      "text": "burgundy, cream and charcoal",
+      "short": "burgundy, cream, gray",
+      "tier": "typical",
+      "roles": {
+        "main": "burgundy",
+        "accent": "cream",
+        "neutral": "charcoal"
+      },
+      "tags": {
+        "color_family": [
+          "red"
+        ],
+        "tone": [
+          "dark",
+          "muted"
+        ]
+      }
+    },
+    {
+      "text": "brick red, tan and cream",
+      "tier": "typical",
+      "roles": {
+        "main": "brick red",
+        "accent": "tan",
+        "neutral": "cream"
+      },
+      "tags": {
+        "color_family": [
+          "red"
+        ],
+        "tone": [
+          "muted",
+          "earthy"
+        ]
+      }
+    },
+    {
+      "text": "scarlet, navy and white",
+      "tier": "plausible",
+      "roles": {
+        "main": "scarlet",
+        "accent": "navy",
+        "neutral": "white"
+      },
+      "tags": {
+        "color_family": [
+          "red"
+        ],
+        "tone": [
+          "bright"
+        ]
+      }
+    },
+    {
+      "text": "neon red, electric blue and black",
+      "short": "neon red, blue, black",
+      "tier": "unusual",
+      "roles": {
+        "main": "neon red",
+        "accent": "electric blue",
+        "neutral": "black"
+      },
+      "tags": {
+        "color_family": [
+          "red"
+        ],
+        "tone": [
+          "neon"
+        ]
+      }
+    },
+    {
+      "text": "rust, olive and cream",
+      "tier": "typical",
+      "roles": {
+        "main": "rust",
+        "accent": "olive",
+        "neutral": "cream"
+      },
+      "tags": {
+        "color_family": [
+          "orange"
+        ],
+        "tone": [
+          "muted",
+          "earthy"
+        ]
+      }
+    },
+    {
+      "text": "terracotta, sage and off-white",
+      "short": "terracotta, sage, white",
+      "tier": "typical",
+      "roles": {
+        "main": "terracotta",
+        "accent": "sage",
+        "neutral": "off-white"
+      },
+      "tags": {
+        "color_family": [
+          "orange"
+        ],
+        "tone": [
+          "earthy",
+          "muted"
+        ]
+      }
+    },
+    {
+      "text": "tangerine, turquoise and white",
+      "short": "tangerine, turquoise",
+      "tier": "plausible",
+      "roles": {
+        "main": "tangerine",
+        "accent": "turquoise",
+        "neutral": "white"
+      },
+      "tags": {
+        "color_family": [
+          "orange"
+        ],
+        "tone": [
+          "bright"
+        ]
+      }
+    },
+    {
+      "text": "neon orange, hot pink and charcoal",
+      "short": "neon orange, hot pink",
+      "tier": "unusual",
+      "roles": {
+        "main": "neon orange",
+        "accent": "hot pink",
+        "neutral": "charcoal"
+      },
+      "tags": {
+        "color_family": [
+          "orange"
+        ],
+        "tone": [
+          "neon"
+        ]
+      }
+    },
+    {
+      "text": "mustard, navy and beige",
+      "tier": "typical",
+      "roles": {
+        "main": "mustard",
+        "accent": "navy",
+        "neutral": "beige"
+      },
+      "tags": {
+        "color_family": [
+          "yellow"
+        ],
+        "tone": [
+          "muted",
+          "earthy"
+        ]
+      }
+    },
+    {
+      "text": "butter yellow, pale blue and cream",
+      "short": "butter yellow, pale blue",
+      "tier": "plausible",
+      "roles": {
+        "main": "butter yellow",
+        "accent": "pale blue",
+        "neutral": "cream"
+      },
+      "tags": {
+        "color_family": [
+          "yellow"
+        ],
+        "tone": [
+          "pastel",
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "golden yellow, cobalt blue and white",
+      "short": "yellow, cobalt, white",
+      "tier": "plausible",
+      "roles": {
+        "main": "golden yellow",
+        "accent": "cobalt blue",
+        "neutral": "white"
+      },
+      "tags": {
+        "color_family": [
+          "yellow"
+        ],
+        "tone": [
+          "bright"
+        ]
+      }
+    },
+    {
+      "text": "neon yellow, electric purple and black",
+      "short": "neon yellow and purple",
+      "tier": "unusual",
+      "roles": {
+        "main": "neon yellow",
+        "accent": "electric purple",
+        "neutral": "black"
+      },
+      "tags": {
+        "color_family": [
+          "yellow"
+        ],
+        "tone": [
+          "neon"
+        ]
+      }
+    },
+    {
+      "text": "olive, tan and cream",
+      "tier": "typical",
+      "roles": {
+        "main": "olive",
+        "accent": "tan",
+        "neutral": "cream"
+      },
+      "tags": {
+        "color_family": [
+          "green"
+        ],
+        "tone": [
+          "muted",
+          "earthy"
+        ]
+      }
+    },
+    {
+      "text": "forest green, burgundy and charcoal",
+      "short": "forest green, burgundy",
+      "tier": "typical",
+      "roles": {
+        "main": "forest green",
+        "accent": "burgundy",
+        "neutral": "charcoal"
+      },
+      "tags": {
+        "color_family": [
+          "green"
+        ],
+        "tone": [
+          "dark",
+          "earthy"
+        ]
+      }
+    },
+    {
+      "text": "sage, dusty rose and off-white",
+      "short": "sage, dusty rose",
+      "tier": "typical",
+      "roles": {
+        "main": "sage",
+        "accent": "dusty rose",
+        "neutral": "off-white"
+      },
+      "tags": {
+        "color_family": [
+          "green"
+        ],
+        "tone": [
+          "muted",
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "neon green, neon orange and black",
+      "short": "neon green and orange",
+      "tier": "unusual",
+      "roles": {
+        "main": "neon green",
+        "accent": "neon orange",
+        "neutral": "black"
+      },
+      "tags": {
+        "color_family": [
+          "green"
+        ],
+        "tone": [
+          "neon"
+        ]
+      }
+    },
+    {
+      "text": "deep teal, rust and cream",
+      "short": "deep teal, rust, cream",
+      "tier": "typical",
+      "roles": {
+        "main": "deep teal",
+        "accent": "rust",
+        "neutral": "cream"
+      },
+      "tags": {
+        "color_family": [
+          "teal"
+        ],
+        "tone": [
+          "dark",
+          "muted"
+        ]
+      }
+    },
+    {
+      "text": "seafoam, pale peach and off-white",
+      "short": "seafoam, pale peach",
+      "tier": "plausible",
+      "roles": {
+        "main": "seafoam",
+        "accent": "pale peach",
+        "neutral": "off-white"
+      },
+      "tags": {
+        "color_family": [
+          "teal"
+        ],
+        "tone": [
+          "pastel",
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "turquoise, coral and white",
+      "short": "turquoise, coral, white",
+      "tier": "plausible",
+      "roles": {
+        "main": "turquoise",
+        "accent": "coral",
+        "neutral": "white"
+      },
+      "tags": {
+        "color_family": [
+          "teal"
+        ],
+        "tone": [
+          "bright"
+        ]
+      }
+    },
+    {
+      "text": "dark teal, slate blue and charcoal",
+      "short": "dark teal, slate blue",
+      "tier": "typical",
+      "roles": {
+        "main": "dark teal",
+        "accent": "slate blue",
+        "neutral": "charcoal"
+      },
+      "tags": {
+        "color_family": [
+          "teal"
+        ],
+        "tone": [
+          "dark",
+          "muted"
+        ]
+      }
+    },
+    {
+      "text": "navy, white and heather gray",
+      "short": "navy, white, gray",
+      "tier": "typical",
+      "roles": {
+        "main": "navy",
+        "accent": "white",
+        "neutral": "heather gray"
+      },
+      "tags": {
+        "color_family": [
+          "blue"
+        ],
+        "tone": [
+          "dark",
+          "muted"
+        ]
+      }
+    },
+    {
+      "text": "pale blue, blush pink and cream",
+      "short": "pale blue, blush, cream",
+      "tier": "typical",
+      "roles": {
+        "main": "pale blue",
+        "accent": "blush pink",
+        "neutral": "cream"
+      },
+      "tags": {
+        "color_family": [
+          "blue"
+        ],
+        "tone": [
+          "pastel",
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "cobalt blue, golden yellow and white",
+      "short": "cobalt, yellow, white",
+      "tier": "plausible",
+      "roles": {
+        "main": "cobalt blue",
+        "accent": "golden yellow",
+        "neutral": "white"
+      },
+      "tags": {
+        "color_family": [
+          "blue"
+        ],
+        "tone": [
+          "bright"
+        ]
+      }
+    },
+    {
+      "text": "slate blue, powder blue and blue-gray",
+      "short": "slate and powder blue",
+      "tier": "plausible",
+      "roles": {
+        "main": "slate blue",
+        "accent": "powder blue",
+        "neutral": "blue-gray"
+      },
+      "tags": {
+        "color_family": [
+          "blue"
+        ],
+        "tone": [
+          "muted",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "plum, dusty rose and charcoal",
+      "short": "plum, dusty rose",
+      "tier": "typical",
+      "roles": {
+        "main": "plum",
+        "accent": "dusty rose",
+        "neutral": "charcoal"
+      },
+      "tags": {
+        "color_family": [
+          "purple"
+        ],
+        "tone": [
+          "dark",
+          "muted"
+        ]
+      }
+    },
+    {
+      "text": "lavender, pale mint and off-white",
+      "short": "lavender, pale mint",
+      "tier": "plausible",
+      "roles": {
+        "main": "lavender",
+        "accent": "pale mint",
+        "neutral": "off-white"
+      },
+      "tags": {
+        "color_family": [
+          "purple"
+        ],
+        "tone": [
+          "pastel",
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "violet, tangerine and white",
+      "short": "violet, tangerine, white",
+      "tier": "plausible",
+      "roles": {
+        "main": "violet",
+        "accent": "tangerine",
+        "neutral": "white"
+      },
+      "tags": {
+        "color_family": [
+          "purple"
+        ],
+        "tone": [
+          "bright"
+        ]
+      }
+    },
+    {
+      "text": "eggplant, mauve and gray",
+      "tier": "plausible",
+      "roles": {
+        "main": "eggplant",
+        "accent": "mauve",
+        "neutral": "gray"
+      },
+      "tags": {
+        "color_family": [
+          "purple"
+        ],
+        "tone": [
+          "dark",
+          "muted"
+        ]
+      }
+    },
+    {
+      "text": "dusty rose, sage and cream",
+      "short": "dusty rose, sage, cream",
+      "tier": "typical",
+      "roles": {
+        "main": "dusty rose",
+        "accent": "sage",
+        "neutral": "cream"
+      },
+      "tags": {
+        "color_family": [
+          "pink"
+        ],
+        "tone": [
+          "muted"
+        ]
+      }
+    },
+    {
+      "text": "blush pink, pale lavender and off-white",
+      "short": "blush and lavender",
+      "tier": "typical",
+      "roles": {
+        "main": "blush pink",
+        "accent": "pale lavender",
+        "neutral": "off-white"
+      },
+      "tags": {
+        "color_family": [
+          "pink"
+        ],
+        "tone": [
+          "pastel",
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "hot pink, cobalt blue and black",
+      "short": "hot pink, cobalt, black",
+      "tier": "plausible",
+      "roles": {
+        "main": "hot pink",
+        "accent": "cobalt blue",
+        "neutral": "black"
+      },
+      "tags": {
+        "color_family": [
+          "pink"
+        ],
+        "tone": [
+          "bright"
+        ]
+      }
+    },
+    {
+      "text": "neon pink, neon yellow and charcoal",
+      "short": "neon pink and yellow",
+      "tier": "unusual",
+      "roles": {
+        "main": "neon pink",
+        "accent": "neon yellow",
+        "neutral": "charcoal"
+      },
+      "tags": {
+        "color_family": [
+          "pink"
+        ],
+        "tone": [
+          "neon"
+        ]
+      }
+    },
+    {
+      "text": "chocolate brown, camel and cream",
+      "short": "chocolate, camel, cream",
+      "tier": "typical",
+      "roles": {
+        "main": "chocolate brown",
+        "accent": "camel",
+        "neutral": "cream"
+      },
+      "tags": {
+        "color_family": [
+          "brown"
+        ],
+        "tone": [
+          "dark",
+          "earthy"
+        ]
+      }
+    },
+    {
+      "text": "chestnut, olive and beige",
+      "short": "chestnut, olive, beige",
+      "tier": "typical",
+      "roles": {
+        "main": "chestnut",
+        "accent": "olive",
+        "neutral": "beige"
+      },
+      "tags": {
+        "color_family": [
+          "brown"
+        ],
+        "tone": [
+          "earthy",
+          "muted"
+        ]
+      }
+    },
+    {
+      "text": "taupe, dusty blue and off-white",
+      "short": "taupe, dusty blue",
+      "tier": "typical",
+      "roles": {
+        "main": "taupe",
+        "accent": "dusty blue",
+        "neutral": "off-white"
+      },
+      "tags": {
+        "color_family": [
+          "brown"
+        ],
+        "tone": [
+          "muted"
+        ]
+      }
+    },
+    {
+      "text": "espresso, cocoa and tan",
+      "tier": "typical",
+      "roles": {
+        "main": "espresso",
+        "accent": "cocoa",
+        "neutral": "tan"
+      },
+      "tags": {
+        "color_family": [
+          "brown"
+        ],
+        "tone": [
+          "dark",
+          "earthy",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "sand, navy and white",
+      "tier": "typical",
+      "roles": {
+        "main": "sand",
+        "accent": "navy",
+        "neutral": "white"
+      },
+      "tags": {
+        "color_family": [
+          "beige"
+        ],
+        "tone": [
+          "light",
+          "muted",
+          "earthy"
+        ]
+      }
+    },
+    {
+      "text": "oatmeal, sage and cream",
+      "tier": "typical",
+      "roles": {
+        "main": "oatmeal",
+        "accent": "sage",
+        "neutral": "cream"
+      },
+      "tags": {
+        "color_family": [
+          "beige"
+        ],
+        "tone": [
+          "light",
+          "muted",
+          "earthy"
+        ]
+      }
+    },
+    {
+      "text": "ecru, ivory and cream",
+      "tier": "typical",
+      "roles": {
+        "main": "ecru",
+        "accent": "ivory",
+        "neutral": "cream"
+      },
+      "tags": {
+        "color_family": [
+          "beige"
+        ],
+        "tone": [
+          "light",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "camel, rust and off-white",
+      "short": "camel, rust, off-white",
+      "tier": "typical",
+      "roles": {
+        "main": "camel",
+        "accent": "rust",
+        "neutral": "off-white"
+      },
+      "tags": {
+        "color_family": [
+          "beige"
+        ],
+        "tone": [
+          "earthy",
+          "muted"
+        ]
+      }
+    },
+    {
+      "text": "black, white and heather gray",
+      "short": "black, white, gray",
+      "tier": "typical",
+      "roles": {
+        "main": "black",
+        "accent": "white",
+        "neutral": "heather gray"
+      },
+      "tags": {
+        "color_family": [
+          "black"
+        ],
+        "tone": [
+          "dark"
+        ]
+      }
+    },
+    {
+      "text": "black, burgundy and charcoal",
+      "short": "black, burgundy",
+      "tier": "typical",
+      "roles": {
+        "main": "black",
+        "accent": "burgundy",
+        "neutral": "charcoal"
+      },
+      "tags": {
+        "color_family": [
+          "black"
+        ],
+        "tone": [
+          "dark",
+          "muted"
+        ]
+      }
+    },
+    {
+      "text": "jet black, charcoal and slate gray",
+      "short": "jet black, charcoal",
+      "tier": "typical",
+      "roles": {
+        "main": "jet black",
+        "accent": "charcoal",
+        "neutral": "slate gray"
+      },
+      "tags": {
+        "color_family": [
+          "black"
+        ],
+        "tone": [
+          "dark",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "black, neon green and gray",
+      "short": "black, neon green, gray",
+      "tier": "unusual",
+      "roles": {
+        "main": "black",
+        "accent": "neon green",
+        "neutral": "gray"
+      },
+      "tags": {
+        "color_family": [
+          "black"
+        ],
+        "tone": [
+          "neon"
+        ]
+      }
+    },
+    {
+      "text": "white, navy and gray",
+      "tier": "typical",
+      "roles": {
+        "main": "white",
+        "accent": "navy",
+        "neutral": "gray"
+      },
+      "tags": {
+        "color_family": [
+          "white"
+        ],
+        "tone": [
+          "light"
+        ]
+      }
+    },
+    {
+      "text": "ivory, cream and off-white",
+      "short": "ivory and cream",
+      "tier": "typical",
+      "roles": {
+        "main": "ivory",
+        "accent": "cream",
+        "neutral": "off-white"
+      },
+      "tags": {
+        "color_family": [
+          "white"
+        ],
+        "tone": [
+          "light",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "off-white, pale peach and beige",
+      "short": "off-white, peach, beige",
+      "tier": "typical",
+      "roles": {
+        "main": "off-white",
+        "accent": "pale peach",
+        "neutral": "beige"
+      },
+      "tags": {
+        "color_family": [
+          "white"
+        ],
+        "tone": [
+          "light",
+          "pastel"
+        ]
+      }
+    },
+    {
+      "text": "white, scarlet and charcoal",
+      "short": "white, scarlet, charcoal",
+      "tier": "plausible",
+      "roles": {
+        "main": "white",
+        "accent": "scarlet",
+        "neutral": "charcoal"
+      },
+      "tags": {
+        "color_family": [
+          "white"
+        ],
+        "tone": [
+          "bright"
+        ]
+      }
+    },
+    {
+      "text": "charcoal, white and heather gray",
+      "short": "charcoal, white, gray",
+      "tier": "typical",
+      "roles": {
+        "main": "charcoal",
+        "accent": "white",
+        "neutral": "heather gray"
+      },
+      "tags": {
+        "color_family": [
+          "gray"
+        ],
+        "tone": [
+          "dark",
+          "muted",
+          "monochrome"
+        ]
+      }
+    },
+    {
+      "text": "pearl gray, pale blue and off-white",
+      "short": "pearl gray, pale blue",
+      "tier": "typical",
+      "roles": {
+        "main": "pearl gray",
+        "accent": "pale blue",
+        "neutral": "off-white"
+      },
+      "tags": {
+        "color_family": [
+          "gray"
+        ],
+        "tone": [
+          "light",
+          "pastel"
+        ]
+      }
+    },
+    {
+      "text": "slate gray, rust and cream",
+      "short": "slate gray, rust, cream",
+      "tier": "typical",
+      "roles": {
+        "main": "slate gray",
+        "accent": "rust",
+        "neutral": "cream"
+      },
+      "tags": {
+        "color_family": [
+          "gray"
+        ],
+        "tone": [
+          "muted",
+          "earthy"
+        ]
+      }
+    },
+    {
+      "text": "heather gray, silver gray and charcoal",
+      "short": "grays and charcoal",
+      "tier": "typical",
+      "roles": {
+        "main": "heather gray",
+        "accent": "silver gray",
+        "neutral": "charcoal"
+      },
+      "tags": {
+        "color_family": [
+          "gray"
+        ],
+        "tone": [
+          "muted",
+          "monochrome"
+        ]
+      }
+    }
+  ]
+}

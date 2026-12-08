@@ -1,0 +1,650 @@
+{
+ "id": "lighting.studio",
+ "label": "Studio lighting",
+ "description": "Named portrait lighting patterns, photographic modifiers, flash techniques, and studio lighting setups.",
+ "pos": "noun phrase",
+ "frame": "lit by ___",
+ "notes": "Named photographic setups and modifiers belong here, phrased to follow “lit by.” lighting.natural owns ambient sun and sky; lighting.indoor_practical owns visible scene fixtures, and lighting.dramatic owns cinematic effects independent of a capture rig. These setups can photograph any depicted era. Related setups remain separate when they create different facial shadows, reflections, or subject separation. Every setup can be used anywhere, so each is tagged space any.",
+ "facets": [
+  "space"
+ ],
+ "closed": false,
+ "values": [
+  {
+   "text": "Rembrandt lighting",
+   "short": "Rembrandt",
+   "look": "Angled light leaves a small triangle of illumination on the shadow-side cheek.",
+   "tier": "typical",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "portrait_patterns"
+    ],
+    "mood": [
+     "dramatic",
+     "moody"
+    ]
+   }
+  },
+  {
+   "text": "butterfly (Paramount) lighting",
+   "short": "butterfly lighting",
+   "look": "Centered light above the face makes a small butterfly-shaped shadow directly beneath the nose.",
+   "tier": "typical",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "portrait_patterns"
+    ],
+    "mood": [
+     "soft"
+    ]
+   }
+  },
+  {
+   "text": "split lighting",
+   "short": "split lighting",
+   "look": "Light from the side divides the face into a bright half and a deeply shadowed half.",
+   "tier": "plausible",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "portrait_patterns"
+    ],
+    "mood": [
+     "harsh",
+     "dramatic",
+     "moody"
+    ]
+   }
+  },
+  {
+   "text": "loop lighting",
+   "short": "loop lighting",
+   "look": "A slightly raised side light makes a small nose shadow that stops before joining the cheek shadow.",
+   "tier": "typical",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "portrait_patterns"
+    ],
+    "mood": [
+     "soft"
+    ]
+   }
+  },
+  {
+   "text": "clamshell lighting",
+   "short": "clamshell lighting",
+   "look": "Light above and fill below brighten the face evenly, with paired catchlights and little under-chin shadow.",
+   "tier": "typical",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "portrait_patterns"
+    ],
+    "mood": [
+     "soft"
+    ]
+   }
+  },
+  {
+   "text": "broad lighting",
+   "short": "broad lighting",
+   "look": "On a turned face, the cheek facing the camera is lit and the narrower far side falls into shadow.",
+   "tier": "plausible",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "portrait_patterns"
+    ],
+    "mood": [
+     "soft"
+    ]
+   }
+  },
+  {
+   "text": "short lighting",
+   "short": "short lighting",
+   "look": "On a turned face, the far cheek is lit while the larger camera-facing cheek stays in shadow.",
+   "tier": "plausible",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "portrait_patterns"
+    ],
+    "mood": [
+     "dramatic",
+     "moody"
+    ]
+   }
+  },
+  {
+   "text": "rim lighting",
+   "short": "rim lighting",
+   "look": "A narrow bright outline separates the subject from the background along its outer edges.",
+   "tier": "typical",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "separation"
+    ],
+    "mood": [
+     "dramatic"
+    ]
+   }
+  },
+  {
+   "text": "kicker lighting",
+   "short": "kicker light",
+   "look": "A rear side light puts a bright accent along one cheek, jaw, or shoulder while the face stays readable.",
+   "tier": "plausible",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "separation"
+    ],
+    "mood": [
+     "dramatic"
+    ]
+   }
+  },
+  {
+   "text": "hair lighting",
+   "short": "hair light",
+   "look": "A light above and behind the subject picks out the crown and strands without lighting the whole outline.",
+   "tier": "plausible",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "separation"
+    ],
+    "mood": [
+     "soft"
+    ]
+   }
+  },
+  {
+   "text": "three-point lighting",
+   "short": "three-point lighting",
+   "look": "A main light shapes the face, weaker fill opens shadows, and a rear light separates the subject.",
+   "tier": "typical",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "portrait_patterns"
+    ],
+    "mood": [
+     "soft"
+    ]
+   }
+  },
+  {
+   "text": "high-key lighting",
+   "short": "high-key lighting",
+   "look": "Bright tones dominate the image, with open shadows and a light background.",
+   "tier": "typical",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "tonal"
+    ],
+    "mood": [
+     "soft"
+    ]
+   }
+  },
+  {
+   "text": "low-key lighting",
+   "short": "low-key lighting",
+   "look": "Small lit areas stand out against a mostly dark image with deep shadows.",
+   "tier": "plausible",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "tonal"
+    ],
+    "mood": [
+     "moody",
+     "dramatic"
+    ]
+   }
+  },
+  {
+   "text": "softbox light",
+   "short": "softbox",
+   "look": "Broad diffused light wraps around the subject with gentle shadow edges and rectangular catchlights.",
+   "tier": "typical",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "soft_sources"
+    ],
+    "mood": [
+     "soft"
+    ]
+   }
+  },
+  {
+   "text": "beauty dish light",
+   "short": "beauty dish",
+   "look": "Crisp, sculpted light gives defined cheekbones, rounded catchlights, and softer shadows than a bare flash.",
+   "tier": "typical",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "hard_sources"
+    ],
+    "mood": [
+     "soft",
+     "dramatic"
+    ]
+   }
+  },
+  {
+   "text": "a ring light",
+   "short": "ring light",
+   "look": "Nearly shadowless frontal light makes circular catchlights and a faint halo shadow behind the subject.",
+   "tier": "typical",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "soft_sources"
+    ],
+    "mood": [
+     "soft"
+    ]
+   }
+  },
+  {
+   "text": "bare-bulb flash",
+   "short": "bare-bulb flash",
+   "look": "A small exposed flash makes crisp shadows, sharp specular highlights, and strong contrast.",
+   "tier": "plausible",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "flash"
+    ],
+    "mood": [
+     "harsh"
+    ]
+   }
+  },
+  {
+   "text": "on-camera direct flash",
+   "short": "direct flash",
+   "look": "Frontal flash lights the subject abruptly, with shiny highlights and a hard shadow directly behind it.",
+   "tier": "typical",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "flash"
+    ],
+    "mood": [
+     "harsh"
+    ]
+   }
+  },
+  {
+   "text": "bounced flash",
+   "short": "bounced flash",
+   "look": "Flash reflected from a wall or ceiling spreads into soft directional light with gentle shadows.",
+   "tier": "typical",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "flash",
+     "bounce"
+    ],
+    "mood": [
+     "soft"
+    ]
+   }
+  },
+  {
+   "text": "strip softbox lighting",
+   "short": "strip lights",
+   "look": "Long narrow sources make elongated catchlights and bright strips of reflection on curved surfaces.",
+   "tier": "plausible",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "soft_sources"
+    ],
+    "mood": [
+     "soft",
+     "dramatic"
+    ]
+   }
+  },
+  {
+   "text": "gelled color lights",
+   "short": "gelled lights",
+   "look": "Colored filters turn the illumination into saturated washes rather than neutral white light.",
+   "tier": "plausible",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "color"
+    ],
+    "mood": [
+     "dramatic"
+    ]
+   }
+  },
+  {
+   "text": "background gradient lighting",
+   "short": "background gradient",
+   "look": "The backdrop fades smoothly from a bright pool behind the subject into darker edges.",
+   "tier": "plausible",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "separation"
+    ],
+    "mood": [
+     "soft"
+    ]
+   }
+  },
+  {
+   "text": "a single bare spotlight",
+   "short": "bare spotlight",
+   "look": "One concentrated light makes a defined pool of illumination with hard shadows around it.",
+   "tier": "plausible",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "hard_sources"
+    ],
+    "mood": [
+     "harsh",
+     "dramatic"
+    ]
+   }
+  },
+  {
+   "text": "a V-flat bounce",
+   "short": "V-flat bounce",
+   "look": "Light reflected from a large white folded panel fills one side of the subject with broad soft illumination.",
+   "tier": "plausible",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "bounce"
+    ],
+    "mood": [
+     "soft"
+    ]
+   }
+  },
+  {
+   "text": "shoot-through umbrella light",
+   "short": "shoot-through umbrella",
+   "look": "A translucent umbrella spreads light widely, giving soft shadows and rounded catchlights.",
+   "tier": "plausible",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "soft_sources"
+    ],
+    "mood": [
+     "soft"
+    ]
+   }
+  },
+  {
+   "text": "silver umbrella light",
+   "short": "silver umbrella",
+   "look": "A reflective silver umbrella gives punchy light with bright specular highlights and crisp texture.",
+   "tier": "plausible",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "bounce"
+    ],
+    "mood": [
+     "harsh"
+    ]
+   }
+  },
+  {
+   "text": "overhead diffusion light",
+   "short": "overhead diffusion",
+   "look": "A large translucent panel softens light from above into broad highlights and gentle downward shadows.",
+   "tier": "plausible",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "soft_sources"
+    ],
+    "mood": [
+     "soft"
+    ]
+   }
+  },
+  {
+   "text": "negative-fill lighting",
+   "short": "negative fill",
+   "look": "Black surfaces absorb reflected light on one side, making that side noticeably darker and more sculpted.",
+   "tier": "plausible",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "tonal"
+    ],
+    "mood": [
+     "moody",
+     "dramatic"
+    ]
+   }
+  },
+  {
+   "text": "gold-reflector fill",
+   "short": "gold reflector",
+   "look": "Warm reflected light lifts the lower face and shadow side with a golden tint.",
+   "tier": "plausible",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "bounce",
+     "color"
+    ],
+    "mood": [
+     "warm"
+    ]
+   }
+  },
+  {
+   "text": "silver-reflector fill",
+   "short": "silver reflector",
+   "look": "Bright neutral reflected light opens shadows from below or the side with crisp shiny highlights.",
+   "tier": "plausible",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "bounce"
+    ],
+    "mood": [
+     "harsh"
+    ]
+   }
+  },
+  {
+   "text": "snoot lighting",
+   "short": "snoot light",
+   "look": "A tightly restricted spot illuminates a small detail while nearby areas quickly fall into darkness.",
+   "tier": "plausible",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "hard_sources"
+    ],
+    "mood": [
+     "harsh",
+     "dramatic"
+    ]
+   }
+  },
+  {
+   "text": "Fresnel lighting",
+   "short": "Fresnel light",
+   "look": "A focused theatrical beam gives sculpted highlights and clean directional shadows with controlled spill.",
+   "tier": "plausible",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "hard_sources"
+    ],
+    "mood": [
+     "harsh",
+     "dramatic"
+    ]
+   }
+  },
+  {
+   "text": "gridded softbox light",
+   "short": "gridded softbox",
+   "look": "Soft light stays in a narrow area, shaping the subject while keeping the surrounding background dark.",
+   "tier": "plausible",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "soft_sources"
+    ],
+    "mood": [
+     "soft",
+     "moody"
+    ]
+   }
+  },
+  {
+   "text": "cross lighting",
+   "short": "cross lighting",
+   "look": "Opposing side lights pick out both sides of the subject while the center remains comparatively dark.",
+   "tier": "plausible",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "portrait_patterns"
+    ],
+    "mood": [
+     "dramatic"
+    ]
+   }
+  },
+  {
+   "text": "book lighting",
+   "short": "book light",
+   "look": "Light is bounced and then diffused, making a very broad wrap with barely visible shadow edges.",
+   "tier": "plausible",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "soft_sources",
+     "bounce"
+    ],
+    "mood": [
+     "soft"
+    ]
+   }
+  },
+  {
+   "text": "light-tent illumination",
+   "short": "light tent",
+   "look": "Diffusion on all sides gives small objects even illumination and broad white reflections with few hard shadows.",
+   "tier": "plausible",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "soft_sources"
+    ],
+    "mood": [
+     "soft"
+    ]
+   }
+  },
+  {
+   "text": "dark-field lighting",
+   "short": "dark-field lighting",
+   "look": "Transparent glass appears mainly as bright edge outlines against a black background.",
+   "tier": "unusual",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "tonal"
+    ],
+    "mood": [
+     "dramatic",
+     "moody"
+    ]
+   }
+  },
+  {
+   "text": "bright-field lighting",
+   "short": "bright-field lighting",
+   "look": "Transparent glass sits against a luminous white background, defined by dark contours along its edges.",
+   "tier": "unusual",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "tonal"
+    ],
+    "mood": [
+     "soft"
+    ]
+   }
+  },
+  {
+   "text": "cross-polarized lighting",
+   "short": "cross-polarized light",
+   "look": "Reflections and surface glare disappear, revealing matte-looking color and fine detail beneath shiny surfaces.",
+   "tier": "unusual",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "tonal"
+    ],
+    "mood": [
+     "soft"
+    ]
+   }
+  },
+  {
+   "text": "grazing light",
+   "short": "grazing light",
+   "look": "Light skims almost parallel to a surface, turning tiny ridges and recesses into strong relief.",
+   "tier": "plausible",
+   "tags": {
+    "space": "any",
+    "kind": [
+     "hard_sources"
+    ],
+    "mood": [
+     "harsh",
+     "dramatic"
+    ]
+   }
+  }
+ ],
+ "local_facets": {
+  "kind": [
+   "portrait_patterns",
+   "soft_sources",
+   "hard_sources",
+   "flash",
+   "bounce",
+   "separation",
+   "tonal",
+   "color"
+  ],
+  "mood": [
+   "soft",
+   "harsh",
+   "warm",
+   "dramatic",
+   "moody"
+  ]
+ }
+}

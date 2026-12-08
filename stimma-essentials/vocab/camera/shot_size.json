@@ -1,0 +1,206 @@
+{
+ "id": "camera.shot_size",
+ "label": "Shot size",
+ "description": "Shot sizes, from an extreme close-up to an extreme wide shot. Most are named for how much of a person they show (head and shoulders, waist up, knees up, full length); close-ups, detail shots and wide shots suit any subject.",
+ "pos": "noun phrase",
+ "frame": "framed as ___",
+ "notes": "Shot sizes belong here, from extreme close-up through extreme wide, phrased as named shots with an article. The subject facet marks the crops named by a person's body (head and shoulders, waist up, knees up) apart from sizes that suit any subject. Chest-up and medium close-up share one entry; three-quarter shot means a knee-up crop here, while cowboy shot ends at mid-thigh. camera.angle owns viewpoints (profile, over the shoulder, point of view); camera.selfie owns selfies; camera.genre owns group portraits and two-shots; camera.composition owns negative space, frames within the frame and reflections; camera.lens owns lenses and camera.film_look owns film and formats.",
+ "facets": [],
+ "closed": true,
+ "local_facets": {
+  "kind": [
+   "close",
+   "medium",
+   "full",
+   "wide"
+  ],
+  "subject": [
+   "person",
+   "general"
+  ]
+ },
+ "values": [
+  {
+   "text": "an extreme close-up",
+   "short": "extreme close-up",
+   "tier": "plausible",
+   "look": "A tiny feature, such as one eye or a mouth, fills the frame; the rest of the subject is cut off.",
+   "tags": {
+    "kind": [
+     "close"
+    ],
+    "subject": [
+     "general"
+    ]
+   }
+  },
+  {
+   "text": "a close-up",
+   "short": "close-up",
+   "tier": "typical",
+   "look": "The face or main subject fills nearly the entire frame, with little background visible.",
+   "tags": {
+    "kind": [
+     "close"
+    ],
+    "subject": [
+     "general"
+    ]
+   }
+  },
+  {
+   "text": "a detail shot",
+   "short": "detail shot",
+   "tier": "plausible",
+   "look": "One small part of a larger subject fills the image, such as stitching on a coat or a carved door handle.",
+   "tags": {
+    "kind": [
+     "close"
+    ],
+    "subject": [
+     "general"
+    ]
+   }
+  },
+  {
+   "text": "a head-and-shoulders portrait",
+   "short": "head and shoulders",
+   "tier": "typical",
+   "look": "The entire head and the tops of both shoulders show, with the crop near the collarbone.",
+   "tags": {
+    "kind": [
+     "close"
+    ],
+    "subject": [
+     "person"
+    ]
+   }
+  },
+  {
+   "text": "a chest-up medium close-up",
+   "short": "medium close-up",
+   "tier": "typical",
+   "look": "The head, shoulders, and upper chest show; the frame ends around the middle of the chest.",
+   "tags": {
+    "kind": [
+     "medium"
+    ],
+    "subject": [
+     "person"
+    ]
+   }
+  },
+  {
+   "text": "a medium shot",
+   "short": "medium shot",
+   "tier": "typical",
+   "look": "The person is framed from the waist up, leaving room for arms, hands, and some background.",
+   "tags": {
+    "kind": [
+     "medium"
+    ],
+    "subject": [
+     "person"
+    ]
+   }
+  },
+  {
+   "text": "a cowboy shot",
+   "short": "cowboy shot",
+   "tier": "plausible",
+   "look": "The person is framed from the head to mid-thigh, keeping the hips and hands beside them visible.",
+   "tags": {
+    "kind": [
+     "medium"
+    ],
+    "subject": [
+     "person"
+    ]
+   }
+  },
+  {
+   "text": "a torso crop",
+   "short": "torso crop",
+   "tier": "unusual",
+   "look": "Only the body between the neck and waist is visible; the head and legs fall outside the frame.",
+   "tags": {
+    "kind": [
+     "medium"
+    ],
+    "subject": [
+     "person"
+    ]
+   }
+  },
+  {
+   "text": "a three-quarter shot",
+   "short": "three-quarter shot",
+   "tier": "plausible",
+   "look": "The person is visible from the head to around the knees, with the lower legs and feet outside the frame.",
+   "tags": {
+    "kind": [
+     "full"
+    ],
+    "subject": [
+     "person"
+    ]
+   }
+  },
+  {
+   "text": "a full-length shot",
+   "short": "full-length shot",
+   "tier": "typical",
+   "look": "The entire person is visible from head to feet and occupies most of the frame height.",
+   "tags": {
+    "kind": [
+     "full"
+    ],
+    "subject": [
+     "person"
+    ]
+   }
+  },
+  {
+   "text": "a wide shot",
+   "short": "wide shot",
+   "tier": "typical",
+   "look": "The whole subject is visible with ample space around it, making the surrounding setting easy to read.",
+   "tags": {
+    "kind": [
+     "wide"
+    ],
+    "subject": [
+     "general"
+    ]
+   }
+  },
+  {
+   "text": "an establishing shot",
+   "short": "establishing shot",
+   "tier": "plausible",
+   "look": "A broad view identifies the location, showing a building or landscape together with its immediate surroundings.",
+   "tags": {
+    "kind": [
+     "wide"
+    ],
+    "subject": [
+     "general"
+    ]
+   }
+  },
+  {
+   "text": "an extreme wide shot",
+   "short": "extreme wide shot",
+   "tier": "unusual",
+   "look": "The setting dominates the image; any person is a tiny figure within a much larger landscape or space.",
+   "tags": {
+    "kind": [
+     "wide"
+    ],
+    "subject": [
+     "general"
+    ]
+   }
+  }
+ ]
+}

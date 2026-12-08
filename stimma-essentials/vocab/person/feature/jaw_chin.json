@@ -1,0 +1,505 @@
+{
+ "id": "person.feature.jaw_chin",
+ "label": "Jaw and chin",
+ "description": "Jawline, chin shape, chin contours and the area beneath the chin.",
+ "pos": "noun phrase",
+ "frame": "a person with ___",
+ "notes": "Visible lower-face structure and its transition to the neck, phrased without character judgments. Whole-face outline belongs in person.feature.shape; age-related facial lines belong in person.feature.age_marks. Presentation tags retain the fit constraint on a prominent Adam’s apple. Strength 1 names a mild detail; strength 2 names a clearly visible feature. Life-stage tags exclude incompatible ages. Its plain value says nothing notable about this part: when the part varies it is drawn most of the time and adds no words; picked, it is written. Values marked \"distinctive\" (scars, birthmarks, vitiligo, prominent marks, strongly unusual features) are strength 2, or strength 1 at the unusual tier, so few faces show one unasked.",
+ "facets": [],
+ "closed": true,
+ "strict": true,
+ "plain": "an average jaw and chin",
+ "catalog": false,
+ "local_facets": {
+  "aspect": [
+   "plain",
+   "jaw",
+   "chin",
+   "chin_detail",
+   "neck"
+  ]
+ },
+ "context": {
+  "takes": {
+   "life_stage": {
+    "mismatch": "drop"
+   }
+  }
+ },
+ "shares": {
+  "aspect": {
+   "plain": 0.7,
+   "jaw": 0.105,
+   "chin": 0.105,
+   "chin_detail": 0.06,
+   "neck": 0.03
+  }
+ },
+ "values": [
+  {
+   "text": "an average jaw and chin",
+   "short": "nothing notable",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "plain"
+    ]
+   }
+  },
+  {
+   "text": "a softly rounded jawline",
+   "short": "softly rounded jaw",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "jaw"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a slightly narrow jaw",
+   "short": "slightly narrow jaw",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "jaw"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a gently tapered jawline",
+   "short": "gently tapered jaw",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "jaw"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a broad, square jaw",
+   "short": "broad, square jaw",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "jaw"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "angular jaw corners",
+   "short": "angular jaw corners",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "jaw"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "outward-flaring jaw corners",
+   "short": "flared jaw corners",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "jaw"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a small, rounded jaw",
+   "short": "small, rounded jaw",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "jaw"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "soft jowls beside the chin",
+   "short": "soft jowls",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "jaw"
+    ],
+    "life_stage": [
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a softly rounded chin",
+   "short": "softly rounded chin",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "chin"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a slightly short chin",
+   "short": "slightly short chin",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "chin"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a slightly broad chin",
+   "short": "slightly broad chin",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "chin"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a pointed chin",
+   "short": "pointed chin",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "chin"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a square chin",
+   "short": "square chin",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "chin"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a receding chin",
+   "short": "receding chin",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "chin"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a projecting chin",
+   "short": "projecting chin",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "chin"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a long chin",
+   "short": "long chin",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "chin"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a shallow chin dimple",
+   "short": "shallow chin dimple",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "chin_detail"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a cleft chin",
+   "short": "cleft chin",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "chin_detail"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a deep crease below the lower lip",
+   "short": "deep chin crease",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "chin_detail"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a chin set slightly to one side",
+   "short": "off-center chin",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "chin_detail"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   },
+   "distinctive": true
+  },
+  {
+   "text": "slight fullness beneath the chin",
+   "short": "soft under-chin fullness",
+   "tier": "typical",
+   "strength": 1,
+   "tags": {
+    "aspect": [
+     "neck"
+    ],
+    "life_stage": [
+     "baby",
+     "child",
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a double chin",
+   "short": "double chin",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "neck"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "loose skin beneath the chin",
+   "short": "loose under-chin skin",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "neck"
+    ],
+    "life_stage": [
+     "middle-aged",
+     "older",
+     "elderly"
+    ]
+   }
+  },
+  {
+   "text": "a prominent Adam’s apple",
+   "short": "prominent Adam’s apple",
+   "tier": "plausible",
+   "strength": 2,
+   "tags": {
+    "aspect": [
+     "neck"
+    ],
+    "life_stage": [
+     "teen",
+     "young adult",
+     "middle-aged",
+     "older",
+     "elderly"
+    ],
+    "presentation": [
+     "masculine"
+    ]
+   }
+  }
+ ]
+}
