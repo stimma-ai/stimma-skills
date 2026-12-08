@@ -93,7 +93,15 @@ print(stimma.draw.help("smoke_area"))  # constructor params for field-based smok
 print(stimma.draw.help("growth"))      # all ops in a family
 ```
 
-Every op spec includes real usage examples and lists related ops in the same family. Always check `stimma.draw.help("<op>")` instead of guessing parameter names or writing inspection scripts.
+Every op spec includes real usage examples and lists related ops in the same family. Always check `stimma.draw.help("<op>")` instead of guessing parameter names or writing inspection scripts. If a call fails with "has no argument 'x': it is called 'y' now", use the name it gives.
+
+Argument names mean the same thing in every family (`stimma.draw.help("conventions")` lists them):
+- `center=(x, y)` places radial things (lenses, twirls, drops, pins, rings); `rect=(x, y, w, h)` places rectangular ones; text keeps `x, y`.
+- `t` is the render's time in seconds and animated ops (smoke, clouds, fog, glow, water) follow it without `t=`; growth uses `progress=` 0..1; simulations run for `duration=` seconds.
+- `font_size=` for type, `tip_width=` for a stroke's width, `diameter=`/`radius=` for drops and dots.
+- `paper=` is a stock name (or `dd.paper_sheet(...)`); a flat backing is `paper_color=`. Secondary colors end in `_color` (`ink_color`, `tint_color`, `shadow_color`).
+- `light_angle=`/`light_elevation=` say where light comes from; `shadow_angle=`/`shadow_offset=(dx, dy)` where a shadow falls. `amount=` is only the 0..1 mix with the original; gain is `strength=`.
+- Colors given to ops as numbers are 0..255 whatever `p.color_mode()` says; pass hex or `p.color(...)`.
 
 ## Program anatomy & sizing
 
@@ -111,7 +119,7 @@ def invite(
     photo: dd.Image = None,
     margin: float = dd.prop(36, min=18, max=72, doc="Outer margin in points."),
 ):
-    sheet = p.paper("cotton_rag", tone="#FAF6EE")
+    p.paper("cotton_rag", color="#FAF6EE")
     if photo is not None:
         pal = dd.palette(photo)
         p.image(photo, margin, margin, p.width - 2 * margin, p.height * 0.48, fit=dd.COVER)
@@ -119,10 +127,10 @@ def invite(
     box_w = p.width - 2 * margin
     title_y = p.height * 0.58
     title_kw = dict(x=margin, y=title_y, width=box_w, align="center", valign="top",
-                    font="Playfair Display", size=34, leading="1.05em", fit="shrink")
+                    font="Playfair Display", font_size=34, leading="1.05em", fit="shrink")
     title_layout = dd.text_layout(title, **title_kw)
     _, by, _, bh = title_layout["bounds"]
-    p.letterpress(p.text_field(title, **title_kw), ink=accent, paper=sheet)
+    p.letterpress(p.text_field(title, **title_kw), ink=accent, paper="cotton_rag")
     p.fill("#3B3A36")
     p.text(
         subtitle,
@@ -132,7 +140,7 @@ def invite(
         align="center",
         valign="top",
         font="Inter",
-        size=8.5,
+        font_size=8.5,
         tracking=160,
     )
 ```
@@ -173,13 +181,13 @@ Call `stimma.draw.fonts()` (sync, no `await`) to see all preloaded families. Bun
 - Plus **Liberation Sans / Serif / Mono**.
 
 Typography best practices:
-- **Measure or auto-fit, never guess:** use `width=...` + `fit="shrink"` (or `"width"` / `"box"`) with relative `leading="1.15em"`, or inspect exact bounds with `layout = dd.text_layout(text, font=..., size=..., width=...)` (`layout["bounds"]` is `(x, y, w, h)` so bottom is `y + h`; also `layout["overflow"]`, `layout["lines"]`).
+- **Measure or auto-fit, never guess:** use `width=...` + `fit="shrink"` (or `"width"` / `"box"`) with relative `leading="1.15em"`, or inspect exact bounds with `layout = dd.text_layout(text, font=..., font_size=..., width=...)` (`layout["bounds"]` is `(x, y, w, h)` so bottom is `y + h`; also `layout["overflow"]`, `layout["lines"]`).
 - **On a canvas, text is not outlined unless you call `p.stroke(...)`:** `p.fill("#1E1D1B"); p.text(...)` draws clean solid letters. Use `p.no_stroke()` after any stroked shapes so subsequent text isn't accidentally outlined.
 - **Tracking & hierarchy:** uppercase labels look refined at `tracking=120..220` (thousandths of an em) and smaller size; display headlines want tight `leading="0.95em".."1.08em"` and strong scale contrast.
 - **Physical & simulated type:**
   - `p.text_field(...)` returns a coverage `Field` matching the canvas grid — pass it directly to `p.letterpress(...)`, `p.foil(...)`, `p.emboss(...)`, `p.deboss(...)`, `p.chrome(...)`, or `dd.smoke_area(...)`.
   - `p.text_paths(...)` returns true glyph outline paths — use it for `p.smoke(sources=...)`, `p.neon_tube(...)`, or custom stroked/engraved outlines. **Never hand-code raw bezier/spline coordinates to draw words.**
-- **Handwritten lettering:** `p.handwrite("Dear Ada", x, y, size=24, medium="pen"|"brush"|"marker"|"watercolor", style="script"|"block")`.
+- **Handwritten lettering:** `p.handwrite("Dear Ada", x, y, font_size=24, medium="pen"|"brush"|"marker"|"watercolor", style="script"|"block")`.
 
 ## Materials, simulations & finishing palette
 
@@ -189,28 +197,28 @@ Everything below is a real method on `p` or constructor on `dd` that scales clea
   - **Letters made of curling smoke wisps** (fast, crisp, legible — renders in a fraction of a second): build a `p.text_field(...)` and pass it through `dd.smoke_area(..., start=0.0, stop=0.5)` so the letters dissolve organically into curling wisps:
     ```python
     f = p.text_field("Smoke\nDemo", x=margin, y=p.height * 0.22, width=p.width - 2 * margin,
-                     align="center", valign="top", font="Great Vibes", size=190, leading="1.05em")
-    src = dd.smoke_area(f, amount=0.85, size=5, start=0.0, stop=0.5)
+                     align="center", valign="top", font="Great Vibes", font_size=190, leading="1.05em")
+    src = dd.smoke_area(f, emission=0.85, size=5, start=0.0, stop=0.5)
     p.smoke(sources=src, kind="wisps", t=0.8, rise=80, spread=0.06, turbulence=0.7,
             laminar=40, color="#dde4ee", light_color="#f7f9fc", ambient="#5f6c7d",
             shadow=1.4, backlight=0.6, backlight_color="#c6d9ee")
     ```
-  - **Smoke rising off solid or ember letters:** `p.smoke(sources=p.text_paths("FIRE", x, y, font=..., size=...), kind="wisps", t=2.5)`.
+  - **Smoke rising off solid or ember letters:** `p.smoke(sources=p.text_paths("FIRE", x, y, font=..., font_size=...), kind="wisps", t=2.5)`.
   - **Avoid:** never feed hundreds of separate `dd.smoke_path(...)` segments into `p.smoke(...)` (very slow and loses wispy structure) and never hand-code bezier coordinates for text.
-- **Fluid paint & ink (`fluid` family):** `sim = dd.fluid(...)` (`drop`, `splatter`, `pour`, `brush`, `fill`, `drip`, `cover`, `bloom`, `run`) rendered via `p.draw_fluid(sim, ...)`.
+- **Fluid paint & ink (`fluid` family):** `sim = dd.fluid(...)` (`drop`, `splatter`, `pour`, `brush`, `fill`, `drip`, `cover`, `bloom`, `run`; each returns the sheet, so `sim.drop((x, y), diameter=40).run(duration=2)` chains) rendered via `p.draw_fluid(sim, ...)`.
 - **Glow, neon & light displays (`glow` family):** `p.neon_tube(...)`, `p.beam(...)`, `p.light_trail(...)`, `p.laser_beams(...)`, `p.nixie(...)`, `p.led_matrix(...)`, `p.seven_segment(...)`, `p.flip_dot(...)`, `p.tube_face(...)`.
 - **Glass & water optics (`glass` family):** `p.glass(...)`, `p.glass_panel(...)`, `p.glass_shape(...)`, `p.magnifier(...)`, `p.wet_glass(...)`, `p.water(...)`, `p.heat_haze(...)`.
 - **Marbling (`marble` family):** `bath = dd.marble_bath(...)` (`drop`, `sprinkle`, `rings`, `tine`, `comb`, `bouquet_comb`, `stir`, `vortex`, `stylus`, `spiral`, `pattern`) rendered via `p.marble(bath, ...)`, plus `p.marble_stone(...)`.
 - **Engraving & ink linework (`engrave` family):** `p.engrave(...)`, `p.pen_ink(...)`, `p.stipple(...)`, `p.carve(...)`, `p.line_screen(...)`, `p.guilloche(...)`, `p.ink_lines(...)`.
 - **Organic growth & fractals (`growth` family):** `dd.tree`, `dd.roots`, `dd.veins`, `dd.rivers`, `dd.vine`, `dd.wreath`, `dd.garland`, `dd.lightning`, `dd.frost`, `dd.cracks`, `dd.differential_growth`, `dd.reaction_diffusion`, `p.fern`, `p.dendrite`, `p.draw_branches`.
-- **Paper & substrates (`paper` family):** `sheet = p.paper("cotton_rag"|"linen"|"cardstock"|"kraft"|"watercolor"|"newsprint", tone=...)` — returns surface fields (`height`, `tooth`, `absorbency`) you can pass as `paper=sheet` into print and stroke ops! Also `p.paper_edge(...)`, `p.fold(pattern="letter"|"half"|"quarter")`, `p.age(strength=0.4)`, `p.curl(...)`, `p.ruling(...)`, `p.perforate(...)`.
-- **Printmaking (`print` family):** `p.letterpress(art, ink=..., paper=sheet)`, `p.riso(art, ink=..., misregister=...)`, `p.screenprint(...)`, `p.linocut(...)`, `p.woodblock(...)`, `p.halftone(lpi=35, mode="mono"|"cmyk")`, `p.stamp(...)`, `p.offset_print(...)`.
+- **Paper & substrates (`paper` family):** `p.paper("cotton_rag"|"linen"|"cardstock"|"kraft"|"cold_press"|"newsprint", color=...)` lays the sheet; then pass the same stock name as `paper="cotton_rag"` to print, stroke, fluid and foil ops so ink meets that sheet's tooth (`dd.paper_sheet(...)` gives the surface Fields for the same arguments). Also `p.paper_edge(...)`, `p.fold(pattern="letter"|"half"|"quarter")`, `p.age(strength=0.4)`, `p.curl(...)`, `p.ruling(...)`, `p.perforate(...)`.
+- **Printmaking (`print` family):** `p.letterpress(art, ink=..., paper="cotton_rag")`, `p.riso(art, ink=..., misregister=...)`, `p.screenprint(...)`, `p.linocut(...)`, `p.woodblock(...)`, `p.halftone(lpi=35, mode="mono"|"cmyk")`, `p.stamp(...)`, `p.offset_print(...)`.
 - **Relief, foil & tactile finishes (`relief` family):** `p.foil(shape, ...)`, `p.holo_foil(shape, ...)`, `p.emboss(shape)`, `p.deboss(shape)`, `p.chrome(shape, metal="chrome"|"gold"|"brass"|"copper")`, `p.enamel(shape, ...)`, `p.wax_seal(...)`, `p.spot_gloss(shape)`, `p.clay(shape, ...)`.
   - Tip: draw custom vector shapes or line-art cuts onto an offscreen surface `art = p.create_graphics(p.width, p.height)` and pass `art` to `letterpress`, `foil`, `emboss`, or `deboss`.
 - **Photography & collage (`imagekit` family):**
   - `pal = dd.palette(photo, n=5)` → `pal["colors"]`, `pal["lightest"]`, `pal["darkest"]`, `pal["accent"]` — pull harmonious typography and border colors directly from a generated photo!
   - `p.image(photo, x, y, w, h, fit=dd.COVER)` (or `dd.CONTAIN`) — linear-light resampled placement.
-  - `framed = photo.frame(style="instant"|"print"|"film"|"slide"|"stamp"|"mat", caption="...")` then `p.paste(framed, x=..., y=..., width=..., angle=..., shadow="lifted"|"drop"|"contact")`.
+  - `framed = photo.frame(style="instant"|"print"|"film"|"slide"|"stamp"|"mat", caption="...")` then `p.paste(framed, center=(x, y), width=..., angle=..., shadow="lifted"|"drop"|"contact")`.
   - `p.paste(dd.collage(photos, layout="scrapbook"|"grid"|"fan"|"scatter"))`, plus `p.tape(...)`, `p.photo_corners(...)`, `p.paper_clip(...)`, `p.push_pin(...)`, `p.sticker(...)`.
 - **Color, lighting & atmospheric polish (`effects` / `filters`):** `p.linear_gradient(...)`, `p.mesh_gradient(...)` (OKLab by default — never muddy), `p.grain(...)`, `p.vignette(...)`, `p.halation(...)`, `p.bloom(...)`, `p.watercolor(...)`, `p.duotone(...)`, `p.lut(...)`, `p.match_color(...)`.
 - **Speech & thought bubbles (comics, captions, callouts):** `p.bubble(x, y, w, h, to=(mouth_x, mouth_y), shape=..., tail=..., text="...")` draws a balloon centered at `(x, y)` with the current fill and stroke, merges body and tail into one clean outline, and fits the words inside (leave out `w`/`h` to size it to the text). Shapes: `"oval"`, `"rounded"`, `"rect"` (narration), `"pill"`, `"squircle"`, `"wobble"` (hand drawn), `"cloud"` (thought), `"scallop"` (nervous), `"burst"` (shout), `"jagged"` (radio/robot). Tails: `"speech"`, `"straight"`, `"chat"`, `"thought"` (puffs), `"zigzag"`, `"none"` — each shape picks a fitting default. `gap=` stops the tail short of the speaker, `to=[a, b]` gives two tails, `shadow=(dx, dy)` adds a comic drop shadow, and `p.stroke_dash(...)` before the call makes a whisper. `dd.bubble_path(...)` returns the outline as a Path for clipping, offsets or materials. Never hand-build bubbles from ellipses and triangles. See `stimma.draw.help("bubble")`; if that topic is unknown the app predates bubbles, so build the outline with `dd.Path.ellipse(...).union(tail_path)` and draw it with `p.draw_path(...)`.
