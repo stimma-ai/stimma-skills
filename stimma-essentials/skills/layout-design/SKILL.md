@@ -154,6 +154,12 @@ the actual PNG size and print the exported HTML to PDF at its declared size
 before describing either as print-ready. Don't apply package-guide dimensions
 or its footer to the production artwork.
 
+For a print shop, `[pdf] = await stimma.library.export(layout_media_id, "print-pdf")`
+writes a vector PDF at the layout's size with 0.125 in bleed and crop marks
+(`bleed=` in inches, `crop_marks=False`); people can also pick **Print shop** in
+Export. Its bleed repeats the page's outermost pixels, so let backgrounds and
+bands run to the canvas edge and keep text at least 12 CSS px (⅛ in) inside it.
+
 ## create_layout constraints
 
 - **Fixed canvas, not responsive** — width and height define the artboard; design to fill it exactly
