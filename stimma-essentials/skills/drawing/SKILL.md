@@ -1,6 +1,6 @@
 ---
 author: system
-description: "Design expertise and workflow for prints (Stimma's drawn, re-renderable images): drawings, stylized lettering and typography art, posters, cards, invitations, stationery, flyers, covers, stickers, seamless patterns, procedural artwork, and simulated physical/atmospheric effects (smoke, steam, fog, clouds, fluid paint/ink, marbling, glass, neon/glow, engraving, organic growth, paper, foil, letterpress) via stimma.draw."
+description: "Design expertise and workflow for prints (Stimma's drawn, re-renderable images): drawings, stylized lettering and typography art, posters, cards, invitations, stationery, flyers, covers, stickers, seamless patterns, comics with speech and thought bubbles, procedural artwork, and simulated physical/atmospheric effects (smoke, steam, fog, clouds, fluid paint/ink, marbling, glass, neon/glow, engraving, organic growth, paper, foil, letterpress) via stimma.draw."
 display_name: Drawing (Prints)
 name: drawing
 tags:
@@ -26,6 +26,8 @@ tags:
 - flyer
 - cover
 - sticker
+- comic
+- speech-bubble
 - pattern
 - print
 - procedural
@@ -211,6 +213,7 @@ Everything below is a real method on `p` or constructor on `dd` that scales clea
   - `framed = photo.frame(style="instant"|"print"|"film"|"slide"|"stamp"|"mat", caption="...")` then `p.paste(framed, x=..., y=..., width=..., angle=..., shadow="lifted"|"drop"|"contact")`.
   - `p.paste(dd.collage(photos, layout="scrapbook"|"grid"|"fan"|"scatter"))`, plus `p.tape(...)`, `p.photo_corners(...)`, `p.paper_clip(...)`, `p.push_pin(...)`, `p.sticker(...)`.
 - **Color, lighting & atmospheric polish (`effects` / `filters`):** `p.linear_gradient(...)`, `p.mesh_gradient(...)` (OKLab by default — never muddy), `p.grain(...)`, `p.vignette(...)`, `p.halation(...)`, `p.bloom(...)`, `p.watercolor(...)`, `p.duotone(...)`, `p.lut(...)`, `p.match_color(...)`.
+- **Speech & thought bubbles (comics, captions, callouts):** `p.bubble(x, y, w, h, to=(mouth_x, mouth_y), shape=..., tail=..., text="...")` draws a balloon centered at `(x, y)` with the current fill and stroke, merges body and tail into one clean outline, and fits the words inside (leave out `w`/`h` to size it to the text). Shapes: `"oval"`, `"rounded"`, `"rect"` (narration), `"pill"`, `"squircle"`, `"wobble"` (hand drawn), `"cloud"` (thought), `"scallop"` (nervous), `"burst"` (shout), `"jagged"` (radio/robot). Tails: `"speech"`, `"straight"`, `"chat"`, `"thought"` (puffs), `"zigzag"`, `"none"` — each shape picks a fitting default. `gap=` stops the tail short of the speaker, `to=[a, b]` gives two tails, `shadow=(dx, dy)` adds a comic drop shadow, and `p.stroke_dash(...)` before the call makes a whisper. `dd.bubble_path(...)` returns the outline as a Path for clipping, offsets or materials. Never hand-build bubbles from ellipses and triangles. See `stimma.draw.help("bubble")`.
 - **Seamless patterns & fields (`fields` family):** `dd.noise(...)`, `dd.voronoi(...)`, `dd.field_seamless(...)`, `dd.pack_circles(...)`, `dd.scatter(...)`, `dd.symmetry(...)`.
 
 ## Craft discipline
