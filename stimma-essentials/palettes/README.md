@@ -1,6 +1,6 @@
 # Palettes
 
-Palette libraries this stimpack adds to the palette browser for Scalable Images, and
+Palette libraries this stimpack adds to the palette browser for prints, and
 that `stimma.draw.palette_ideas` draws from.
 
 ## `color-combinations.json`
