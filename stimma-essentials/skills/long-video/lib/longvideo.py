@@ -53,9 +53,12 @@ def plan(total_frames, max_frames, tail_loss=0):
 async def _encode(stimma, path, *args):
     """Write ``path`` with ffmpeg, publishing it only once the encode has finished."""
     partial = path.with_name(f"partial_{uuid.uuid4().hex}_{path.name}")
-    await stimma.ffmpeg("-v", "error", "-y", *args, "-c:v", "libx264", "-crf", "12", "-preset", "veryfast",
-                        "-pix_fmt", "yuv420p", str(partial), timeout=3600)
-    partial.replace(path)
+    try:
+        await stimma.ffmpeg("-v", "error", "-y", *args, "-c:v", "libx264", "-crf", "12", "-preset", "veryfast",
+                            "-pix_fmt", "yuv420p", str(partial), timeout=3600)
+        partial.replace(path)
+    finally:
+        partial.unlink(missing_ok=True)
 
 
 async def run(stimma, tool, video, *, max_frames, tail_loss=0, fps=None, out="long.mp4",
