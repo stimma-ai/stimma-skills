@@ -93,8 +93,9 @@ Choose the loop window first: leave out a few frames at each end (2–4 at 24 fp
 if `seamkit.motion` says the clip settles late or fades early, start or end the window
 there. Generate a bridge from the window's end back to its start with local MiniMax H3,
 pinning the window's last second (with sound) at 0 and its first second at the end.
-Join with `loop=True`, `overlap` set to the pinned frame count, and `trim_head` /
-`trim_tail` for the window.
+Join with `loop=True`: the locked source with `trim_head` / `trim_tail` for the window,
+then the bridge, with `overlap` set to the pinned frame count on both segments (the
+bridge's covers the first join, the source's covers the wrap).
 
 ## Talking head and dialogue
 

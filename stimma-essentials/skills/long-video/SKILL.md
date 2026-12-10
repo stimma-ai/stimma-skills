@@ -22,7 +22,7 @@ import longvideo
 from stimma.tools.upscale_video import kandinsky6_vsr
 
 report = await longvideo.run(stimma, kandinsky6_vsr, "clip.mp4",
-                             max_frames=361, tail_loss=7, max_fps=24,
+                             max_frames=361, tail_loss=7, fps=24,
                              out="clip_4x.mp4", scale_factor=4)
 stimma.show(report["out"], role="final", title="clip, upscaled 4x")
 ```
@@ -30,14 +30,14 @@ stimma.show(report["out"], role="final", title="clip, upscaled 4x")
 - Read the tool's description for its limits and pass them on:
   - `max_frames`: how many frames it processes.
   - `tail_loss`: how many trailing frames it may drop.
-  - `max_fps`: the rate it reduces faster clips to.
+  - `fps`: the frame rate it works at. The source is converted to it first.
   
   Getting `tail_loss` wrong is the one way this goes bad: too low, and the run stops with a
   clear error before joining.
 - Every other keyword goes to each tool call unchanged. A tool whose video input isn't called
   `input_videos` takes `input_name=`.
 - Run it with `background=true`. All pieces are queued at once and spread across the GPUs.
-  Pieces that already finished are kept in `long-video/`, so calling it again after a failure
-  only redoes what is missing.
-- The result has exactly the source's frame count, at the source's frame rate (or `max_fps`),
-  with the source's sound.
+  Finished pieces are kept in `long-video/`. If any piece fails, call it again with the same
+  arguments and it redoes only what is missing.
+- The result keeps every frame of the source (after conversion to `fps`) and the source's
+  sound.

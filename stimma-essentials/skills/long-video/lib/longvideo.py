@@ -49,68 +49,66 @@ def plan(total_frames, max_frames, tail_loss=0):
     return pieces
 
 
-async def run(stimma, tool, video, *, max_frames, tail_loss=0, max_fps=None, out="long.mp4",
-              input_name="input_videos", workdir="long-video", retries=2, **params):
+async def _encode(stimma, path, *args):
+    """Write ``path`` with ffmpeg, publishing it only once the encode has finished."""
+    partial = path.with_name("partial_" + path.name)
+    await stimma.ffmpeg("-v", "error", "-y", *args, "-c:v", "libx264", "-crf", "12", "-preset", "veryfast",
+                        "-pix_fmt", "yuv420p", str(partial), timeout=3600)
+    partial.replace(path)
+
+
+async def run(stimma, tool, video, *, max_frames, tail_loss=0, fps=None, out="long.mp4",
+              input_name="input_videos", workdir="long-video", **params):
     """Run ``tool`` over all of ``video`` and return a report with the joined file in ``out``.
 
     ``tool`` is the catalog function (e.g. ``kandinsky6_vsr``). ``max_frames``, ``tail_loss`` (how
-    many trailing frames the tool may drop) and ``max_fps`` (the rate it reduces faster clips to)
-    come from the tool's description. ``params`` go to every call unchanged. Results are kept in
-    ``workdir``, so running the same call again only redoes pieces that are missing.
+    many trailing frames the tool may drop) and ``fps`` (the frame rate the tool works at; the
+    source is converted to it first) come from the tool's description. ``params`` go to every
+    call unchanged. Results are kept in ``workdir``, so calling it again only redoes pieces that
+    are missing.
     """
-    work = Path(workdir)
-    (work / "pieces").mkdir(parents=True, exist_ok=True)
     source = Path(video)
-    frames, rate, has_audio = await _frames_and_rate(stimma, source)
-
-    if max_fps and rate > Fraction(str(max_fps)):
-        # The tool would drop frames to reach this rate itself, which breaks the piece math.
-        resampled = work / "source.mp4"
-        if not resampled.exists():
-            await stimma.ffmpeg("-v", "error", "-y", "-i", str(source), "-an", "-vf", f"fps={max_fps}",
-                                "-c:v", "libx264", "-crf", "12", "-preset", "veryfast", "-pix_fmt", "yuv420p",
-                                str(resampled), timeout=3600)
-        frames, rate, _ = await _frames_and_rate(stimma, resampled)
-        cut_from = resampled
-    else:
-        cut_from = source
-
-    pieces = plan(frames, max_frames, tail_loss)
     stat = source.stat()
     key = hashlib.sha256(json.dumps([str(source), stat.st_size, stat.st_mtime_ns, max_frames, tail_loss,
-                                     str(max_fps), getattr(tool, "__name__", str(tool)), input_name,
+                                     str(fps), getattr(tool, "__name__", str(tool)), input_name,
                                      sorted((k, repr(v)) for k, v in params.items())]).encode()).hexdigest()[:16]
+    work = Path(workdir) / key
+    work.mkdir(parents=True, exist_ok=True)
+
+    frames, rate, has_audio = await _frames_and_rate(stimma, source)
+    cut_from = source
+    if fps and rate != Fraction(str(fps)):
+        # The tool would retime the clip itself, which breaks the frame math.
+        cut_from = work / "source.mp4"
+        if not cut_from.exists():
+            await _encode(stimma, cut_from, "-i", str(source), "-an", "-vf", f"fps={fps}")
+        frames, rate, _ = await _frames_and_rate(stimma, cut_from)
+
+    pieces = plan(frames, max_frames, tail_loss)
     state_file = work / "state.json"
-    state = json.loads(state_file.read_text()) if state_file.exists() else {}
-    if state.get("key") != key:
-        state = {"key": key, "results": {}}
+    state = json.loads(state_file.read_text()) if state_file.exists() else {"results": {}}
 
     for p in pieces:
-        p["path"] = str(work / "pieces" / f"{key}_{p['index']:03d}.mp4")
-        if Path(p["path"]).exists():
+        p["path"] = work / f"piece_{p['index']:03d}.mp4"
+        if p["path"].exists():
             continue
         vf = f"trim=start_frame={p['start']}:end_frame={p['start'] + p['frames']},setpts=PTS-STARTPTS"
         if p["pad"]:
             vf += f",tpad=stop_mode=clone:stop={p['pad']}"
-        await stimma.ffmpeg("-v", "error", "-y", "-i", str(cut_from), "-an", "-vf", vf,
-                            "-c:v", "libx264", "-crf", "12", "-preset", "veryfast", "-pix_fmt", "yuv420p",
-                            p["path"], timeout=3600)
+        await _encode(stimma, p["path"], "-i", str(cut_from), "-an", "-vf", vf)
 
     async def one(p):
-        r = await tool(**{input_name: [p["path"]]}, **params)
+        r = await tool(**{input_name: [str(p["path"])]}, **params)
         state["results"][str(p["index"])] = {"media_id": getattr(r, "media_id", None), "path": str(r.path)}
         state_file.write_text(json.dumps(state, indent=2))
 
-    for attempt in range(retries + 1):
-        done = {i for i, r in state["results"].items() if r.get("path") and Path(r["path"]).exists()}
-        todo = [p for p in pieces if str(p["index"]) not in done]
-        if not todo:
-            break
-        outcomes = await asyncio.gather(*(one(p) for p in todo), return_exceptions=True)
-        failed = [(p["index"], o) for p, o in zip(todo, outcomes) if isinstance(o, BaseException)]
-        if failed and attempt == retries:
-            raise RuntimeError("pieces failed after retries: " +
-                               "; ".join(f"piece {i}: {e}" for i, e in failed))
+    done = {i for i, r in state["results"].items() if Path(r["path"]).exists()}
+    todo = [p for p in pieces if str(p["index"]) not in done]
+    outcomes = await asyncio.gather(*(one(p) for p in todo), return_exceptions=True)
+    failed = [(p["index"], o) for p, o in zip(todo, outcomes) if isinstance(o, BaseException)]
+    if failed:
+        raise RuntimeError(f"{len(failed)} of {len(pieces)} pieces failed; call run again with the same "
+                           "arguments to redo only those. " + "; ".join(f"piece {i}: {e}" for i, e in failed))
 
     segments = []
     for p in pieces:
@@ -121,23 +119,25 @@ async def run(stimma, tool, video, *, max_frames, tail_loss=0, max_fps=None, out
                              f"the tool drops more than tail_loss={tail_loss} frames. Rerun with a larger tail_loss.")
         if got_rate != rate:
             raise ValueError(f"piece {p['index']} came back at {float(got_rate):g} fps, not {float(rate):g}; "
-                             "pass the rate the tool works at as max_fps")
+                             "pass the rate the tool works at as fps")
         p["returned"] = got
         segment = {"media_id": result["media_id"]} if result["media_id"] is not None else {"path": result["path"]}
         segments.append({**segment, "trim_tail": got - p["keep"]})
 
-    joined = work / f"{key}_joined.mp4"
+    joined = work / "joined.mp4"
     report = await stimma.join_video(segments, out=str(joined))
     if report["frames"] != frames:
         raise ValueError(f"joined video has {report['frames']} frames, the source has {frames}")
 
-    if has_audio:
-        await stimma.ffmpeg("-v", "error", "-y", "-i", str(joined), "-i", str(source), "-map", "0:v:0",
-                            "-map", "1:a:0", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest",
-                            "-movflags", "+faststart", str(out), timeout=3600)
-    else:
-        await stimma.ffmpeg("-v", "error", "-y", "-i", str(joined), "-map", "0:v:0", "-c:v", "copy",
-                            "-movflags", "+faststart", str(out), timeout=3600)
+    # The picture sets the length: sound that runs short is padded with silence, never the reverse.
+    sound_in = ["-i", str(source)] if has_audio else []
+    sound_out = ["-map", "1:a:0", "-af", "apad", "-c:a", "aac", "-b:a", "192k"] if has_audio else []
+    await stimma.ffmpeg("-v", "error", "-y", "-i", str(joined), *sound_in, "-map", "0:v:0", *sound_out,
+                        "-c:v", "copy", "-t", str(float(frames / rate)), "-movflags", "+faststart", str(out),
+                        timeout=3600)
+    delivered, _, _ = await _frames_and_rate(stimma, out)
+    if delivered != frames:
+        raise ValueError(f"{out} has {delivered} frames, the source has {frames}")
 
     return {"out": str(out), "frames": frames, "fps": float(rate), "sound": has_audio,
             "pieces": [{k: p[k] for k in ("index", "start", "frames", "keep", "returned")} for p in pieces]}

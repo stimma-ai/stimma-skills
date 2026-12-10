@@ -107,7 +107,7 @@ async def test_whole_video_comes_back_in_order_with_sound(tmp_path, monkeypatch)
     tool = fake_upscaler(30, drop=lambda k: (0, 4, 2, 3)[k % 4])
 
     report = await longvideo.run(FakeStimma(), tool, "src.mp4", max_frames=30, tail_loss=4,
-                                 max_fps=24, out="long.mp4", scale_factor=2)
+                                 fps=24, out="long.mp4", scale_factor=2)
 
     assert report["frames"] == 101
     assert len(tool.calls) == len(longvideo.plan(101, 30, 4))
@@ -118,7 +118,7 @@ async def test_whole_video_comes_back_in_order_with_sound(tmp_path, monkeypatch)
 
     # A second run reuses every finished piece.
     again = await longvideo.run(FakeStimma(), tool, "src.mp4", max_frames=30, tail_loss=4,
-                                max_fps=24, out="long2.mp4", scale_factor=2)
+                                fps=24, out="long2.mp4", scale_factor=2)
     assert again["frames"] == 101
     assert len(tool.calls) == len(longvideo.plan(101, 30, 4))
 
@@ -129,7 +129,7 @@ async def test_faster_source_is_brought_to_the_tools_rate(tmp_path, monkeypatch)
     tool = fake_upscaler(30, drop=lambda k: 4)
 
     report = await longvideo.run(FakeStimma(), tool, "src.mp4", max_frames=30, tail_loss=4,
-                                 max_fps=24, out="long.mp4")
+                                 fps=24, out="long.mp4")
 
     assert report["fps"] == 24
     assert report["frames"] == 72
@@ -143,3 +143,15 @@ async def test_more_loss_than_declared_stops_before_joining(tmp_path, monkeypatc
     with pytest.raises(ValueError, match="larger tail_loss"):
         await longvideo.run(FakeStimma(), tool, "src.mp4", max_frames=30, tail_loss=4, out="long.mp4")
     assert not Path("long.mp4").exists()
+
+
+async def test_sound_that_runs_short_never_cuts_the_picture(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    write_source(tmp_path / "full.mp4", 96, "24")
+    run("ffmpeg", "-v", "error", "-y", "-i", "full.mp4", "-c:v", "copy", "-af", "atrim=end=1", "-c:a", "aac", "src.mp4")
+    tool = fake_upscaler(30, drop=lambda k: 3)
+
+    report = await longvideo.run(FakeStimma(), tool, "src.mp4", max_frames=30, tail_loss=4, out="long.mp4")
+
+    assert report["frames"] == 96
+    assert read_levels("long.mp4") == [level(i) for i in range(96)]
