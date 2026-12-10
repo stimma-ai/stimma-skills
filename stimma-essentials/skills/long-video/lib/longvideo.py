@@ -7,6 +7,7 @@ are rejoined with ``stimma.join_video``. The source's own sound goes back on at 
 import asyncio
 import hashlib
 import json
+import uuid
 from fractions import Fraction
 from pathlib import Path
 
@@ -51,7 +52,7 @@ def plan(total_frames, max_frames, tail_loss=0):
 
 async def _encode(stimma, path, *args):
     """Write ``path`` with ffmpeg, publishing it only once the encode has finished."""
-    partial = path.with_name("partial_" + path.name)
+    partial = path.with_name(f"partial_{uuid.uuid4().hex}_{path.name}")
     await stimma.ffmpeg("-v", "error", "-y", *args, "-c:v", "libx264", "-crf", "12", "-preset", "veryfast",
                         "-pix_fmt", "yuv420p", str(partial), timeout=3600)
     partial.replace(path)
