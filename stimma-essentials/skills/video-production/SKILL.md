@@ -1,9 +1,9 @@
 ---
 name: video-production
 display_name: Video Production
-description: "Producing finished video from generated clips: loops, continuations and long takes, transitions between clips, talking heads and dialogue, multi-shot sequences, and any join between two clips. Plans the shots, picks how to generate each one, and runs every join through seamkit."
+description: "Producing finished video from separately generated clips: continuations and long takes, loops, talking heads, multi-shot sequences, and joining generated clips with seamkit."
 author: system
-tags: [video, loop, continuation, extend, long take, stitch, transition, seams, talking head, editing]
+tags: [video, loop, continuation, extend, long take, transition, seams, talking head, editing]
 environments:
   chat: true
   flow: false
@@ -12,10 +12,11 @@ provides: [seamkit]
 
 # Video Production
 
-A single generation is easy. Making several clips play as one is where video work
-goes wrong, and it goes wrong the same ways every time. This skill covers planning
-the shots, choosing how to generate each one, and joining the results so the joins
-can't be seen.
+A single generation is easy. Making several generated clips play as one is where video
+work goes wrong. This skill covers making the clips and joining them so the joins don't
+show. It is about clips generated separately: pieces of one continuous video (split to fit
+a tool and put back together) rejoin frame-exactly with no seam work, which the Long Video
+skill does.
 
 Use **Tool Selection** to pick a model family. Each video tool's own instructions
 record what it can do and how it misbehaves (pin types, maximum length and frame
@@ -23,67 +24,27 @@ rate, crops, audio limits). Read them before planning around a tool.
 
 ## What goes wrong at a join
 
-A pin fixes what's in the frame (geometry), not its exposure and color (photometry).
-Every join between two clips can carry any of these:
+Every join between two generated clips can carry any of these:
 
 - **Exposure and color offset.** Each run lands at its own exposure, usually a
-  small gain change of a few levels shared across all three channels. It shows as
-  a pulse at the seam even when everything else matches.
+  small gain change shared across all three channels. It shows as a pulse at the
+  seam even when everything else matches.
 - **A repeated frame.** A clip pinned to a frame starts or ends on a copy of it.
   Splice it in as-is and the frame plays twice, which reads as a hitch.
 - **A head that pops.** The first frame of an image-to-video clip is often the
-  reference image itself, crisper than the frames after it and with a different
-  texture. It pops for one frame.
+  reference image itself, crisper than the frames after it. It pops for one frame.
 - **A motion jump.** A still pin fixes position, not speed. Two clips can meet on
   the same frame and still visibly change speed or direction.
-- **An audio jump.** Loudness, room tone and ambience change between runs just like
-  exposure does, and a hard splice clicks.
-- **A slow start.** Image-to-video often opens with a lull of a second or so while
-  motion builds from the still, before it settles into its rhythm (MiniMax H3 does
-  this often). A clip pinned to a last frame can coast into it the same way. Loop
-  or join across a lull and the rhythm breaks every time it comes around.
+- **An audio jump.** Loudness, room tone and ambience change between runs, and a
+  hard splice clicks.
+- **A slow start.** Image-to-video often opens with a lull while motion builds
+  from the still. Loop or join across a lull and the rhythm breaks.
 
 `seamkit` fixes the exposure offset, repeated frames, popping heads and audio
 mechanically, and measures motion. Motion is fixed by choosing which part of
 each clip to use, by how you pin, and by where you put the join.
 
 ## Working rules
-
-**Design the key frames as stills first.** Settle composition, character, look and
-the frames that pin each segment as images, and get them approved. Stills are the
-preview; they're cheap to iterate and they predict the video. Then render the video
-once, at final settings.
-
-**Make the stills at the video's shape.** Choose the video tool and its output size
-before generating any frame you'll pin, and generate every pinned frame at that
-aspect. A frame of another shape gets stretched or cropped to fit, and nothing in the
-still warns you. To use an image of another shape, crop or outpaint it to the video's
-aspect yourself, so you choose what's kept.
-
-**No draft video rounds.** A faster or distilled variant (⚡, Turbo, Fast, Max) does
-not predict what the full model will make from the same prompt and seed. Its motion
-and look differ in kind, not just in quality. If speed matters, make the faster
-model the final model and say so. Lower resolution or a shorter test clip only when
-the user asks for one.
-
-**Use original generation state for supported continuations.** A pinned library
-video automatically supplies its stored companion state when the tool can use it;
-keep using the ordinary media ID and keyframe arguments. For local H3, the tested
-continuation is the last 39 frames (1.625 seconds at 24 fps), pinned at zero with
-sound. Use the workflow's instructions for other formats/windows. Inspect
-`media_info` when a fallback needs diagnosis; do not load raw tensors yourself.
-For these clean overlapping continuations, assemble with
-`seamkit.join(stimma, segments, out="long.mp4", preserve_state=True)`, supplying
-each continuation's `overlap` in frames. This removes overlap without matching,
-crossfading or mixing and preserves reusable state through the assembled timeline.
-Read the seam report and inspect the boundaries. If repair is needed, use the
-ordinary repair path; affected coverage no longer inherits original state.
-
-**Use fixed anchors when original state cannot be reused.** Each pixel-based continuation starts from the last
-one's output, so its errors compound: identity, exposure and saturation drift a
-little with every hop. Segments pinned at both ends to frames from one master take
-or one set of reference images keep their error bounded. Chain at most two or
-three hops. Reuse the same voice reference on every segment.
 
 **Prompt what changes, not what a pin shows.** A start image or a pinned frame or
 clip already sets how everything looks. Write the motion, the camera (say "static
@@ -93,136 +54,62 @@ model jump or cut to reconcile the two. A cut or jump right after a pin almost a
 means the prompt conflicts with the pin: fix the prompt before blaming the tool.
 
 **Cuts are free.** If the story allows a cut, cut. A cut needs no matching at all.
-Cuts written into one prompt (shot syntax in MiniMax H3, Wan 2.7's multi-shot, LTX
-multishot text to video) are better still: the model keeps the look consistent
-across them for you. Use a continuous join only when the shot must be continuous.
+Cuts written into one prompt (shot syntax in MiniMax H3) are better still: the model
+keeps the look consistent across them. Use a continuous join only when the shot must
+be continuous.
 
-**Put joins where there's motion.** A join disappears under a whip pan, a fast
-action, or something crossing the frame. It shows in slow, static moments. When you
-can only pin stills, join where motion momentarily stops: the top of a breath, the
-turn of a swing, a held pose. A still pin can't carry speed, so meet at a point
-where speed is near zero.
+**Make joins with the model that made the footage.** A bridge or continuation from a
+different model, especially an older one, looks different from the footage around it
+and stands out. For H3 footage, bridge and continue with H3 keyframes. For footage the
+user shot, prefer a cut.
 
-**Work at the tool's frame rate, within its maximum length.** Plan segment counts
-from the length each segment needs. Every clip in a join must share one frame
-rate. Regenerate rather than resample when you can.
+**Put joins where there's motion.** A join disappears under a fast action or something
+crossing the frame, and shows in slow, static moments. When you can only pin stills,
+join where motion momentarily stops: a held pose, the turn of a swing.
 
-**Every join goes through seamkit.** Its state-preserving path uses the trusted
-frame-accurate assembler; its repair path can match and blend. Bare ffmpeg edits
-do not automatically preserve companion coverage.
-Check the report, look at the frames either side of each seam, then deliver.
+**Work at the tool's frame rate, within its maximum length.** Every clip in a join
+must share one frame rate.
 
-## How much a pin carries
+## Continue a clip, or build a long take
 
-From strongest to weakest:
+Local MiniMax H3 Text to Video, pinning the previous segment's last 39 frames (1.625
+seconds at 24 fps) with sound at 0. Prompt only what happens next and how the camera
+behaves; never pass the first segment's start image, since the pin already carries the
+look. Check where the previous segment's motion fades (`seamkit.motion`) and continue
+from before a slow ending.
 
-1. **A clip pinned with its sound** (local MiniMax H3 keyframes).
-   Carries picture, motion and audio across the join. The output repeats the pinned
-   clip, which gives seamkit real overlap to crossfade. LTX keyframes in ComfyUI pin
-   clips too, but picture only.
-2. **A reference video plus a voice reference** (MiniMax H3 Reference to Video on
-   Stimma Cloud). Carries motion and voice. It opens near the reference's last
-   frame, not on it, so there's no exact overlap.
-3. **An extend tool** (SkyReels V4 Extend on the cloud, LTX Extend Video locally).
-   The model continues the clip from its own context.
-4. **First and last still frames** (most image-to-video tools). Fixes position at
-   both ends, not motion, and usually no audio.
-5. **The last frame as a first frame.** Fine for one or two continuations. Tell the
-   user the join may show, because neither motion nor voice carries over.
+A pinned library video supplies its stored generation state automatically when the
+tool can use it; keep using the ordinary media ID and keyframe arguments. Assemble with
+`seamkit.join(stimma, segments, out="long.mp4", preserve_state=True)`, giving each
+continuation's `overlap` in frames. This removes the overlap without matching,
+crossfading or mixing.
 
-Pick the strongest one the available tools offer.
+Each continuation starts from the last one's output, so identity, exposure and
+saturation drift a little with every hop.
 
-## Recipes
+## Loop a clip
 
-### Loop an existing clip
+Choose the loop window first: leave out a few frames at each end (2–4 at 24 fps), and
+if `seamkit.motion` says the clip settles late or fades early, start or end the window
+there. Generate a bridge from the window's end back to its start with local MiniMax H3,
+pinning the window's last second (with sound) at 0 and its first second at the end.
+Join with `loop=True`: the locked source with `trim_head` / `trim_tail` for the window,
+then the bridge, with `overlap` set to the pinned frame count on both segments (the
+bridge's covers the first join, the source's covers the wrap).
 
-The clip's last frame and first frame are close but not equal. Generate a bridge
-from the end back to the start, then join with `loop=True`.
+## Talking head and dialogue
 
-**Choose the loop window first, before generating the bridge.** The bridge is
-pinned to the window's ends, so the window can't change afterwards.
+Split the script at sentence boundaries, generate one line per segment, and **cut**
+between segments: change the angle, or cut to B-roll. Keep the voice consistent with a
+voice reference on every segment (`input_audios` on H3 Reference to Video), plus the
+same face reference images. If the user supplies the voiceover, fix its timing before
+generating any video.
 
-- **By default, leave out a few frames at each end** (2–4 at 24 fps). The first
-  frame is often the reference image, with its own texture. The ends are where
-  pinned frames and slow-downs sit. Losing them costs nothing and removes a
-  likely discontinuity.
-- **Then measure the motion:** `await seamkit.motion(stimma, path)`. If `settles_at`
-  is past about half a second, the clip opens with a lull: start the window
-  there. If `fades_at` is well before the end, it slows down into its last frame:
-  end the window there.
-- **Keep the length if it matters.** Make the bridge longer by however much you
-  cut. A 1.5 s lull cut from the start comes back as a bridge 1.5 s longer, so the
-  loop runs the same length with the stall gone.
-- Take the bridge's pins (frames or clips) from the window's ends, not the clip's.
-  Join with the same window: `trim_head` and `trim_tail` on the locked segment.
-- If the clip's ends move fast and the tool only pins stills, also prefer window
-  ends where motion pauses.
-
-Then generate the bridge:
-
-- **Local MiniMax H3 Reference to Video:** pin the window's last second (with sound)
-  at 0 and its first second at the end. Pass the clip in `input_audios` for the
-  voice. Join with `overlap` set to the pinned frame count on both segments (see
-  [seamkit](#seamkit)). Clip pins carry motion, so the bridge doesn't open with its own
-  lull. A bridge pinned to stills can, which is one more reason to prefer clips.
-- **LTX Loop (local):** does the bridge and the join in one step, on the whole clip.
-  Trim the clip to its window first, then run `seamkit.check` on the result with
-  `loop=True`.
-- **Cloud, or any first/last-frame tool:** first frame = the window's last frame,
-  last frame = its first frame. Pick a tool that returns its pinned frames exactly;
-  LTX 2.5 returns them cropped.
-- **Sound:** if the bridge comes back silent (Kling with frames, for example), use
-  `audio="loop"`, which builds a seamless loop of the clip's own sound.
-
-### Loop from scratch
-
-Pin the same image as both the first and the last frame. Describe motion that goes
-out and comes back. Check the wrap with `seamkit.check(stimma, path, loop=True)`.
-
-### Continue a clip, or build a long take
-
-- Check where the previous segment's motion fades (`seamkit.motion`). Continue from
-  before a slow ending, not from inside it.
-- **Local:** MiniMax H3 Text to Video, pinning the previous segment's last 39
-  frames with sound at 0. Prompt only what happens next and how the camera behaves.
-  Never pass the first segment's start image: the pin already carries the look, and
-  a picture of an earlier moment conflicts with it. Use Reference to Video only for
-  something the pin can't carry, such as a voice that hasn't spoken yet. Pin where a
-  segment should land as a keyframe at its end. Join with `overlap`.
-- **Cloud:** SkyReels V4 Extend, or MiniMax H3 Reference to Video with the clip's last
-  few seconds in `input_videos` and `input_audios`. Join without `overlap`; seamkit
-  drops repeated frames and matches the exposure.
-- **For a long take with a known route:** design key-frame stills along the path,
-  generate a first/last-frame segment between each consecutive pair, and put each
-  join on a moment of motion. The segments never chain, so they never drift.
-
-### Bridge two different clips
-
-The bridge's first frame is clip A's last frame and its last frame is clip B's
-first. Locally, LTX Stitch does this and keeps the source audio. Otherwise use a
-first/last-frame tool, or local H3 with clips pinned at both ends. Lock both clips;
-the bridge is adjusted to fit both.
-
-### Talking head and dialogue
-
-- Split the script at sentence boundaries. Generate one sentence or line per segment
-  and **cut** between segments: change the angle, or cut to B-roll. Don't try to
-  make spoken segments continuous.
-- Keep the voice consistent with a voice reference on every segment (`input_audios`
-  on H3 Reference to Video), plus the same face reference images.
-- If the user supplies the voiceover, or it comes from a TTS tool, make the audio
-  first and fix its timing before generating any video. Then generate each segment
-  to its piece of the audio, with a tool that takes driving audio if one is
-  available.
-- For dialogue, models with strong lip-sync (Veo 3.1, MiniMax H3, Seedance 2.0)
-  beat generating silent video and syncing it afterwards.
-
-### Multi-shot sequence
+## Multi-shot sequence
 
 Write the cuts into one generation when the shots fit its length. Across separate
 generations, keep identity with the same reference images and voice, and join with
-`cut=True`. A cut needs no matching. Run seamkit anyway, so every clip is encoded
-once, consistently.
+`cut=True`. Run seamkit anyway, so every clip is encoded once, consistently.
 
 ## seamkit
 
@@ -293,8 +180,8 @@ Per seam, `median_delta_rgb` is the level difference and `motion_step_ratio` the
 jump over a normal frame step; each segment lists its `actions`.
 
 - **`moment.same` is false (a warning says "different moments"):** pacing and
-  blending smooth the numbers, not what the eye sees. Bridge it
-  ([Bridge two clips](#bridge-two-different-clips)), or mark a wanted cut `cut=True`.
+  blending smooth the numbers, not what the eye sees. Regenerate the
+  later clip with a stronger pin, or mark a wanted cut `cut=True`.
 - **After:** deltas within 1–2 levels and a motion ratio under about 2 usually don't
   show. These are screening signals, not proof: play the take around each seam.
 - **`motion_step_ratio` well above 2 after the join:** the motion jumps, and color
@@ -307,19 +194,9 @@ jump over a normal frame step; each segment lists its `actions`.
 Then `view_image` the frames either side of each seam: numbers catch exposure, eyes
 catch everything else.
 
-## Finishing
-
-The order: join with seamkit → frame interpolation if wanted → upscale if wanted →
-deliver. Upscaling or interpolating segments separately treats each one a little
-differently, and that creates new seams. Process the joined video once. Don't
-re-encode between steps unless a tool requires it.
-
 ## Talking to the user
 
 - Before a long render, state the plan in one short message: the segments, the tool,
   the lengths, which joins are cuts and which are continuous. Then run all of it.
-- When it's done, describe the joins in plain words ("both joins in the loop are
-  invisible; the second one needed a small exposure correction"), not the numbers,
-  unless they ask.
-- If a join can't be made invisible, say why, and offer the fix: a cut, a different
-  join point, or a bridge with a stronger pin.
+- When it's done, describe the joins in plain words, not the numbers, unless they ask.
+- If a join can't be made invisible, say why and offer a cut or a different join point.
