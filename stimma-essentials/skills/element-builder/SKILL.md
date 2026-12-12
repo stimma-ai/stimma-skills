@@ -252,7 +252,9 @@ near-duplicates. Style is where per-model blocks earn their keep.
 colors; leave time of day, weather, season and crowd free unless the user wants
 them fixed. Reference an establishing wide shot plus the views people will ask
 for (entrance, interior, a signature corner). Mark night or seasonal versions
-`"conditional": true`.
+`"conditional": true`. For a new shot, let the camera move. Describe which
+landmarks and materials identify the place across viewpoints. Use the plate
+as an edit target only when the user wants to change that particular image.
 
 **Brand.** Lock the logo usage, colors (exact hex values in `files/`), type
 feel, photography or illustration style, and what's off-brand. Keep logo files

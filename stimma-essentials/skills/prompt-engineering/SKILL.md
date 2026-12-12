@@ -96,6 +96,13 @@ Every detail exists in a web of relationships (clothing↔setting, lighting↔ti
 
 Pass all source images as `input_images`. Write a compositional caption (not imperative commands) describing arrangement in the final scene. Input images provide appearance; the prompt provides arrangement and setting.
 
+For a new Ideogram 4.6 scene, set `references_only=True` when the tool offers it.
+Choose width and height, pass only the real references, and name their roles.
+For example, “Tight two-shot of the characters from image 1 and image 2 in
+the courtyard from image 3. Their faces fill the frame, with the blue tiled
+fountain just visible between them.” Never prepend a blank canvas. For an edit,
+leave the switch off and put the image to change first.
+
 ## Inpainting
 
 Exception to the imperative rule: when a mask defines the edit region, prompt should caption the replacement content, not command placement. "A vintage wooden rocking chair with a red velvet cushion" — not "Place a rocking chair here."
