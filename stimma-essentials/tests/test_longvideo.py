@@ -31,8 +31,8 @@ class FakeStimma:
     async def ffmpeg(self, *args, **_):
         return await asyncio.to_thread(run, "ffmpeg", *args)
 
-    async def ffprobe(self, *args, **_):
-        return await asyncio.to_thread(run, "ffprobe", *args)
+    async def ffprobe(self, *args, check=True, **_):
+        return await asyncio.to_thread(subprocess.run, ["ffprobe", *args], check=check, capture_output=True, text=True)
 
     async def join_video(self, segments, out="joined.mp4"):
         """Frame-exact trim and concat, like the real one, minus the library bookkeeping."""
@@ -143,6 +143,7 @@ async def test_more_loss_than_declared_stops_before_joining(tmp_path, monkeypatc
     with pytest.raises(ValueError, match="larger tail_loss"):
         await longvideo.run(FakeStimma(), tool, "src.mp4", max_frames=30, tail_loss=4, out="long.mp4")
     assert not Path("long.mp4").exists()
+    assert len(tool.calls) == 1
 
 
 async def test_sound_that_runs_short_never_cuts_the_picture(tmp_path, monkeypatch):
@@ -155,3 +156,54 @@ async def test_sound_that_runs_short_never_cuts_the_picture(tmp_path, monkeypatc
 
     assert report["frames"] == 96
     assert read_levels("long.mp4") == [level(i) for i in range(96)]
+
+
+@pytest.mark.parametrize("rate", ["24000/1001", "30000/1001"])
+async def test_fractional_rate_and_short_tail(tmp_path, monkeypatch, rate):
+    from fractions import Fraction
+
+    monkeypatch.chdir(tmp_path)
+    write_source(tmp_path / "src.mp4", 52, rate)
+    tool = fake_upscaler(49, drop=lambda _: 0)
+    report = await longvideo.run(FakeStimma(), tool, "src.mp4", max_frames=49)
+    assert [p["returned"] for p in report["pieces"]] == [49, 3]
+    assert read_levels("long.mp4") == [level(i) for i in range(52)]
+    video, audio = json.loads(run("ffprobe", "-v", "error", "-show_streams", "-of", "json",
+                                  "long.mp4").stdout)["streams"]
+    assert video["avg_frame_rate"] == rate
+    assert float(audio["duration"]) == pytest.approx(52 / float(Fraction(rate)), abs=0.002)
+
+
+async def test_rounded_first_piece_stops_and_can_be_retried(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    write_source(tmp_path / "src.mp4", 120, "30000/1001")
+    calls = []
+
+    async def relay(input_videos):
+        calls.append(input_videos[0])
+        if len(calls) == 1:
+            run("ffmpeg", "-v", "error", "-i", input_videos[0], "-r", "30", "rounded.mp4")
+            return SimpleNamespace(path="rounded.mp4")
+        return SimpleNamespace(path=input_videos[0])
+
+    with pytest.raises(ValueError, match="piece 0 came back at 30 fps"):
+        await longvideo.run(FakeStimma(), relay, "src.mp4", max_frames=49)
+    assert len(calls) == 1
+    # Simulate a previous version that cached the bad result before validation.
+    Path(calls[0]).with_name("state.json").write_text(json.dumps({
+        "results": {"0": {"path": "rounded.mp4", "media_id": None}}}))
+    report = await longvideo.run(FakeStimma(), relay, "src.mp4", max_frames=49)
+    assert report["frames"] == 120
+    assert calls[0] == calls[1]
+    assert len(calls) == 4
+
+
+async def test_unreadable_cached_result_is_replaced(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    write_source(tmp_path / "src.mp4", 12, "24")
+    tool = fake_upscaler(10, drop=lambda _: 0)
+    await longvideo.run(FakeStimma(), tool, "src.mp4", max_frames=10)
+    Path("up_000.mp4").write_bytes(b"broken")
+    await longvideo.run(FakeStimma(), tool, "src.mp4", max_frames=10)
+    assert len(tool.calls) == 3
+    assert tool.calls[2] == tool.calls[0]
