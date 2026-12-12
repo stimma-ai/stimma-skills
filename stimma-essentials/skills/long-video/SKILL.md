@@ -32,12 +32,13 @@ stimma.show(report["out"], role="final", title="clip, upscaled 4x")
   - `tail_loss`: how many trailing frames it may drop.
   - `fps`: the frame rate it works at. The source is converted to it first.
   
-  Getting `tail_loss` wrong is the one way this goes bad: too low, and the run stops with a
+  If `tail_loss` is too low or the tool changes the frame rate, the run stops with a
   clear error before joining.
 - Every other keyword goes to each tool call unchanged. A tool whose video input isn't called
   `input_videos` takes `input_name=`.
-- Run it with `background=true`. All pieces are queued at once and spread across the GPUs.
+- Run it with `background=true`. The first piece is checked for length and frame rate before the
+  remaining pieces are queued across the GPUs.
   Finished pieces are kept in `long-video/`. If any piece fails, call it again with the same
-  arguments and it redoes only what is missing.
+  arguments and it redoes only missing or invalid results.
 - The result keeps every frame of the source (after conversion to `fps`) and the source's
   sound.
