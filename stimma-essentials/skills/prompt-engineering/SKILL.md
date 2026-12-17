@@ -1,7 +1,7 @@
 ---
 name: prompt-engineering
 display_name: Prompt Engineering
-description: Guide for writing effective image and video prompts, the prompt syntax ({a|b}, {{name}}, [exact], # notes), choosing enhancement or manual authorship, and following model-specific input formats
+description: "Guide for writing effective image and video prompts, the prompt syntax ({a|b}, {{name}}, [exact], # notes), choosing enhancement or manual authorship, and following model-specific input formats"
 author: system
 tags: [prompt, writing, guide, fundamentals, prose]
 environments:
