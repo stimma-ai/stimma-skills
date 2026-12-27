@@ -99,8 +99,9 @@ bridge's covers the first join, the source's covers the wrap).
 
 ## Talking head and dialogue
 
-If the user asked to see the script, write it, show it in your reply and end your turn.
-Generate nothing until they answer, unless they said to go straight through.
+If the user asked to see the script, write it and show it in your reply. Then end your
+turn and generate nothing until they answer. If they said to go straight through, show
+it and carry on.
 
 Choose the voice for the person on screen: gender, age, accent and manner. A speech
 tool's default voice is just the first in its list and is often wrong for the character.
