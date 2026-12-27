@@ -100,15 +100,13 @@ bridge's covers the first join, the source's covers the wrap).
 ## Talking head and dialogue
 
 If the user asked to see the script, write it, show it in your reply and end your turn.
-Generate nothing until they answer.
+Generate nothing until they answer, unless they said to go straight through.
 
 Choose the voice for the person on screen: gender, age, accent and manner. A speech
 tool's default voice is just the first in its list and is often wrong for the character.
 You can't hear the result, so go by the voice's description, then make one line in that
 voice and let the user hear it before generating the rest or any video that lip-syncs
 to it.
-
-Write to length before generating: with natural pauses, 60 seconds is about 140 words.
 
 Split the script at sentence boundaries, generate one line per segment, and **cut**
 between segments: change the angle, or cut to B-roll. Keep the voice consistent with a
