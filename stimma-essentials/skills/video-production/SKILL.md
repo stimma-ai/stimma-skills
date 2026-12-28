@@ -104,9 +104,7 @@ nothing until they answer. If they said to go straight through, show it and carr
 
 Choose the voice for the person on screen: gender, age, accent and manner. A speech
 tool's default voice is just the first in its list and is often wrong for the character.
-You can't hear the result, so go by the voice's description, then make one line in that
-voice and let the user hear it before generating the rest or any video that lip-syncs
-to it.
+You can't hear the result, so go by the voice's description.
 
 Split the script at sentence boundaries, generate one line per segment, and **cut**
 between segments: change the angle, or cut to B-roll. Keep the voice consistent with a
