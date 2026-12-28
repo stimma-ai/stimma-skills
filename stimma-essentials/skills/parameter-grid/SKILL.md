@@ -40,7 +40,7 @@ Your plan message must contain ALL of the following:
 1. **Grid dimensions**: e.g. "8 rows × 8 columns = 64 images"
 2. **Row values**: List every row label and what it represents
 3. **Column values**: List every column label and what it represents
-4. **Prompt template**: Show the actual prompt template with placeholders, e.g. `"A close-up portrait of {subject}, {expression}, natural lighting, 85mm lens"`
+4. **Prompt template**: Show the actual prompt template with placeholders, e.g. `"A close-up portrait of {subject}, {expression}, 85mm lens"`
 5. **Constants**: Tool, seed strategy, shared prompt elements
 6. **End with**: "Does this look right, or would you like to adjust anything?"
 
@@ -53,7 +53,7 @@ Your plan message must contain ALL of the following:
 > **Rows** (subjects): elderly Japanese woman, young Middle-Eastern man, ...
 > **Columns** (expressions): warm smile, belly laugh, joyful surprise, ...
 >
-> **Prompt template**: `"A close-up portrait of {subject}, {expression}, natural lighting, shallow depth of field, 85mm lens"`
+> **Prompt template**: `"A close-up portrait of {subject}, {expression}, 85mm lens"`
 >
 > **Seed**: One fixed seed per row, constant across columns
 >
@@ -111,7 +111,7 @@ grid = await stimma.create_parameter_sweep(
     row_headers=row_headers, col_headers=col_headers,
     title="LoRA Step Comparison"
 )
-stimma.show(grid)
+stimma.show(grid, role="final")
 ```
 
 ### Key points in this pattern
@@ -120,7 +120,7 @@ stimma.show(grid)
 - **Column-major generation order**: The outer loop is columns (the swept parameter), inner loop is rows (prompts). This groups all work for one LoRA/model together, minimizing expensive VRAM reloads.
 - **Single gather**: All coroutines go into one `asyncio.gather()` call → one progress bar.
 - **ToolResult handling**: an awaited tool call returns a ToolResult object. Pass them directly to `create_parameter_sweep` (it accepts them). Use `.media_id` (dot notation) if you need the ID — never `['media_id']`.
-- **Always assemble**: The output is a grid, not loose images. Call `create_parameter_sweep` then `stimma.show(grid)`.
+- **Always assemble**: The output is a grid, not loose images. Call `create_parameter_sweep` then `stimma.show(grid, role="final")`.
 - **Seed strategy**: One seed per row, constant across columns. This isolates the column variable as the only thing changing.
 - **Flat kwargs**: pass each parameter directly to the imported tool — `TOOLNAME(prompt=..., seed=..., loras=[...])` — no nested `inputs={}` or `parameters={}`.
 

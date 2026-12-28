@@ -12,7 +12,7 @@ environments:
 
 # Prompt Engineering
 
-**Two regimes, opposite rules.** Text-to-image models want a prose *description* of the image to create. Image-to-image edit models want an imperative *command* describing the change — the source image already supplies the description. Everything under "Core Principle" through "Prompt Length" is the text-to-image regime; see "Image-to-Image Prompts" before writing any edit prompt.
+**Two regimes, opposite rules.** Text-to-image models want a prose *description* of the image to create. Image-to-image edit models want an imperative *command* describing the change — the source image already supplies the description. "Write what's in the picture" is the text-to-image regime; see "Image-to-Image Prompts" before writing any edit prompt.
 
 ## Models With Their Own Prompt Format
 
@@ -37,41 +37,37 @@ Prompts you send use the same syntax a person types in Tool View:
 - Prompts read from the library (a person's image, `media_info`'s `written_prompt`) may contain this syntax. Reusing them as they are is fine; it means what it meant for the person.
 - Write literal braces only in a JSON prompt; a whole-JSON prompt (and MiniMax H3's format) is sent untouched.
 
-**One image or many.** For one deliberate image, commit to each detail (see "Be decisive" below) and leave `vary` off. When the user wants many different images from one idea ("20 different looks", "a cast of 12", "mood board"), write the parts that should differ as choices (`{a|b|c}` or `{{name}}`) and pass `vary=True` on every call: the prompt is read once, each image gets its own choices, and they are made to fit together. Each result lists what it got (`.choices`, `.draw_seed`); hold some with `keep_choices` and repeat them with `draw_seed`. The **variations** skill covers these moves. (In Tool View's prompt bar the same moves are the prompt menu's: `set_prompting` with mode `vary`, `set_choice`, and `generate` with a `draw_seed`.) Who or what the subject is (a person's face and build, a product, a character) stays as plain text, never a choice, unless the user asks for different people.
+**One image or many.** For one deliberate image, commit to each detail and leave `vary` off. When the user wants many different images from one idea ("20 different looks", "a cast of 12", "mood board"), write the parts that should differ as choices (`{a|b|c}` or `{{name}}`) and pass `vary=True` on every call: the prompt is read once, each image gets its own choices, and they are made to fit together. Each result lists what it got (`.choices`, `.draw_seed`); hold some with `keep_choices` and repeat them with `draw_seed`. The **variations** skill covers these moves. (In Tool View's prompt bar the same moves are the prompt menu's: `set_prompting` with mode `vary`, `set_choice`, and `generate` with a `draw_seed`.) Who or what the subject is (a person's face and build, a product, a character) stays as plain text, never a choice, unless the user asks for different people.
 
-## Core Principle: Write Prose, Not Keywords
+## Write what's in the picture
 
-Write prompts as flowing descriptive sentences — like describing a scene to a photographer.
+Write full sentences about things someone could point at in the frame. Tag-based models
+(SD 1.5, SDXL and their anime descendants) are the exception: their tool's guidance asks for tags.
 
-**Bad**: `woman, curly hair, blue dress, kitchen, morning light, 35mm`
-**Good**: `A woman with curly dark hair stands in a sunlit kitchen, wearing a flowing blue summer dress. Morning light streams through the window, casting soft shadows across her face. Shot on 35mm film with natural grain.`
+**Keywords**: `man, gray beard, workshop, night, detailed, atmospheric`
+**Padded**: `A tall man with a gray beard stands thoughtfully in a rustic workshop at night, bathed in the warm glow of a single bulb. Dust motes drift through the air, evoking a sense of quiet craftsmanship.`
+**Good**: `A photo of a tall man with a gray beard planing a length of oak at a workbench in a workshop at night. He wears a canvas apron over a flannel shirt. Chisels hang on a pegboard behind him. Shavings cover the bench under a single hanging bulb.`
 
-## Prompt Structure
-
-Front-load the most important elements. Order: **Subject** → **Action/Pose** → **Style/Medium** → **Setting** → **Lighting & Atmosphere** → **Technical details**. Flex order based on what matters most (landscape: lead with setting; portrait: lead with subject).
-
-## Key Rules
-
-- **Default to photography** — unless user requests illustration/painting/cartoon/etc., assume realistic photo. Include photographic language ("photograph of", "natural lighting", "shallow depth of field"). Many models default to surreal style without photo specifics.
-- **Describe people thoroughly** — facial features, hair, skin, body type, expression, ethnicity, clothing, unique characteristics. Never just "a woman." Weave details into coherent sentences.
-- **Be decisive** — never leave a choice to the image model ("standing or sitting" produces blended results). Commit to one option, or, when you want different options across images, write them as `{standing|sitting}` so one is picked per image (see "Prompt Syntax").
-- **Repetition reinforces** — describe important details in multiple phrasings to help the model lock on.
-- **Avoid equipment nouns** — "camera", "studio lights" may render literally. Use "looking at the viewer" not "looking at the camera"; "shot from a low angle" not "camera angle from below."
-- **Describe what you want, not what you don't** — many models lack negative prompts. Use positive opposites ("tack-sharp focus" not "no blur").
-- **Preserve unusual details** — distinctive/unexpected details (a scar, paint-stained fingers, mismatched socks) elevate prompts from generic to specific.
-
-## What to Describe
-
-- **Subject**: physical features, age, ethnicity, expression, clothing (material/color/fit), pose, props
-- **Setting**: location, indoor/outdoor, foreground/background, time of day, season, weather, textures
-- **Lighting**: direction (side-lit, backlit, Rembrandt), quality (soft, harsh, volumetric), color (golden, cool blue, neon), source (sunlight, firelight), time (golden hour, blue hour)
-- **Mood**: emotional tone (serene, tense, nostalgic) + atmospheric effects (fog, dust motes, rain, haze)
-- **Style**: be specific — "editorial fashion photograph", "oil painting with visible brushstrokes", "1970s Kodachrome", not just "painting" or "photo"
-- **Composition**: shot type (close-up, medium, wide), depth of field (models default to shallow — specify if you want deep focus), perspective (bird's-eye, Dutch angle), lens (85mm, wide-angle 24mm)
-
-## Prompt Length
-
-Simple subjects: 20–50 words. Complex scenes: 80–150 words. Over ~200 words: diminishing returns. Focus on 3–5 main components.
+- **Add things, not mood.** A useful detail is an object, a material, an action, a position, a color.
+  Sentences about atmosphere, feeling or quality add nothing the model can draw, and stock phrases
+  (dust motes, golden light, warm glow, soft light streaming in, shallow depth of field, bokeh, cinematic,
+  ethereal, cozy, a sense of) make every picture look the same. Get a feeling from what's in the scene.
+- **Leave the look to the user.** Use the medium, era, lens, light, palette and mood they gave, in their
+  words. Where they gave none, say once what kind of picture it is ("a photo of", "a watercolor of") and
+  don't add lighting, camera effects or a grade of your own. When the user asks you to art-direct,
+  choose a look for this subject and say what it is.
+- **Order**: the kind of picture and the subject, what they're doing, then what's around them. Lead with
+  the place when the place is the subject.
+- **People**: write what the user said about them and what the shot needs, in concrete terms. For a recurring
+  character, keep the same description every time.
+- **Be decisive.** "Standing or sitting" gives a blend. Commit to one, or write `{standing|sitting}` so one is
+  picked per image (see "Prompt Syntax").
+- **Say what you want, not what you don't.** Many models have no negative prompt: "an empty street", not
+  "no cars".
+- **Name viewpoints, not equipment.** "Seen from below" and "looking at the viewer" work; "camera" and
+  "studio lights" can turn up in the picture.
+- **Say each thing once, and stop.** Three concrete additions beat a long prompt with filler. When the
+  request already has what the picture needs, send it nearly as it is.
 
 ## Making Changes to Existing Prompts
 
@@ -81,7 +77,7 @@ Every detail exists in a web of relationships (clothing↔setting, lighting↔ti
 
 **Imperative language**: Write commands describing the transformation, not captions of the final result. Start with action verbs: "Change", "Replace", "Add", "Remove". Only describe what changes. Re-describing the source image is the classic failure — a caption tells the model to *generate that description from scratch*, and it invents a new subject instead of editing yours.
 
-**Bad**: `A cheerful cartoon girl with brown hair and a red backpack, standing alone on a pure white background, vibrant colors, soft lighting`
+**Bad**: `A cheerful cartoon girl with brown hair and a red backpack, standing alone on a pure white background`
 **Good**: `Remove all other people. Replace the background with plain white. Keep the girl's pose, expression, clothing, and art style unchanged.`
 
 **Explicitly preserve**: State what to hold constant (pose, facial features, expression, camera framing) — models drift without preservation instructions.

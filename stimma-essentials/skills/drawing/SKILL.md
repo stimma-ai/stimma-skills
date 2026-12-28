@@ -42,7 +42,7 @@ Never mention `doodla` or invent internal engine names (like "Smoke Engine") to 
 
 ## Choosing the right medium
 
-- **Use this skill (`stimma.draw`)** for drawings, stylized lettering and typography art, posters, business cards, wedding invitations, stationery, flyers, album/book covers, social cards, stickers, seamless patterns, generative/procedural graphics, simulated physical or atmospheric effects (smoke, steam, fog, clouds, fluid paint/ink, marbling, glass, neon/glow, engraving, organic growth), and tactile finishes (paper stock, letterpress, gold foil, blind emboss/deboss, risograph, framing, tape, wax seals, halftones) applied to generated photos or illustrations.
+- **Use this skill (`stimma.draw`)** when type, paper, finish or a drawn effect carries the piece: posters, cards, covers, lettering, patterns, comics, procedural art, drawn smoke or ink, and finishes or framing added to a generated picture.
 - **Use diffusion (`stimma.tools.*`)** for photography, characters, scenes, and painterly worlds — then pass the generated `ToolResult` or `media_id` into your drawing program as a `dd.Image` prop to add typography, framing, and physical craft.
 - **Use `create_layout` (HTML/CSS)** for multi-item printable sheets (e.g., a full letter page of cut-out tickets or cards with cut lines), newsletters, schedules, menus, tables, and multi-paragraph flowing text.
 - **Use `create_svg`** for crisp flat logos, icons, wordmarks, and monochrome marks.
@@ -228,6 +228,7 @@ Everything below is a real method on `p` or constructor on `dd` that scales clea
 
 ## Craft discipline
 
-- **Commit to a clear aesthetic direction** before writing code. Avoid centered generic text on flat solid backgrounds — use real paper tooth, atmospheric lighting, deliberate typographic scale contrast, intentional margins, and restrained palettes (1 dominant, 1 accent, warm off-white or layered near-black).
-- **Use subtle physical restraint:** paper grain, letterpress deboss, foil sheen, smoke turbulence, and halftones look extraordinary at modest strength and muddy or artificial when cranked to extremes.
+- **Take the look from the brief**, the brand and the content, and be able to say why each choice suits this piece. Flat or textured, centered or not, one color or many, crisp or worn are all open. Paper, grain, foil and light effects are there for pieces that call for them; a flat graphic poster doesn't need any. When the brief doesn't say, choose from the subject and the occasion, not from the last print you made.
+- **Give the piece a clear order**: what's seen first, then the rest. Settle that before the details.
+- **Set material effects by eye.** Grain, deboss, foil, smoke and halftone usually convince at modest strength; push them when the effect is the point.
 - **Inspect every preview with `view_image`** and verify zero clipped text, zero overlaps, clean margins, and readable contrast before calling `stimma.draw.render(...)`.
