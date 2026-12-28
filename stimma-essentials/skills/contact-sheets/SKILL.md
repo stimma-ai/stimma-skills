@@ -12,11 +12,8 @@ environments:
 # Contact sheets
 
 A contact sheet is your presentation of work for the user to look at and
-respond to. It opens beside the chat and stays there while you work. Use one
-whenever what you're presenting is more than the user should take in at a
-glance: several deliverables, alternatives to choose between, multi-stage work,
-or a body of work that keeps growing as you continue. Showing those items one
-panel at a time in chat leaves the user to dig results out of the transcript.
+respond to, and the usual way to present several results. It opens beside the chat
+and stays there while you work. A single result is just shown in chat.
 
 A sheet is not a thumbnail dump and not a package. A package is a delivery
 (files to hand over). A sheet is for reviewing: you decide what is worth their

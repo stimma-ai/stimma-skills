@@ -55,7 +55,6 @@ Rules:
 - Reuse the same tool/model and core config when lineage or current context gives it.
 - Change only `seed` unless the original had obvious prompt problems.
 - Generate in a batch with `run_code` and `asyncio.gather()`.
-- Show the results individually with `stimma.show(results)` so the user can compare and pick.
 
 ### Same seed, near-miss prompt
 
@@ -71,7 +70,7 @@ Rules:
   composition holds while your prompt edit shifts the one detail.
 - Change one prompt axis at a time.
 - Prefer small, legible prompt edits over paraphrasing the whole prompt.
-- Use row/column labels when making a comparison grid.
+- Caption each result with what changed.
 
 ### Prompt salting
 
@@ -131,7 +130,7 @@ Examples of good axes:
 
 - Hair: bob, long braid, undercut, loose curls, slicked-back, high ponytail.
 - Wardrobe: linen suit, leather jacket, work apron, ceremonial robe, raincoat.
-- Lighting: soft window light, neon rim light, overcast daylight, golden backlight.
+- Lighting: overcast daylight, a desk lamp, neon signs, on-camera flash.
 - Composition: close portrait, waist-up, full body, low angle, overhead crop.
 
 ### Image-to-image without preprocessing
@@ -196,7 +195,10 @@ results = await asyncio.gather(*[
     TOOLNAME(prompt=prompt, seed=seed, width=width, height=height)
     for seed in seeds
 ])
-stimma.show(results)
+sheet = stimma.contact_sheets.new("Lighthouse at dusk")
+group = sheet.add_section("round-1", "Four takes")
+sheet.add(group, results)
+print(await sheet.publish("Four takes"))
 ```
 
 Replace `TOOLNAME` with a real tool from `.stimma/tools/text-to-image/`, and `prompt`, `width`, `height` with values from the source lineage. Never invent a tool name — read the catalog.
@@ -213,7 +215,7 @@ prompt = (
     "Studio portrait of a woman in her thirties with freckles and green eyes, "
     "wearing a gray knit sweater, her hair in "
     "{a sharp chin-length bob|loose shoulder-length curls|a high ponytail with soft flyaways|a clean side undercut}. "
-    "Soft window light, plain warm backdrop."
+    "Plain gray backdrop."
 )
 results = await asyncio.gather(*[
     TOOLNAME(prompt=prompt, vary=True, seed=seed, width=width, height=height)
@@ -221,15 +223,10 @@ results = await asyncio.gather(*[
 ])
 
 name = next(iter(results[0].choices))  # the choice's name, as the result reports it
-grid = await stimma.create_parameter_sweep(
-    media_ids=results,
-    rows=1,
-    cols=len(results),
-    row_headers=[""],
-    col_headers=[r.choices.get(name, "") for r in results],
-    title="Hair Variations",
-)
-stimma.show(grid)
+sheet = stimma.contact_sheets.new("Hair variations")
+group = sheet.add_section("round-1", "Hairstyles")
+sheet.add(group, results, captions=[r.choices.get(name, "") for r in results])
+print(await sheet.publish("Hairstyles"))
 ```
 
 To show every option exactly once, make one call per option with `keep_choices={name: option}` (read `name` from a first result). Use `{{hairstyle}}` instead of a list when the user wants options you didn't think of.
@@ -242,11 +239,14 @@ from stimma.tools.text_to_image import TOOLNAME  # real name from .stimma/tools/
 
 prompt = (
     "Photograph of a barista behind the counter of a {{cafe}}, wearing {{outfit}}, "
-    "{{pose}}. Natural light.\n"
+    "{{pose}}.\n"
     "# every barista is a different person: vary age, build and skin tone widely"
 )
 results = await asyncio.gather(*[TOOLNAME(prompt=prompt, vary=True) for _ in range(12)])
-stimma.show(results)
+sheet = stimma.contact_sheets.new("Baristas")
+group = sheet.add_section("round-1", "Twelve looks")
+sheet.add(group, results)
+print(await sheet.publish("Twelve looks"))
 ```
 
 Afterwards, "keep the third one's outfit" is `keep_choices={"outfit": results[2].choices["outfit"]}` on the same prompt (use the name exactly as `.choices` reports it).
@@ -271,18 +271,19 @@ results = await asyncio.gather(*[
     TOOLNAME(prompt=p, input_images=[source], seed=seed + i)
     for i, p in enumerate(prompts)
 ])
-stimma.show(results)
+sheet = stimma.contact_sheets.new("Hairstyles")
+group = sheet.add_section("round-1", "Three cuts")
+sheet.add(group, results, captions=["Bob", "Loose curls", "High ponytail"])
+print(await sheet.publish("Three cuts"))
 ```
 
 If structure must stay close and the selected tool supports it, add the appropriate `controlnet=` parameter — the tool's `.stimma` stub lists which preprocessors it supports.
 
 ## Comparison and Presentation
 
-- Show variations individually by default — the user is choosing among peers, and `stimma.show(results)` is the comparison surface.
+- Present several variations in a contact sheet (the **contact-sheets** skill), where the user can compare, rate and pick.
 - Use a **set** only when the user wants the variations kept as one collection in their library (a pack or series they asked for as a unit).
-- Use a **grid** when the user needs to compare named changes.
-- Use 1 row with labeled columns for a single axis.
-- Use rows for source prompts/images and columns for the varied parameter when comparing multiple sources.
+- When the user asks for a **grid**, follow the **parameter-grid** skill, which settles the plan with them before generating.
 - Label with the actual changed value, not generic "Variation 1."
 
 ## Quality Control
