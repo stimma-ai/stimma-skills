@@ -42,9 +42,9 @@ Never mention `doodla` or invent internal engine names (like "Smoke Engine") to 
 
 ## Choosing the right medium
 
-- **Use this skill (`stimma.draw`)** when type, paper, finish or a drawn effect carries the piece: posters, cards, covers, lettering, patterns, comics, procedural art, drawn smoke or ink, and finishes or framing added to a generated picture.
+- **Use this skill (`stimma.draw`)** for graphic design: one composed piece where every element is placed and balanced by eye, the work a designer would do in Photoshop or Illustrator. Wedding invitations, posters, cards, covers, lettering, patterns, comics, procedural art, drawn smoke or ink, and finishes or framing added to a generated picture.
 - **Use diffusion (`stimma.tools.*`)** for photography, characters, scenes, and painterly worlds — then pass the generated `ToolResult` or `media_id` into your drawing program as a `dd.Image` prop to add typography, framing, and physical craft.
-- **Use `create_layout` (HTML/CSS)** for multi-item printable sheets (e.g., a full letter page of cut-out tickets or cards with cut lines), newsletters, schedules, menus, tables, and multi-paragraph flowing text.
+- **Use `create_layout` (HTML/CSS)** for desktop publishing: pages that organize content for someone to read or use, such as newsletters, planners, handouts, schedules, reports, and sheets of tickets or cards with cut lines.
 - **Use `create_svg`** for crisp flat logos, icons, wordmarks, and monochrome marks.
 
 ## File-first workflow

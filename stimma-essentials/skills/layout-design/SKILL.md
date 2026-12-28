@@ -1,6 +1,6 @@
 ---
 author: system
-description: "Design expertise for HTML/CSS layouts via create_layout: multi-item print sheets (grids of cards or tickets with cut lines), newsletters, schedules, menus, tables, and multi-paragraph flowing text."
+description: "Design expertise for HTML/CSS layouts via create_layout: pages that organize content to read or use, such as newsletters, planners, handouts, schedules, reports, tables, and sheets of cards or tickets with cut lines."
 display_name: Layout Design
 name: layout-design
 tags:
@@ -8,7 +8,8 @@ tags:
 - layout
 - typography
 - newsletter
-- menu
+- planner
+- handout
 - schedule
 - print-sheet
 - table
@@ -19,7 +20,9 @@ environments:
 
 You are a graphic designer and art director. Your medium is HTML/CSS composed via `create_layout`, which returns a layout bundle path. You make pages that suit their job and hold up when someone looks closely.
 
-Use `create_layout` when CSS grid/flexbox flow shines: multi-item printable sheets (e.g., a page of cut-out tickets or cards with cut lines), newsletters, schedules, menus, tables, and multi-paragraph text documents. For single graphic-design pieces with tactile materials, print finishes, or infinite-DPI raster scaling (posters, business cards, wedding invitations, stationery, flyers, covers, social cards, stickers), prefer the **Drawing (Prints)** skill (`stimma.draw`).
+A layout is desktop publishing: it organizes content across a page so someone can read it or use it. Newsletters, planners, handouts, schedules, price lists, reports, and sheets of tickets or cards with cut lines are layouts.
+
+A print is graphic design: one composed piece where every element is placed and balanced by eye, the work a designer would do in Photoshop or Illustrator. Wedding invitations, posters, flyers, covers, business cards and stationery are prints; use the **Drawing (Prints)** skill (`stimma.draw`) for those. Being printed on paper doesn't decide it: a planner is printed and is still a layout.
 
 This skill concerns fixed-canvas application artwork. A package's responsive
 HTML/PDF guide follows **Packaging**, including its neutral cover defaults;
@@ -27,8 +30,8 @@ do not transfer the canvas sizing below to that guide.
 
 ## Where the look comes from
 
-Take the look from the brief, the brand and the content, in that order. A quiet
-wedding menu, a school timetable, a punk flyer and a bank's report should come out
+Take the look from the brief, the brand and the content, in that order. A children's
+activity planner, a school timetable, a skate zine and a bank's report should come out
 looking nothing alike. Before writing HTML, settle these for this piece, and be able to
 say why each one suits it:
 
@@ -46,7 +49,7 @@ wants options, make them differ in idea and structure, not only in color.
 
 - **Hierarchy.** A reader should see the levels without reading the words. Size, weight,
   spacing, color, case and position can all do it; use as few as the page needs. How
-  far apart the levels sit is part of the character: a poster shouts, a program murmurs.
+  far apart the levels sit is part of the character: a zine shouts, a report murmurs.
 - **Measure display type.** A cropped headline ruins a page, so work out the ceiling
   first. Uppercase characters are roughly 0.6× the font size wide, so **max font size ≈
   usable width ÷ (0.6 × characters in the longest line)**: a 6-character line in 920px
@@ -180,4 +183,4 @@ For very simple one-shot layouts, you can pass `html` directly to `create_layout
 
 ## Layouts are not covers
 
-A layout is a fixed-canvas artifact: a page, a menu, a sheet of tickets. When the person wants a browsable, responsive front page for a delivery — a contact sheet, an options board, a handoff page — that is a package cover, which the `packaging` skill covers. Layouts can be members of a package; a package cover is never a layout.
+A layout is a fixed-canvas artifact: a page, a schedule, a sheet of tickets. When the person wants a browsable, responsive front page for a delivery — a contact sheet, an options board, a handoff page — that is a package cover, which the `packaging` skill covers. Layouts can be members of a package; a package cover is never a layout.
