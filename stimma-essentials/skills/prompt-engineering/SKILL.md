@@ -1,7 +1,7 @@
 ---
 name: prompt-engineering
 display_name: Prompt Engineering
-description: "Guide for writing effective image and video prompts, the prompt syntax ({a|b}, {{name}}, [exact], # notes), choosing enhancement or manual authorship, and following model-specific input formats"
+description: "Guide for writing effective image and video prompts, how prompts reach each kind of model, choosing enhancement or manual authorship, and following model-specific input formats"
 author: system
 tags: [prompt, writing, guide, fundamentals, prose]
 environments:
@@ -16,28 +16,29 @@ environments:
 
 ## Models With Their Own Prompt Format
 
-Read the tool's `prompt_format` guidance ("Prompt format: …" in its stub). It distinguishes a required input format from a recommended writing style. Enhancement defaults are a separate choice: omitting `enhance_prompt` uses the tool's default, `True` requests a model-aware rewrite, and `False` keeps your wording (the prompt syntax below still applies).
+Read the tool's `prompt_format` guidance ("Prompt format: …" in its stub). It distinguishes a required input format from a recommended writing style. Enhancement defaults are a separate choice: omitting `enhance_prompt` uses the tool's default, `True` requests a model-aware rewrite, and `False` sends your prompt exactly as written.
 
 - **Required format:** Use enhancement to construct it, or read the tool's format reference and author it yourself when you need precise control. For MiniMax H3, `.stimma/prompt-formats/minimax-h3.md` documents the audiovisual fields, shot and cut timing, and input alignment. Use enhancement when the format is unfamiliar and its reference is unavailable. Turning enhancement off leaves those requirements in place.
 - **Recommended style:** Choose enhancement when its rewrite helps the task. Preserve your wording when exact control, close variations, or a known-good prompt is more useful.
-- **Inspect what was sent:** Rewrites, and prompts whose syntax was filled in, are available as `.sent_prompt` in code. Judge whether they preserve the intended content and structure before deciding how to iterate.
+- **Inspect what was sent:** Rewritten prompts, and varied ones, are available as `.sent_prompt` in code. Judge whether they preserve the intended content and structure before deciding how to iterate.
 
 The general writing advice below applies within the selected model's input requirements.
 
-## Prompt Syntax
+## Prompts are sent as written
 
-Prompts you send use the same syntax a person types in Tool View:
+Unless it is enhanced, every character of your prompt reaches the model. Braces, brackets, angle brackets and lines starting with `#` have no special meaning, so use them only when the model reads them:
 
-- `{red|blue|green}`: one option is picked for each image.
-- `{{outfit}}`: a saved list or segment of that name is filled in. With `vary=True`, any name works: suitable options are found for it.
-- `[Shot on Portra 400]`: the words in brackets are kept exactly; the brackets are dropped.
-- A line starting with `#`: a note on how to choose ("# keep the colors muted"). It never reaches the image model.
+- Speech models take delivery directions in square brackets, such as `[whispering]` or `[sighs]`. Follow the tool's own instructions, and keep the tags: they shape the performance and aren't spoken.
+- Music models read section tags such as `[Verse]` and `[Chorus]`.
+- Image models would show or misread them. Write plain sentences.
 
-- Without `vary`, a `{{name}}` that isn't a saved list stops the call and nothing is generated. Write its options as `{a|b|c}` instead, or pass `vary=True`.
-- Prompts read from the library (a person's image, `media_info`'s `written_prompt`) may contain this syntax. Reusing them as they are is fine; it means what it meant for the person.
-- Write literal braces only in a JSON prompt; a whole-JSON prompt (and MiniMax H3's format) is sent untouched.
+To pick between options yourself, choose in code (`random.choice`) and send the finished prompt.
 
-**One image or many.** For one deliberate image, commit to each detail and leave `vary` off. When the user wants many different images from one idea ("20 different looks", "a cast of 12", "mood board"), write the parts that should differ as choices (`{a|b|c}` or `{{name}}`) and pass `vary=True` on every call: the prompt is read once, each image gets its own choices, and they are made to fit together. Each result lists what it got (`.choices`, `.draw_seed`); hold some with `keep_choices` and repeat them with `draw_seed`. The **variations** skill covers these moves. (In Tool View's prompt bar the same moves are the prompt menu's: `set_prompting` with mode `vary`, `set_choice`, and `generate` with a `draw_seed`.) Who or what the subject is (a person's face and build, a product, a character) stays as plain text, never a choice, unless the user asks for different people.
+`vary=True` is the exception. On tools that offer it, the parts to vary are marked in the prompt; see the **variations** skill.
+
+`media_info` and library results give `prompt`, the text the model received. Reuse that one, with `enhance_prompt=False` so it isn't rewritten again. `written_prompt` appears when a person typed something different, and may hold choices and saved lists that only work with `vary=True`.
+
+**One image or many.** For one deliberate image, commit to each detail and leave `vary` off. When the user wants many different images from one idea ("20 different looks", "a cast of 12", "mood board"), write the parts that should differ as choices (`<young man>` or `{a|b|c}`) and pass `vary=True` on every call: the prompt is read once, each image gets its own choices, and they are made to fit together. Each result lists what it got (`.choices`, `.draw_seed`); hold some with `keep_choices` and repeat them with `draw_seed`. The **variations** skill covers these moves. (In Tool View's prompt bar the same moves are the prompt menu's: `set_prompting` with mode `vary`, `set_choice`, and `generate` with a `draw_seed`.) Who or what the subject is (a person's face and build, a product, a character) stays as plain text, never a choice, unless the user asks for different people.
 
 ## Write what's in the picture
 
