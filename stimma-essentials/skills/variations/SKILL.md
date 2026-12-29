@@ -87,7 +87,9 @@ Rules:
 Use for "many different looks" and for any sweep of a named element. Write the parts that should differ as choices in one prompt, and pass `vary=True` on every call:
 
 - `{a sharp chin-length bob|loose curls|a high ponytail}` when you know the options.
-- `{{hairstyle}}` when you want options found for you (fresh, fitting options, usually more varied than a list you would write).
+- `<hairstyle>` or `<young woman>` when you want options found for you (fresh, fitting options, usually more varied than a list you would write).
+- `{{name}}` for one of the user's saved lists. A name they haven't saved stops the call.
+- `[exact words]` for text to keep as it is; the brackets are dropped.
 - `# notes` on their own lines to steer how choices are made ("# outfits suit a rainy city").
 
 The prompt is read once (the first call takes a few seconds longer; calls with the same prompt share it), and each image gets its own choices, made to fit together. Every result reports what it got: `r.choices` (`{"hairstyle": "loose curls", ...}`) and `r.draw_seed`; the run receipt prints the same as `choices: hairstyle = loose curls · ... (draw_seed N)`.
@@ -97,7 +99,8 @@ Rules:
 - **Identity stays plain text.** Who or what the subject is (a person's face, build, age and skin; a character; a product) is written out, never made a choice, unless the user asks for different people. Vary only what the user wants varied.
 - Keep `enhance_prompt` omitted or `False` for character and product work, so nothing is added beyond your words. `enhance_prompt=True` with `vary` lets the rewrite add choices of its own; use it only for open exploration.
 - Keep `seed` fixed across the batch when only the choices should change; leave it out for a looser spread.
-- Without `vary`, each `{a|b}` is still picked at random per call, but there is no prepared reading, no fitting together and nothing reported to hold.
+- Without `vary`, none of these marks mean anything: `{a|b}` reaches the model as those characters.
+- Only tools whose page lists `vary` can do this. Speech, music, sound and most image editing tools can't: write out each prompt and make one call per prompt.
 
 ### Holding and repeating choices
 
@@ -118,7 +121,7 @@ A person's image made in Tool View with varied choices (and any image you made w
 
 ### Surgical prompt edits
 
-Use when the user names a specific element to change in one image, or when the tool can't vary (it then says so in the result).
+Use when the user names a specific element to change in one image, or when the tool can't vary.
 
 Rules:
 
@@ -229,7 +232,7 @@ sheet.add(group, results, captions=[r.choices.get(name, "") for r in results])
 print(await sheet.publish("Hairstyles"))
 ```
 
-To show every option exactly once, make one call per option with `keep_choices={name: option}` (read `name` from a first result). Use `{{hairstyle}}` instead of a list when the user wants options you didn't think of.
+To show every option exactly once, make one call per option with `keep_choices={name: option}` (read `name` from a first result). Use `<hairstyle>` instead of a list when the user wants options you didn't think of.
 
 ### Many Different Looks
 
@@ -238,8 +241,8 @@ import asyncio
 from stimma.tools.text_to_image import TOOLNAME  # real name from .stimma/tools/text-to-image/
 
 prompt = (
-    "Photograph of a barista behind the counter of a {{cafe}}, wearing {{outfit}}, "
-    "{{pose}}.\n"
+    "Photograph of a barista behind the counter of a <small cafe>, wearing <outfit>, "
+    "<pose>.\n"
     "# every barista is a different person: vary age, build and skin tone widely"
 )
 results = await asyncio.gather(*[TOOLNAME(prompt=prompt, vary=True) for _ in range(12)])
