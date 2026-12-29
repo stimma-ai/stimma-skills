@@ -26,7 +26,7 @@ The general writing advice below applies within the selected model's input requi
 
 ## Prompts are sent as written
 
-Every character of your prompt reaches the model. Braces, brackets, angle brackets and lines starting with `#` have no special meaning, so use them only when the model reads them:
+Unless it is enhanced, every character of your prompt reaches the model. Braces, brackets, angle brackets and lines starting with `#` have no special meaning, so use them only when the model reads them:
 
 - Speech models take delivery directions in square brackets, such as `[whispering]` or `[sighs]`. Follow the tool's own instructions, and keep the tags: they shape the performance and aren't spoken.
 - Music models read section tags such as `[Verse]` and `[Chorus]`.
@@ -36,7 +36,7 @@ To pick between options yourself, choose in code (`random.choice`) and send the 
 
 `vary=True` is the exception. On tools that offer it, the parts to vary are marked in the prompt; see the **variations** skill.
 
-`media_info` and library results give `prompt`, the text the model received. Reuse that one. `written_prompt` appears when a person typed something different, and may hold choices and saved lists that only work with `vary=True`.
+`media_info` and library results give `prompt`, the text the model received. Reuse that one, with `enhance_prompt=False` so it isn't rewritten again. `written_prompt` appears when a person typed something different, and may hold choices and saved lists that only work with `vary=True`.
 
 **One image or many.** For one deliberate image, commit to each detail and leave `vary` off. When the user wants many different images from one idea ("20 different looks", "a cast of 12", "mood board"), write the parts that should differ as choices (`<young man>` or `{a|b|c}`) and pass `vary=True` on every call: the prompt is read once, each image gets its own choices, and they are made to fit together. Each result lists what it got (`.choices`, `.draw_seed`); hold some with `keep_choices` and repeat them with `draw_seed`. The **variations** skill covers these moves. (In Tool View's prompt bar the same moves are the prompt menu's: `set_prompting` with mode `vary`, `set_choice`, and `generate` with a `draw_seed`.) Who or what the subject is (a person's face and build, a product, a character) stays as plain text, never a choice, unless the user asks for different people.
 
