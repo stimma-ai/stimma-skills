@@ -138,8 +138,10 @@ columns = [
 # Build columns and cells from the same list, so a header can't drift from its images.
 loras = [{"path": lora_paths[c["LoRA"], c["Steps"]], "weight": 1.0} for c in columns]
 
+# Generate and reorder into grid_cells[row][col] exactly as in the reference example.
+
 grid = await stimma.create_parameter_sweep(
-    media_ids=cells, rows=len(prompts), cols=len(columns),
+    media_ids=[r for row in grid_cells for r in row], rows=len(prompts), cols=len(columns),
     row_headers=row_headers, col_headers=columns,
     title="Chard vs Dropstock by checkpoint",
 )
