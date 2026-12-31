@@ -136,6 +136,7 @@ columns = [
     for name in ("Chard", "Dropstock")
 ]
 # Build columns and cells from the same list, so a header can't drift from its images.
+# lora_paths: {("Chard", 500): <real path>, ...}, built and checked as in the reference example.
 loras = [{"path": lora_paths[c["LoRA"], c["Steps"]], "weight": 1.0} for c in columns]
 
 # Generate and reorder into grid_cells[row][col] exactly as in the reference example.
@@ -153,6 +154,7 @@ The user gets toggles above the grid for every name with more than one value. Th
 - **Every header on a side has the same names.** Mix dicts and plain text and the call fails. The other side can stay plain text.
 - **Names are what people read**: `Steps`, `LoRA`, `Strength`, not `loras.path`. Values are short: `Chard`, not a filename.
 - **Rows can do it too.** Use `{"Prompt": "Fox in frosty grass"}` on the rows when there are enough prompts that the user will want to hide some.
+- **A new dimension is a new grid.** "Now try three strengths" can't be added to a Steps and LoRA grid, because every header needs the same names. Make a second grid, and pass the media ids you already have for any cell that repeats.
 - **A plain two-way sweep stays plain.** Use text headers unless a side covers more than one parameter or its values are worth switching off.
 - **Count the images first.** Dimensions multiply: 2 LoRAs × 6 steps × 3 strengths × 5 prompts is 180. Say the total in the plan, and offer a smaller sweep when it's more than the question needs.
 - Named headers need a recent version of the app. If `create_parameter_sweep.__doc__` doesn't mention named values, join the values into plain text headers instead. Flows only take plain text headers.
