@@ -11,7 +11,7 @@ environments:
 
 # Parameter Grid
 
-Generate structured comparison grids by sweeping one or more parameters across a matrix of generations. The output is always a `.stimmagrid.json` with labeled rows and columns.
+Generate structured comparison grids by sweeping one or more parameters across a matrix of generations. The output is always a `.stimmagrid.json` with labeled rows and columns. A grid can compare more than two things: see **More than two dimensions**.
 
 ## Workflow — THREE DISTINCT STEPS
 
@@ -39,7 +39,7 @@ Your plan message must contain ALL of the following:
 
 1. **Grid dimensions**: e.g. "8 rows × 8 columns = 64 images"
 2. **Row values**: List every row label and what it represents
-3. **Column values**: List every column label and what it represents
+3. **Column values**: List every column label and what it represents. When one side covers several parameters, list each parameter's values and which one ends up side by side
 4. **Prompt template**: Show the actual prompt template with placeholders, e.g. `"A close-up portrait of {subject}, {expression}, 85mm lens"`
 5. **Constants**: Tool, seed strategy, shared prompt elements
 6. **End with**: "Does this look right, or would you like to adjust anything?"
@@ -124,6 +124,41 @@ stimma.show(grid, role="final")
 - **Seed strategy**: One seed per row, constant across columns. This isolates the column variable as the only thing changing.
 - **Flat kwargs**: pass each parameter directly to the imported tool — `TOOLNAME(prompt=..., seed=..., loras=[...])` — no nested `inputs={}` or `parameters={}`.
 
+## More than two dimensions
+
+A sweep often has three or more things in it: two LoRAs, across checkpoints, across prompts. Don't make one grid per LoRA, and don't squash the values into one text header like `"500 Chard"`. Put prompts on the rows, everything else on the columns, and give each column header as a dict that names its values:
+
+```python
+# LoRA is innermost, so the two sit side by side at every step count.
+columns = [
+    {"Steps": step, "LoRA": name}
+    for step in (500, 1000, 1500, 2000)
+    for name in ("Chard", "Dropstock")
+]
+# Build columns and cells from the same list, so a header can't drift from its images.
+# lora_paths: {("Chard", 500): <real path>, ...}, built and checked as in the reference example.
+loras = [{"path": lora_paths[c["LoRA"], c["Steps"]], "weight": 1.0} for c in columns]
+
+# Generate and reorder into grid_cells[row][col] exactly as in the reference example.
+
+grid = await stimma.create_parameter_sweep(
+    media_ids=[r for row in grid_cells for r in row], rows=len(prompts), cols=len(columns),
+    row_headers=row_headers, col_headers=columns,
+    title="Chard vs Dropstock by checkpoint",
+)
+```
+
+The user gets toggles above the grid for every name with more than one value. They can switch LoRAs or step counts on and off, so 8 columns become just Chard, just step 2000, or anything in between.
+
+- **Order matters.** The first name is the outer heading; the last one changes from column to column. Put what the user is comparing last, so its values are neighbors. "Which LoRA is better" is `{"Steps", "LoRA"}`; "when does this LoRA overcook" is `{"LoRA", "Steps"}`. Keep the columns grouped in that order.
+- **Every header on a side has the same names.** Mix dicts and plain text and the call fails. The other side can stay plain text.
+- **Names are what people read**: `Steps`, `LoRA`, `Strength`, not `loras.path`. Values are short: `Chard`, not a filename.
+- **Rows can do it too.** Use `{"Prompt": "Fox in frosty grass"}` on the rows when there are enough prompts that the user will want to hide some.
+- **A new dimension is a new grid.** "Now try three strengths" can't be added to a Steps and LoRA grid, because every header needs the same names. Make a second grid, and pass the media ids you already have for any cell that repeats.
+- **A plain two-way sweep stays plain.** Use text headers unless a side covers more than one parameter or its values are worth switching off.
+- **Count the images first.** Dimensions multiply: 2 LoRAs × 6 steps × 3 strengths × 5 prompts is 180. Say the total in the plan, and offer a smaller sweep when it's more than the question needs.
+- Named headers need a recent version of the app. If `create_parameter_sweep.__doc__` doesn't mention named values, join the values into plain text headers instead. Flows only take plain text headers.
+
 ## Growing or fixing an existing grid
 
 When a sweep gains an axis value, or one row needs regenerating (a prompt detail
@@ -160,8 +195,19 @@ stimma.show(grid, role="final")
 ```
 
 `add_cols` / `add_rows` / `replace_cols` / `replace_rows` all map a header to that
-line's cells, ordered along the opposite axis. Replacements match on header text
-and must already exist; additions must not. Hand-transcribing a list of old media
+line's cells, ordered along the opposite axis. Replacements match on the header
+and must already exist; additions must not. When the headers name their values, pass
+`(header, cells)` pairs, with the same names the grid has:
+
+```python
+add_cols=[
+    ({"Steps": 2500, "LoRA": "Chard"}, chard_2500),
+    ({"Steps": 2500, "LoRA": "Dropstock"}, dropstock_2500),
+]
+```
+
+New lines go next to the group they belong to, and whatever the user had switched off
+stays off. Hand-transcribing a list of old media
 ids is the failure this exists to prevent — one transposed id silently mislabels
 a cell, and nothing downstream will catch it.
 
